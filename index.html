@@ -7,38 +7,43 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-slate-100 text-slate-800 antialiased">
 
-  <header class="bg-emerald-900 text-white shadow-md">
-    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+  <header class="bg-emerald-950 text-white shadow-lg border-b border-emerald-800">
+    <div class="max-w-7xl mx-auto px-4 py-7 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
       <div>
-        <span class="inline-block bg-emerald-700 text-emerald-100 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-2">
-          Transparência Cidadã • Atualização Diária
-        </span>
-        <h1 class="text-3xl font-bold tracking-tight">Radar Legislativo — Rio Grande/RS</h1>
-        <p class="text-emerald-100 mt-1 text-sm md:text-base">
-          Acompanhe os vereadores, projetos e movimentações da Câmara Municipal do Rio Grande.
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="bg-emerald-700 text-emerald-100 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
+            Transparência Cidadã • 2x ao dia
+          </span>
+          <span class="bg-slate-800 text-slate-300 text-[11px] px-2.5 py-0.5 rounded-full">
+            O Litorâneo • Papareia • Rio Grande TEM • GZH • Oceano
+          </span>
+        </div>
+        <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">Radar Legislativo — Rio Grande/RS</h1>
+        <p class="text-emerald-200/90 mt-1 text-xs md:text-sm">
+          Monitoramento público dos 21 vereadores, patrimônio declarado (TSE), gabinetes e cobertura da imprensa local.
         </p>
       </div>
-      <div class="bg-emerald-950/60 border border-emerald-700/50 rounded-xl px-4 py-3 text-sm">
-        <p class="text-emerald-300 text-xs uppercase font-semibold">Última sincronização</p>
-        <p id="status-atualizacao" class="font-mono font-medium mt-0.5">Carregando...</p>
+      <div class="bg-emerald-900/70 border border-emerald-700/60 rounded-xl px-4 py-2.5 text-xs shrink-0">
+        <p class="text-emerald-300 uppercase font-bold text-[10px]">Última atualização automática</p>
+        <p id="status-atualizacao" class="font-mono font-semibold text-sm mt-0.5">Carregando...</p>
       </div>
     </div>
   </header>
 
-  <main class="max-w-6xl mx-auto px-4 py-8 space-y-10">
+  <main class="max-w-7xl mx-auto px-4 py-6 space-y-8">
 
-    <section class="bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex flex-col sm:flex-row gap-3">
+    <section class="bg-white p-3.5 rounded-2xl shadow-sm border border-slate-200 flex flex-col sm:flex-row gap-3">
       <input
         id="busca-vereador"
         type="text"
-        placeholder="Buscar vereador por nome ou partido..."
-        class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        placeholder="Buscar vereador, partido ou assunto..."
+        class="flex-1 px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600"
       />
       <select
         id="filtro-partido"
-        class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
+        class="px-3.5 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
       >
         <option value="">Todos os partidos</option>
       </select>
@@ -46,62 +51,70 @@
 
     <section>
       <div class="flex items-center justify-between mb-4">
-        <h2 class="text-xl font-bold text-slate-900">Vereadores em Exercício</h2>
-        <span id="contador-vereadores" class="text-sm text-slate-500"></span>
+        <h2 class="text-lg md:text-xl font-bold text-slate-900">Parlamentares em Exercício (2025–2028)</h2>
+        <span id="contador-vereadores" class="text-xs font-medium text-slate-500"></span>
       </div>
-      <div id="lista-vereadores" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Grade compacta: 2 colunas no celular, 4 colunas no computador -->
+      <div id="lista-vereadores" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5"></div>
     </section>
 
-    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
-      <h2 class="text-xl font-bold text-slate-900 mb-4">Últimas Movimentações Legislativas</h2>
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Radar da Imprensa Local — Rio Grande</h2>
+          <p class="text-xs text-slate-500">Manchetes recentes coletadas de veículos locais e institucionais</p>
+        </div>
+        <a href="https://www.riogrande.rs.leg.br/transparencia" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline">
+          Portal da Transparência (Assessores e Folha) →
+        </a>
+      </div>
       <div id="lista-movimentacoes" class="divide-y divide-slate-100"></div>
     </section>
 
-    <section id="apoiar" class="bg-gradient-to-br from-emerald-900 to-slate-900 text-white rounded-3xl p-6 md:p-10 shadow-lg">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
-        <div class="md:col-span-2 space-y-4">
-          <span class="inline-block bg-amber-400/20 text-amber-300 text-xs font-bold px-3 py-1 rounded-full uppercase">
-            Projeto Independente e Gratuito
+    <section id="apoiar" class="bg-gradient-to-br from-emerald-950 to-slate-900 text-white rounded-3xl p-6 md:p-8 shadow-lg">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+        <div class="md:col-span-2 space-y-3">
+          <span class="inline-block bg-amber-400/20 text-amber-300 text-[11px] font-bold px-3 py-0.5 rounded-full uppercase">
+            Fiscalização Cidadã Independente
           </span>
-          <h2 class="text-2xl md:text-3xl font-bold">Apoie o Radar Legislativo de Rio Grande</h2>
-          <p class="text-slate-300 text-sm md:text-base leading-relaxed">
-            Este portal é mantido de forma independente para facilitar a fiscalização cidadã em Rio Grande/RS.
-            Qualquer contribuição via Pix ajuda a manter o monitoramento ativo e expandir novas ferramentas de transparência.
+          <h2 class="text-xl md:text-2xl font-bold">Apoie o Radar Legislativo de Rio Grande</h2>
+          <p class="text-slate-300 text-xs md:text-sm leading-relaxed">
+            Ferramenta gratuita para acompanhar o Legislativo e as notícias públicas de Rio Grande/RS.
+            Sua contribuição via Pix ajuda a expandir o cruzamento de dados públicos.
           </p>
 
-          <div class="pt-2">
-            <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Chave Pix (Aleatória)</label>
+          <div class="pt-1">
+            <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1">Chave Pix (Aleatória)</label>
             <div class="flex flex-col sm:flex-row gap-2">
               <input
-                id="chave-pix-texto"
                 type="text"
                 readonly
                 value="13012e99-1684-49bd-bf5c-32a371386d9d"
-                class="flex-1 bg-slate-800/90 border border-slate-700 text-emerald-300 font-mono text-xs sm:text-sm px-3 py-2.5 rounded-xl"
+                class="flex-1 bg-slate-800/90 border border-slate-700 text-emerald-300 font-mono text-xs px-3 py-2 rounded-xl"
               />
               <button
                 onclick="copiarPix()"
-                id="btn-copiar"
-                class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-2.5 rounded-xl transition cursor-pointer"
+                class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-xl transition cursor-pointer"
               >
                 Copiar Pix
               </button>
             </div>
-            <p id="aviso-copia" class="text-xs text-emerald-300 mt-2 hidden">Código Pix Copia e Cola copiado para a área de transferência!</p>
+            <p id="aviso-copia" class="text-xs text-emerald-300 mt-1.5 hidden">Código Pix Copia e Cola copiado!</p>
           </div>
         </div>
 
-        <div class="flex flex-col items-center justify-center bg-white p-5 rounded-2xl text-slate-900 shadow-inner">
-          <div id="qrcode-pix" class="p-2 bg-white rounded-lg"></div>
-          <p class="text-xs font-semibold text-slate-600 mt-3 text-center">Escaneie com o app do seu banco</p>
+        <div class="flex flex-col items-center justify-center bg-white p-4 rounded-2xl text-slate-900">
+          <div id="qrcode-pix" class="p-1.5 bg-white rounded-lg"></div>
+          <p class="text-[11px] font-semibold text-slate-600 mt-2 text-center">Escaneie no app do banco</p>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="text-center text-xs text-slate-500 py-8 px-4">
-    Dados públicos coletados automaticamente do portal oficial da Câmara Municipal do Rio Grande (riogrande.rs.leg.br).
+  <footer class="text-center text-[11px] text-slate-500 py-6 px-4">
+    Fontes públicas: Câmara Municipal do Rio Grande, DivulgaCandContas/TSE e veículos de imprensa local.
   </footer>
 
   <script>
@@ -117,36 +130,32 @@
     }
 
     function montarCampoEMV(id, valor) {
-      const len = String(valor.length).padStart(2, '0');
-      return `${id}${len}${valor}`;
+      return `${id}${String(valor.length).padStart(2, '0')}${valor}`;
     }
 
-    function gerarPayloadPix(chave, nomeRecebedor = "RADAR RIO GRANDE", cidade = "RIO GRANDE") {
+    function gerarPayloadPix(chave, nome = "RADAR RIO GRANDE", cidade = "RIO GRANDE") {
       const gui = montarCampoEMV("00", "br.gov.bcb.pix");
       const key = montarCampoEMV("01", chave);
-      const merchantAccount = montarCampoEMV("26", gui + key);
-
-      const payloadSemCRC =
+      const merchant = montarCampoEMV("26", gui + key);
+      const semCrc =
         montarCampoEMV("00", "01") +
-        merchantAccount +
+        merchant +
         montarCampoEMV("52", "0000") +
         montarCampoEMV("53", "986") +
         montarCampoEMV("58", "BR") +
-        montarCampoEMV("59", nomeRecebedor.substring(0, 25)) +
+        montarCampoEMV("59", nome.substring(0, 25)) +
         montarCampoEMV("60", cidade.substring(0, 15)) +
         montarCampoEMV("62", montarCampoEMV("05", "***")) +
         "6304";
-
-      return payloadSemCRC + crc16(payloadSemCRC);
+      return semCrc + crc16(semCrc);
     }
 
-    const CHAVE_PIX = "13012e99-1684-49bd-bf5c-32a371386d9d";
-    const payloadPixOficial = gerarPayloadPix(CHAVE_PIX);
+    const payloadPixOficial = gerarPayloadPix("13012e99-1684-49bd-bf5c-32a371386d9d");
 
     new QRCode(document.getElementById("qrcode-pix"), {
       text: payloadPixOficial,
-      width: 190,
-      height: 190,
+      width: 155,
+      height: 155,
       colorDark: "#064e3b",
       colorLight: "#ffffff",
       correctLevel: QRCode.CorrectLevel.M
@@ -164,44 +173,65 @@
 
     function renderizarVereadores(lista) {
       const container = document.getElementById("lista-vereadores");
-      const contador = document.getElementById("contador-vereadores");
-      contador.textContent = `${lista.length} parlamentar(es) exibido(s)`;
+      document.getElementById("contador-vereadores").textContent = `${lista.length} parlamentar(es)`;
 
-      if (!lista.length) {
-        container.innerHTML = `
-          <div class="col-span-full bg-white p-8 rounded-2xl border border-slate-200 text-center text-slate-500">
-            Nenhum dado carregado ainda. Execute a Action no GitHub para puxar os dados da Câmara.
-          </div>`;
-        return;
-      }
+      container.innerHTML = lista.map(v => {
+        const nomeExibicao = v.nome_urna || v.nome;
+        const avatarFallback = `https://ui-avatars.com/api/?name=${encodeURIComponent(nomeExibicao)}&background=065f46&color=fff&size=128`;
 
-      container.innerHTML = lista.map(v => `
-        <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+        return `
+        <article class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
           <div>
-            <div class="flex items-center gap-4">
+            <!-- Topo compacto: Foto + Nome + Partido -->
+            <div class="flex flex-col items-center text-center">
               <img
-                src="${v.foto || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(v.nome) + '&background=065f46&color=fff'}"
-                alt="${v.nome}"
+                src="${v.foto || avatarFallback}"
+                alt="${nomeExibicao}"
                 class="w-16 h-16 rounded-full object-cover border-2 border-emerald-600 bg-slate-100"
-                onerror="this.src='https://ui-avatars.com/api/?name=${encodeURIComponent(v.nome)}&background=065f46&color=fff'"
+                onerror="this.src='${avatarFallback}'"
               />
-              <div>
-                <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">
-                  ${v.partido}
-                </span>
-                <h3 class="font-bold text-slate-900 text-lg leading-snug mt-1">${v.nome}</h3>
-              </div>
+              <span class="mt-2 inline-block text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">
+                ${v.partido}
+              </span>
+              ${v.cargo_mesa ? `<span class="mt-1 inline-block text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">${v.cargo_mesa}</span>` : ''}
+              <h3 class="font-bold text-slate-900 text-sm leading-tight mt-1.5">${nomeExibicao}</h3>
+              <p class="text-[10px] text-slate-400 line-clamp-1">${v.nome}</p>
             </div>
 
-            <div class="mt-4 pt-4 border-t border-slate-100">
-              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Atividades Recentes</p>
+            <!-- Bloco Patrimônio TSE + Gabinete/Assessores -->
+            <div class="mt-3 pt-2.5 border-t border-slate-100 space-y-1.5 text-[11px]">
+              <div class="flex items-center justify-between bg-slate-50 px-2 py-1 rounded-lg">
+                <span class="text-slate-500">Bens (TSE):</span>
+                <a href="${v.tse_url || 'https://divulgacandcontas.tse.jus.br/'}" target="_blank" class="font-bold text-slate-800 hover:text-emerald-700 underline">
+                  ${v.bens_declarados || 'Consultar TSE'}
+                </a>
+              </div>
+
+              <details class="bg-slate-50 px-2 py-1 rounded-lg cursor-pointer">
+                <summary class="font-semibold text-slate-700 select-none">Gabinete e Assessores</summary>
+                <div class="mt-1.5 pt-1.5 border-t border-slate-200 text-[10px] text-slate-600 space-y-1">
+                  <p><strong>Tel. Gabinete:</strong> ${v.telefone_gabinete || '(53) 3233-8500'}</p>
+                  ${v.assessores && v.assessores.length
+                    ? v.assessores.map(as => `<p>• ${as.nome} (${as.cargo})</p>`).join('')
+                    : `<p><a href="https://www.riogrande.rs.leg.br/transparencia" target="_blank" class="text-emerald-700 underline">Ver equipe no Portal da Transparência →</a></p>`
+                  }
+                </div>
+              </details>
+            </div>
+
+            <!-- Últimas notícias e feitos locais -->
+            <div class="mt-3 pt-2.5 border-t border-slate-100">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Últimas Notícias</p>
               ${v.atividades && v.atividades.length
-                ? `<ul class="space-y-2 text-sm text-slate-600">
-                    ${v.atividades.map(a => `
-                      <li class="line-clamp-2">• <a href="${a.url}" target="_blank" class="hover:text-emerald-700 underline">${a.titulo}</a></li>
+                ? `<ul class="space-y-1.5 text-[11px] text-slate-700">
+                    ${v.atividades.slice(0, 3).map(a => `
+                      <li class="leading-snug">
+                        <span class="inline-block text-[9px] font-bold uppercase px-1.5 py-0.2 rounded bg-slate-100 text-slate-600 mr-1">${a.fonte || 'Local'}</span>
+                        <a href="${a.url}" target="_blank" class="hover:text-emerald-700 underline line-clamp-2">${a.titulo}</a>
+                      </li>
                     `).join("")}
                    </ul>`
-                : `<p class="text-xs text-slate-400 italic">Sem citações diretas nas últimas publicações coletadas.</p>`
+                : `<p class="text-[10px] text-slate-400 italic">Aguardando próximas citações na imprensa local.</p>`
               }
             </div>
           </div>
@@ -209,12 +239,12 @@
           <a
             href="${v.perfil_url}"
             target="_blank"
-            class="mt-5 block text-center text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 py-2 rounded-xl transition"
+            class="mt-3 block text-center text-[11px] font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 py-1.5 rounded-xl transition"
           >
-            Ver perfil oficial na Câmara →
+            Perfil na Câmara →
           </a>
-        </article>
-      `).join("");
+        </article>`;
+      }).join("");
     }
 
     function aplicarFiltros() {
@@ -222,7 +252,8 @@
       const partido = document.getElementById("filtro-partido").value;
 
       const filtrados = todosVereadores.filter(v => {
-        const bateTexto = v.nome.toLowerCase().includes(termo) || v.partido.toLowerCase().includes(termo);
+        const textoCard = `${v.nome} ${v.nome_urna || ''} ${v.partido} ${JSON.stringify(v.atividades || [])}`.toLowerCase();
+        const bateTexto = textoCard.includes(termo);
         const batePartido = !partido || v.partido === partido;
         return bateTexto && batePartido;
       });
@@ -253,17 +284,20 @@
         const movs = dados.ultimas_movimentacoes || [];
         movContainer.innerHTML = movs.length
           ? movs.map(m => `
-              <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <p class="text-sm font-medium text-slate-800">${m.titulo}</p>
+              <div class="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 mr-2">${m.fonte || 'Imprensa'}</span>
+                  <span class="text-xs md:text-sm font-medium text-slate-800">${m.titulo}</span>
+                </div>
                 <a href="${m.url}" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline shrink-0">
-                  Acessar documento →
+                  Ler matéria →
                 </a>
               </div>
             `).join("")
-          : `<p class="text-sm text-slate-500 py-4">Nenhuma movimentação registrada ainda.</p>`;
+          : `<p class="text-xs text-slate-500 py-3">Nenhuma manchete carregada ainda. Rode a Action para sincronizar os jornais.</p>`;
 
       } catch (e) {
-        document.getElementById("status-atualizacao").textContent = "Erro ao ler dados.json";
+        document.getElementById("status-atualizacao").textContent = "Erro ao carregar dados.json";
       }
     }
 
