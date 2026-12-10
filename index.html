@@ -14,7 +14,6 @@
       --accent: #38bdf8;
       --green: #10b981;
       --amber: #f59e0b;
-      --red: #ef4444;
       --purple: #a855f7;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -22,241 +21,332 @@
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding-bottom: 60px;
+      line-height: 1.45;
+      padding-bottom: 40px;
     }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+
+    /* Cabeçalho Compacto */
     header {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       border-bottom: 1px solid var(--card-border);
-      padding: 24px 20px;
+      padding: 16px 0 0;
     }
-    .container { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
     .top-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      margin-bottom: 20px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
-    .brand h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand h1 { font-size: 1.4rem; font-weight: 800; }
     .brand h1 span { color: var(--accent); }
-    .brand p { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+    .brand p { color: var(--muted); font-size: 0.82rem; }
     .sync-badge {
       background: rgba(56, 189, 248, 0.12);
       border: 1px solid rgba(56, 189, 248, 0.3);
       color: var(--accent);
-      padding: 8px 14px;
+      padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.82rem;
+      font-size: 0.76rem;
       font-weight: 600;
     }
 
-    /* Placar Global Financeiro no Topo */
+    /* Placar Global Enxuto */
     .global-cost-banner {
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(239, 68, 68, 0.1));
-      border: 1px solid rgba(245, 158, 11, 0.4);
-      border-radius: 14px;
-      padding: 18px 22px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(239, 68, 68, 0.08));
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: 12px;
+      padding: 12px 16px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 12px;
       align-items: center;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 768px) {
+      .global-cost-banner { grid-template-columns: 1fr; }
     }
     .global-cost-main .label {
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: #fcd34d;
       font-weight: 700;
     }
     .global-cost-main .value {
-      font-size: 1.75rem;
+      font-size: 1.45rem;
       font-weight: 800;
-      color: #ffffff;
-      margin-top: 4px;
+      color: #fff;
     }
-    .global-cost-main .sub {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
+    .global-cost-main .sub { font-size: 0.75rem; color: var(--muted); }
     .global-cost-item {
       background: rgba(15, 23, 42, 0.65);
       border: 1px solid var(--card-border);
-      border-radius: 10px;
-      padding: 12px 14px;
+      border-radius: 8px;
+      padding: 8px 12px;
     }
-    .global-cost-item .k { font-size: 0.76rem; color: var(--muted); }
-    .global-cost-item .v { font-size: 1.1rem; font-weight: 700; color: var(--text); margin-top: 2px; }
+    .global-cost-item .k { font-size: 0.72rem; color: var(--muted); }
+    .global-cost-item .v { font-size: 0.98rem; font-weight: 700; color: var(--text); }
+
+    /* Barra de Abas */
+    .tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      border-bottom: none;
+      color: var(--muted);
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 10px 10px 0 0;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { color: var(--text); background: rgba(255,255,255,0.03); }
+    .tab-btn.active {
+      background: var(--bg);
+      color: var(--accent);
+      border-color: var(--card-border);
+    }
+
+    .tab-panel { display: none; padding-top: 18px; }
+    .tab-panel.active { display: block; }
 
     /* Filtros */
     .controls {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin: 24px 0 18px;
+      gap: 10px;
+      margin-bottom: 16px;
     }
     .controls input, .controls select {
       background: var(--card);
       border: 1px solid var(--card-border);
       color: var(--text);
-      padding: 10px 14px;
-      border-radius: 10px;
-      font-size: 0.92rem;
+      padding: 9px 12px;
+      border-radius: 9px;
+      font-size: 0.88rem;
     }
-    .controls input { flex: 1; min-width: 240px; }
+    .controls input { flex: 1; min-width: 220px; }
 
-    .section-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      margin: 28px 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      border-left: 4px solid var(--accent);
-      padding-left: 10px;
-    }
-
+    /* Grid e Cards Compactos */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
     }
     .card {
       background: var(--card);
       border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 18px;
+      border-radius: 12px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      gap: 10px;
     }
-    .card:hover { transform: translateY(-2px); border-color: #374151; }
-
-    .card-header { display: flex; gap: 14px; align-items: center; }
-    .avatar {
-      width: 68px;
-      height: 68px;
+    .card-header { display: flex; gap: 12px; align-items: center; }
+    .avatar, .avatar-placeholder {
+      width: 54px;
+      height: 54px;
       border-radius: 50%;
-      object-fit: cover;
-      background: #1f2937;
-      border: 2px solid var(--accent);
       flex-shrink: 0;
     }
+    .avatar { object-fit: cover; background: #1f2937; border: 2px solid var(--accent); }
     .avatar-placeholder {
-      width: 68px;
-      height: 68px;
-      border-radius: 50%;
       background: #1e293b;
       border: 2px dashed #475569;
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 800;
-      font-size: 1.2rem;
+      font-size: 1rem;
       color: var(--accent);
-      flex-shrink: 0;
     }
-    .info h3 { font-size: 1.05rem; font-weight: 700; }
-    .info .nome-civil { font-size: 0.78rem; color: var(--muted); }
-    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .info h3 { font-size: 0.98rem; font-weight: 700; }
+    .info .nome-civil { font-size: 0.74rem; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
     .badge {
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 6px;
+      padding: 2px 7px;
+      border-radius: 5px;
       background: #1f2937;
       color: #e5e7eb;
     }
-    .badge.mesa { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.4); }
-    .badge.ativo { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
-    .badge.inativo { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+    .badge.mesa { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+    .badge.ativo { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
+    .badge.inativo { background: rgba(156, 163, 175, 0.14); color: var(--muted); }
 
-    /* Bloco Financeiro Detalhado */
+    /* Resumo Financeiro Compacto (sempre visível) */
+    .cost-summary {
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .cost-summary .lbl { font-size: 0.72rem; color: #fcd34d; font-weight: 700; }
+    .cost-summary .sub { font-size: 0.69rem; color: var(--muted); }
+    .cost-summary .val { font-size: 0.96rem; font-weight: 800; color: #fff; white-space: nowrap; }
+
+    /* Área Expansível do Card */
+    details.card-details {
+      border-top: 1px solid var(--card-border);
+      padding-top: 8px;
+    }
+    details.card-details summary {
+      list-style: none;
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+    details.card-details summary::-webkit-details-marker { display: none; }
+    details.card-details[open] summary { margin-bottom: 10px; }
+
     .finance-box {
       background: #0f172a;
       border: 1px solid #1e293b;
-      border-radius: 10px;
-      padding: 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      font-size: 0.83rem;
-    }
-    .fin-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-    .fin-row .lbl { color: var(--muted); }
-    .fin-row .val { font-weight: 600; color: var(--text); text-align: right; }
-    .fin-gabinete {
-      border-top: 1px dashed #334155;
-      border-bottom: 1px dashed #334155;
-      padding: 7px 0;
-    }
-    .fin-total-cidadao {
-      background: rgba(245, 158, 11, 0.12);
-      border: 1px solid rgba(245, 158, 11, 0.35);
       border-radius: 8px;
-      padding: 9px 10px;
-      margin-top: 2px;
-    }
-    .fin-total-cidadao .top {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-    }
-    .fin-total-cidadao .titulo {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: #fcd34d;
-      text-transform: uppercase;
-    }
-    .fin-total-cidadao .montante {
-      font-size: 1.02rem;
-      font-weight: 800;
-      color: #ffffff;
-    }
-    .fin-total-cidadao .periodo {
-      font-size: 0.72rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    .meta-line { font-size: 0.8rem; color: var(--muted); }
-    .meta-line strong { color: var(--text); }
-
-    .atividades-list {
-      border-top: 1px solid var(--card-border);
-      padding-top: 8px;
+      padding: 10px;
       display: flex;
       flex-direction: column;
       gap: 6px;
+      font-size: 0.79rem;
+      margin-bottom: 8px;
     }
-    .atividades-list a {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 0.8rem;
-      display: block;
+    .fin-row { display: flex; justify-content: space-between; gap: 8px; }
+    .fin-row .lbl { color: var(--muted); }
+    .fin-row .val { font-weight: 600; text-align: right; }
+    .fin-gabinete {
+      border-top: 1px dashed #334155;
+      border-bottom: 1px dashed #334155;
+      padding: 5px 0;
     }
+    .meta-line { font-size: 0.77rem; color: var(--muted); margin-bottom: 4px; }
+    .meta-line strong { color: var(--text); }
+    .atividades-list { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+    .atividades-list a { color: var(--accent); text-decoration: none; font-size: 0.76rem; }
     .atividades-list a:hover { text-decoration: underline; }
-
-    .card-footer {
-      margin-top: auto;
-      padding-top: 8px;
-      border-top: 1px solid var(--card-border);
+    .card-links {
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid #1f2937;
     }
-    .card-footer a { color: var(--muted); text-decoration: none; }
-    .card-footer a:hover { color: var(--text); }
+    .card-links a { color: var(--accent); text-decoration: none; }
+
+    /* Outras Abas */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px;
+    }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .panel h3 { font-size: 1rem; color: var(--accent); margin-bottom: 10px; }
+    .panel-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; }
+    .panel-list li { padding-bottom: 8px; border-bottom: 1px solid #1f2937; }
+    .panel-list li:last-child { border-bottom: none; }
+    .panel-list a { color: var(--text); text-decoration: none; }
+    .panel-list a:hover { color: var(--accent); text-decoration: underline; }
+    .panel-tag { font-size: 0.72rem; font-weight: 700; color: #fcd34d; margin-right: 6px; }
+
+    .tolerance-banner {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      margin-bottom: 16px;
+    }
+    .tolerance-banner strong { color: var(--accent); }
+
+    .form-group { margin-bottom: 10px; }
+    .form-group label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: var(--text);
+      padding: 9px 11px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-family: inherit;
+    }
+    .form-group textarea { min-height: 80px; resize: vertical; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0b1120;
+      font-weight: 700;
+      border: none;
+      padding: 9px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      text-decoration: none;
+    }
+    .btn-outline { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+
+    .mural-item {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 10px;
+      margin-bottom: 8px;
+      font-size: 0.82rem;
+    }
+    .mural-item .m-head { display: flex; justify-content: space-between; font-size: 0.74rem; color: var(--accent); font-weight: 700; margin-bottom: 4px; }
+    .mural-item .m-targets { font-size: 0.73rem; color: #fcd34d; margin-top: 5px; }
+
+    .help-radar {
+      margin-top: 16px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .help-radar h3 { font-size: 1rem; color: #6ee7b7; margin-bottom: 4px; }
+    .help-radar p { font-size: 0.82rem; color: #cbd5e1; max-width: 680px; }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--card-border);
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
   </style>
 </head>
 <body>
@@ -265,47 +355,146 @@
       <div class="top-bar">
         <div class="brand">
           <h1>Radar Legislativo <span>Rio Grande/RS</span></h1>
-          <p>Monitoramento Cívico, Atividade Parlamentar e Transparência Financeira (Mandato 2025–2028)</p>
+          <p>Transparência e Fiscalização Cívica • Legislatura 2025–2028</p>
         </div>
-        <div class="sync-badge" id="sync-status">Carregando dados...</div>
+        <div class="sync-badge" id="sync-status">Carregando...</div>
       </div>
 
       <div class="global-cost-banner">
         <div class="global-cost-main">
-          <div class="label">Custo total para o cidadão até o momento (Executivo + 21 Vereadores)</div>
+          <div class="label">Custo total para o cidadão até o momento (23 Agentes)</div>
           <div class="value" id="global-total-cost">R$ 0,00</div>
-          <div class="sub" id="global-period-label">Acumulado desde Janeiro de 2025 (Legislatura 2025–2028)</div>
+          <div class="sub">Executivo + 21 Vereadores acumulados desde Jan/2025</div>
         </div>
         <div class="global-cost-item">
-          <div class="k">Subsídios + Diárias Acumuladas</div>
+          <div class="k">Subsídios + Diárias</div>
           <div class="v" id="global-subsidios">R$ 0,00</div>
         </div>
         <div class="global-cost-item">
-          <div class="k">Estrutura de Gabinetes (Assessores)</div>
+          <div class="k">Gabinetes (105 Assessores)</div>
           <div class="v" id="global-gabinetes">R$ 0,00</div>
         </div>
       </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="tab-vereadores">🏛️ Vereadores (21)</button>
+        <button class="tab-btn" data-tab="tab-executivo">🏢 Executivo (2)</button>
+        <button class="tab-btn" data-tab="tab-agenda">📅 Agenda & Imprensa</button>
+        <button class="tab-btn" data-tab="tab-cidadao">📣 Participação & Ajude o Radar</button>
+      </nav>
     </div>
   </header>
 
   <main class="container">
-    <div class="controls">
-      <input type="text" id="busca" placeholder="Buscar por vereador, partido ou bairro..." />
-      <select id="filtro-partido">
-        <option value="">Todos os partidos</option>
-      </select>
-    </div>
+    <!-- ABA 1: VEREADORES -->
+    <section id="tab-vereadores" class="tab-panel active">
+      <div class="controls">
+        <input type="text" id="busca" placeholder="Filtrar por vereador, partido ou bairro..." />
+        <select id="filtro-partido">
+          <option value="">Todos os partidos</option>
+        </select>
+      </div>
+      <div class="grid" id="grid-vereadores"></div>
+    </section>
 
-    <h2 class="section-title">Poder Executivo Municipal (2025–2028)</h2>
-    <section class="grid" id="grid-executivo"></section>
+    <!-- ABA 2: EXECUTIVO -->
+    <section id="tab-executivo" class="tab-panel">
+      <div class="grid" id="grid-executivo"></div>
+    </section>
 
-    <h2 class="section-title">Câmara Municipal — 21 Vereadores (2025–2028)</h2>
-    <section class="grid" id="grid-vereadores"></section>
+    <!-- ABA 3: AGENDA & IMPRENSA -->
+    <section id="tab-agenda" class="tab-panel">
+      <div class="two-col">
+        <div class="panel">
+          <h3>📅 Agenda Oficial da Câmara</h3>
+          <ul class="panel-list" id="lista-agenda">
+            <li style="color: var(--muted);">Aguardando sincronização com a agenda oficial...</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>📰 Últimas Movimentações (Mandato 2025+)</h3>
+          <ul class="panel-list" id="lista-movimentacoes">
+            <li style="color: var(--muted);">Nenhuma movimentação registrada ainda.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA 4: PARTICIPAÇÃO & AJUDE O RADAR -->
+    <section id="tab-cidadao" class="tab-panel">
+      <div class="tolerance-banner">
+        <strong>ℹ️ Aviso de Tolerância e Fontes Oficiais:</strong> Iniciativa cívica independente e apartidária. Os valores são extraídos de documentos oficiais da Câmara Municipal do Rio Grande, Prefeitura Municipal e TSE, podendo apresentar defasagem natural conforme o prazo de publicação nos portais públicos. Itens marcados como <em>"A conferir"</em> aguardam disponibilização documental.
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>📣 Envie sua Demanda por E-mail</h3>
+          <p style="font-size:0.82rem; color:var(--muted); margin-bottom:12px;">
+            Registre demandas do seu bairro direto para <strong id="email-destino-label">radar.legislativo.riogrande@gmail.com</strong>.
+          </p>
+          <form id="form-cidadao">
+            <div class="form-group">
+              <label for="cid-nome">Seu Nome (ou "Morador Anônimo")</label>
+              <input type="text" id="cid-nome" placeholder="Ex.: Morador Anônimo" required />
+            </div>
+            <div class="form-group">
+              <label for="cid-bairro">Bairro / Localidade</label>
+              <input type="text" id="cid-bairro" placeholder="Ex.: Cassino, Parque Marinha, Centro..." required />
+            </div>
+            <div class="form-group">
+              <label for="cid-vereador">Direcionado para</label>
+              <select id="cid-vereador">
+                <option value="Todos os Vereadores / Prefeitura">Todos os Vereadores / Prefeitura</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cid-mensagem">Relato / Solicitação</label>
+              <textarea id="cid-mensagem" placeholder="Descreva o problema ou sugestão..." required></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar por E-mail ✉️</button>
+          </form>
+        </div>
+
+        <div class="panel">
+          <h3>🏘️ Mural Público dos Bairros</h3>
+          <div id="lista-mural"></div>
+        </div>
+      </div>
+
+      <div class="help-radar">
+        <div>
+          <h3>🤝 Ajude o Radar Legislativo</h3>
+          <p>
+            Tem o link de uma ata de sessão, foto oficial de parlamentar ou encontrou algum dado para atualizar? Colabore com a transparência de Rio Grande/RS!
+          </p>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <a id="btn-ajude-email" href="mailto:radar.legislativo.riogrande@gmail.com" class="btn">Colaborar por E-mail ✉️</a>
+          <a href="https://www.riogrande.rs.leg.br/" target="_blank" rel="noopener" class="btn btn-outline">Portal da Câmara ↗</a>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="container">
+      Radar Legislativo — Rio Grande/RS (2025–2028) • Controle Social e Transparência Cívica • <span id="footer-email">radar.legislativo.riogrande@gmail.com</span>
+    </div>
+  </footer>
 
   <script>
     const fmtBRL = (v) =>
       Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+
+    // Controle das Abas
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+      });
+    });
 
     function calcularCustoPolitico(p) {
       const fin = p.financeiro || {};
@@ -347,7 +536,7 @@
       const temAtividade2025 = p.ultima_noticia_data && !p.ultima_noticia_data.endsWith("/2024");
       const statusBadge = temAtividade2025
         ? `<span class="badge ativo">Ativo: ${p.ultima_noticia_data}</span>`
-        : `<span class="badge inativo">Sem mídia recente (2025+)</span>`;
+        : `<span class="badge inativo">Sem mídia (2025+)</span>`;
 
       const mesaBadge = p.cargo_mesa
         ? `<span class="badge mesa">${p.cargo_mesa}</span>`
@@ -358,14 +547,26 @@
       const liquidoLabel = c.liquido > 0 ? fmtBRL(c.liquido) : "A conferir";
       const salarioTexto =
         c.bruto > 0
-          ? `${fmtBRL(c.bruto)} <small style="color:var(--muted)">(Líq: ${liquidoLabel})</small>`
-          : `<span style="color:var(--muted)">A conferir</span>`;
+          ? `${fmtBRL(c.bruto)} (Líq: ${liquidoLabel})`
+          : "A conferir";
 
       const gabineteTexto = isExecutivo
-        ? `<span style="color:var(--muted)">Estrutura do Executivo</span>`
+        ? "Estrutura do Executivo"
         : c.qtdAssessores > 0 || c.gabMensal > 0
         ? `${c.qtdAssessores} assessores • ${fmtBRL(c.gabMensal)}/mês`
-        : `<span style="color:var(--muted)">A conferir</span>`;
+        : "A conferir";
+
+      const subResumo = !isExecutivo && c.gabMensal > 0
+        ? `Subsídio ${fmtBRL(c.custoPolitico)} + Gabinete ${fmtBRL(c.custoGabinete)} (${c.meses}m)`
+        : `${c.meses} meses exercidos (Jan/2025 – atual)`;
+
+      const pres = p.presenca || {};
+      const temPlacarValido = typeof pres.presentes === "number" && typeof pres.total === "number" && pres.total > 0;
+      const placarTexto = temPlacarValido ? `${pres.presentes}/${pres.total}` : "A conferir";
+      const ultimaSessaoTexto =
+        pres.ultima_sessao && pres.ultima_sessao !== "Aguardando sincronização"
+          ? pres.ultima_sessao
+          : "A conferir";
 
       const atividadesHtml =
         p.atividades && p.atividades.length
@@ -376,26 +577,6 @@
                 .join("")}
             </div>`
           : "";
-
-      const bairrosHtml =
-        p.bairros_atuacao && p.bairros_atuacao.length
-          ? `<div class="meta-line"><strong>Bairros:</strong> ${p.bairros_atuacao.join(", ")}</div>`
-          : "";
-
-      const pres = p.presenca || {};
-      const temPlacarValido =
-        typeof pres.presentes === "number" &&
-        typeof pres.total === "number" &&
-        pres.total > 0;
-      const placarTexto = temPlacarValido ? `${pres.presentes}/${pres.total}` : "A conferir";
-      const ultimaSessaoTexto =
-        pres.ultima_sessao && pres.ultima_sessao !== "Aguardando sincronização"
-          ? pres.ultima_sessao
-          : "A conferir";
-
-      const presencaHtml = !isExecutivo
-        ? `<div class="meta-line"><strong>Plenário:</strong> ${placarTexto} • Última sessão: ${ultimaSessaoTexto}</div>`
-        : "";
 
       return `
         <article class="card">
@@ -412,36 +593,44 @@
             </div>
           </div>
 
-          <div class="finance-box">
-            <div class="fin-row">
-              <span class="lbl">Salário Mensal (Bruto / Líq.)</span>
-              <span class="val">${salarioTexto}</span>
+          <div class="cost-summary">
+            <div>
+              <div class="lbl">Custo individual acumulado</div>
+              <div class="sub">${subResumo}</div>
             </div>
-            <div class="fin-row">
-              <span class="lbl">Diárias e Extras (Acumulado)</span>
-              <span class="val">${fmtBRL(c.diarias)}</span>
-            </div>
-            <div class="fin-row fin-gabinete">
-              <span class="lbl">Equipe de Gabinete (Assessores)</span>
-              <span class="val">${gabineteTexto}</span>
-            </div>
-            <div class="fin-total-cidadao">
-              <div class="top">
-                <span class="titulo">Custo total para o cidadão até o momento</span>
-                <span class="montante">${fmtBRL(c.totalCidadao)}</span>
+            <div class="val">${fmtBRL(c.totalCidadao)}</div>
+          </div>
+
+          <details class="card-details">
+            <summary>
+              <span>Ver detalhes financeiros, sessões e notícias</span>
+              <span>▾</span>
+            </summary>
+
+            <div class="finance-box">
+              <div class="fin-row">
+                <span class="lbl">Salário Mensal</span>
+                <span class="val">${salarioTexto}</span>
               </div>
-              <div class="periodo">Referente a ${c.meses} meses exercidos no mandato (Jan/2025 – atual)</div>
+              <div class="fin-row">
+                <span class="lbl">Diárias (Acumulado)</span>
+                <span class="val">${fmtBRL(c.diarias)}</span>
+              </div>
+              <div class="fin-row fin-gabinete">
+                <span class="lbl">Equipe de Gabinete</span>
+                <span class="val">${gabineteTexto}</span>
+              </div>
             </div>
-          </div>
 
-          ${bairrosHtml}
-          ${presencaHtml}
-          ${atividadesHtml}
+            ${p.bairros_atuacao && p.bairros_atuacao.length ? `<div class="meta-line"><strong>Bairros:</strong> ${p.bairros_atuacao.join(", ")}</div>` : ""}
+            ${!isExecutivo ? `<div class="meta-line"><strong>Plenário:</strong> ${placarTexto} • Última sessão: ${ultimaSessaoTexto}</div>` : ""}
+            ${atividadesHtml}
 
-          <div class="card-footer">
-            <span>Bens TSE: ${p.bens_declarados || "—"}</span>
-            <a href="${(p.financeiro && p.financeiro.fonte_oficial) || p.perfil_url}" target="_blank" rel="noopener">Portal Transparência ↗</a>
-          </div>
+            <div class="card-links">
+              <span>Bens TSE: ${p.bens_declarados || "—"}</span>
+              <a href="${(p.financeiro && p.financeiro.fonte_oficial) || p.perfil_url}" target="_blank" rel="noopener">Transparência ↗</a>
+            </div>
+          </details>
         </article>
       `;
     }
@@ -450,7 +639,12 @@
       const resp = await fetch("dados.json?v=" + Date.now());
       const dados = await resp.json();
 
+      const emailContato = dados.email_contato || "radar.legislativo.riogrande@gmail.com";
       document.getElementById("sync-status").textContent = `Atualizado: ${dados.atualizado_em}`;
+      document.getElementById("email-destino-label").textContent = emailContato;
+      document.getElementById("footer-email").textContent = emailContato;
+      document.getElementById("btn-ajude-email").href =
+        `mailto:${emailContato}?subject=${encodeURIComponent("Colaboração - Radar Legislativo Rio Grande")}`;
 
       const todos = [...(dados.executivo || []), ...(dados.vereadores || [])];
       let somaPoliticos = 0;
@@ -460,12 +654,24 @@
         somaPoliticos += c.custoPolitico;
         somaGabinetes += c.custoGabinete;
       });
-      const somaGeral = somaPoliticos + somaGabinetes;
-
-      document.getElementById("global-total-cost").textContent = fmtBRL(somaGeral);
+      document.getElementById("global-total-cost").textContent = fmtBRL(somaPoliticos + somaGabinetes);
       document.getElementById("global-subsidios").textContent = fmtBRL(somaPoliticos);
       document.getElementById("global-gabinetes").textContent = fmtBRL(somaGabinetes);
 
+      // Agenda e Movimentações
+      if (dados.agenda_camara && dados.agenda_camara.length) {
+        document.getElementById("lista-agenda").innerHTML = dados.agenda_camara
+          .map((ev) => `<li><span class="panel-tag">${ev.data} • ${ev.hora}</span> ${ev.evento}</li>`)
+          .join("");
+      }
+      if (dados.ultimas_movimentacoes && dados.ultimas_movimentacoes.length) {
+        document.getElementById("lista-movimentacoes").innerHTML = dados.ultimas_movimentacoes
+          .slice(0, 6)
+          .map((m) => `<li><span class="panel-tag">[${m.politico}]</span><a href="${m.url}" target="_blank" rel="noopener">${m.titulo}</a></li>`)
+          .join("");
+      }
+
+      // Filtros e Form
       const partidos = [...new Set((dados.vereadores || []).map((v) => v.partido))].sort();
       const selectPartido = document.getElementById("filtro-partido");
       partidos.forEach((pt) => {
@@ -475,7 +681,49 @@
         selectPartido.appendChild(opt);
       });
 
-      function renderizar() {
+      const selectVereadorForm = document.getElementById("cid-vereador");
+      (dados.vereadores || []).forEach((v) => {
+        const opt = document.createElement("option");
+        opt.value = `${v.nome_urna} (${v.partido})`;
+        opt.textContent = `${v.nome_urna} (${v.partido})`;
+        selectVereadorForm.appendChild(opt);
+      });
+
+      const muralItens = [...(dados.mural_bairros || [])];
+      function renderizarMural() {
+        const el = document.getElementById("lista-mural");
+        el.innerHTML = muralItens
+          .map(
+            (m) => `
+            <div class="mural-item">
+              <div class="m-head"><span>📍 ${m.bairro} • ${m.autor}</span><span>${m.data}</span></div>
+              <div>${m.mensagem}</div>
+              <div class="m-targets">Direcionado: ${(m.direcionado_para || []).join(", ")}</div>
+            </div>
+          `
+          )
+          .join("");
+      }
+      renderizarMural();
+
+      document.getElementById("form-cidadao").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const autor = document.getElementById("cid-nome").value.trim() || "Morador Anônimo";
+        const bairro = document.getElementById("cid-bairro").value.trim();
+        const alvo = document.getElementById("cid-vereador").value;
+        const msg = document.getElementById("cid-mensagem").value.trim();
+        const hoje = new Date().toLocaleDateString("pt-BR");
+
+        muralItens.unshift({ bairro, autor: `${autor} (Enviado agora)`, data: hoje, direcionado_para: [alvo], mensagem: msg });
+        renderizarMural();
+
+        const assunto = `[Radar Legislativo RG] Demanda - Bairro ${bairro}`;
+        const corpo = `Bairro: ${bairro}\nAutor: ${autor}\nDirecionado para: ${alvo}\nData: ${hoje}\n\nRelato:\n${msg}`;
+        window.location.href = `mailto:${emailContato}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+        e.target.reset();
+      });
+
+      function renderizarCards() {
         const termo = document.getElementById("busca").value.toLowerCase().trim();
         const partidoSel = selectPartido.value;
 
@@ -494,9 +742,9 @@
           .join("");
       }
 
-      document.getElementById("busca").addEventListener("input", renderizar);
-      selectPartido.addEventListener("change", renderizar);
-      renderizar();
+      document.getElementById("busca").addEventListener("input", renderizarCards);
+      selectPartido.addEventListener("change", renderizarCards);
+      renderizarCards();
     }
 
     iniciar();
