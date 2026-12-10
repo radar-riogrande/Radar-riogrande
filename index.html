@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Legislativo — Rio Grande/RS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <header class="bg-emerald-900 text-white shadow-md">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <span class="inline-block bg-emerald-700 text-emerald-100 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-2">
+          Transparência Cidadã • Atualização Diária
+        </span>
+        <h1 class="text-3xl font-bold tracking-tight">Radar Legislativo — Rio Grande/RS</h1>
+        <p class="text-emerald-100 mt-1 text-sm md:text-base">
+          Acompanhe os vereadores, projetos e movimentações da Câmara Municipal do Rio Grande.
+        </p>
+      </div>
+      <div class="bg-emerald-950/60 border border-emerald-700/50 rounded-xl px-4 py-3 text-sm">
+        <p class="text-emerald-300 text-xs uppercase font-semibold">Última sincronização</p>
+        <p id="status-atualizacao" class="font-mono font-medium mt-0.5">Carregando...</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 space-y-10">
+
+    <section class="bg-white p-4 rounded-2xl shadow-sm border border-slate-200 flex flex-col sm:flex-row gap-3">
+      <input
+        id="busca-vereador"
+        type="text"
+        placeholder="Buscar vereador por nome ou partido..."
+        class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+      />
+      <select
+        id="filtro-partido"
+        class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
+      >
+        <option value="">Todos os partidos</option>
+      </select>
+    </section>
+
+    <section>
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl font-bold text-slate-900">Vereadores em Exercício</h2>
+        <span id="contador-vereadores" class="text-sm text-slate-500"></span>
+      </div>
+      <div id="lista-vereadores" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-bold text-slate-900 mb-4">Últimas Movimentações Legislativas</h2>
+      <div id="lista-movimentacoes" class="divide-y divide-slate-100"></div>
+    </section>
+
+    <section id="apoiar" class="bg-gradient-to-br from-emerald-900 to-slate-900 text-white rounded-3xl p-6 md:p-10 shadow-lg">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div class="md:col-span-2 space-y-4">
+          <span class="inline-block bg-amber-400/20 text-amber-300 text-xs font-bold px-3 py-1 rounded-full uppercase">
+            Projeto Independente e Gratuito
+          </span>
+          <h2 class="text-2xl md:text-3xl font-bold">Apoie o Radar Legislativo de Rio Grande</h2>
+          <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+            Este portal é mantido de forma independente para facilitar a fiscalização cidadã em Rio Grande/RS.
+            Qualquer contribuição via Pix ajuda a manter o monitoramento ativo e expandir novas ferramentas de transparência.
+          </p>
+
+          <div class="pt-2">
+            <label class="block text-xs uppercase tracking-wider text-slate-400 mb-1">Chave Pix (Aleatória)</label>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input
+                id="chave-pix-texto"
+                type="text"
+                readonly
+                value="13012e99-1684-49bd-bf5c-32a371386d9d"
+                class="flex-1 bg-slate-800/90 border border-slate-700 text-emerald-300 font-mono text-xs sm:text-sm px-3 py-2.5 rounded-xl"
+              />
+              <button
+                onclick="copiarPix()"
+                id="btn-copiar"
+                class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-5 py-2.5 rounded-xl transition cursor-pointer"
+              >
+                Copiar Pix
+              </button>
+            </div>
+            <p id="aviso-copia" class="text-xs text-emerald-300 mt-2 hidden">Código Pix Copia e Cola copiado para a área de transferência!</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center justify-center bg-white p-5 rounded-2xl text-slate-900 shadow-inner">
+          <div id="qrcode-pix" class="p-2 bg-white rounded-lg"></div>
+          <p class="text-xs font-semibold text-slate-600 mt-3 text-center">Escaneie com o app do seu banco</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center text-xs text-slate-500 py-8 px-4">
+    Dados públicos coletados automaticamente do portal oficial da Câmara Municipal do Rio Grande (riogrande.rs.leg.br).
+  </footer>
+
+  <script>
+    function crc16(str) {
+      let crc = 0xFFFF;
+      for (let i = 0; i < str.length; i++) {
+        crc ^= str.charCodeAt(i) << 8;
+        for (let j = 0; j < 8; j++) {
+          crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
+        }
+      }
+      return (crc & 0xFFFF).toString(16).toUpperCase().padStart(4, '0');
+    }
+
+    function montarCampoEMV(id, valor) {
+      const len = String(valor.length).padStart(2, '0');
+      return `${id}${len}${valor}`;
+    }
+
+    function gerarPayloadPix(chave, nomeRecebedor = "RADAR RIO GRANDE", cidade = "RIO GRANDE") {
+      const gui = montarCampoEMV("00", "br.gov.bcb.pix");
+      const key = montarCampoEMV("01", chave);
+      const merchantAccount = montarCampoEMV("26", gui + key);
+
+      const payloadSemCRC =
+        montarCampoEMV("00", "01") +
+        merchantAccount +
+        montarCampoEMV("52", "0000") +
+        montarCampoEMV("53", "986") +
+        montarCampoEMV("58", "BR") +
+        montarCampoEMV("59", nomeRecebedor.substring(0, 25)) +
+        montarCampoEMV("60", cidade.substring(0, 15)) +
+        montarCampoEMV("62", montarCampoEMV("05", "***")) +
+        "6304";
+
+      return payloadSemCRC + crc16(payloadSemCRC);
+    }
+
+    const CHAVE_PIX = "13012e99-1684-49bd-bf5c-32a371386d9d";
+    const payloadPixOficial = gerarPayloadPix(CHAVE_PIX);
+
+    new QRCode(document.getElementById("qrcode-pix"), {
+      text: payloadPixOficial,
+      width: 190,
+      height: 190,
+      colorDark: "#064e3b",
+      colorLight: "#ffffff",
+      correctLevel: QRCode.CorrectLevel.M
+    });
+
+    function copiarPix() {
+      navigator.clipboard.writeText(payloadPixOficial).then(() => {
+        const aviso = document.getElementById("aviso-copia");
+        aviso.classList.remove("hidden");
+        setTimeout(() => aviso.classList.add("hidden"), 4000);
+      });
+    }
+
+    let todosVereadores = [];
+
+    function renderizarVereadores(lista) {
+      const container = document.getElementById("lista-vereadores");
+      const contador = document.getElementById("contador-vereadores");
+      contador.textContent = `${lista.length} parlamentar(es) exibido(s)`;
+
+      if (!lista.length) {
+        container.innerHTML = `
+          <div class="col-span-full bg-white p-8 rounded-2xl border border-slate-200 text-center text-slate-500">
+            Nenhum dado carregado ainda. Execute a Action no GitHub para puxar os dados da Câmara.
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = lista.map(v => `
+        <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-4">
+              <img
+                src="${v.foto || 'https://ui-avatars.com/api/?name=' + encodeURIComponent(v.nome) + '&background=065f46&color=fff'}"
+                alt="${v.nome}"
+                class="w-16 h-16 rounded-full object-cover border-2 border-emerald-600 bg-slate-100"
+                onerror="this.src='https://ui-avatars.com/api/?name=${encodeURIComponent(v.nome)}&background=065f46&color=fff'"
+              />
+              <div>
+                <span class="inline-block text-xs font-bold px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">
+                  ${v.partido}
+                </span>
+                <h3 class="font-bold text-slate-900 text-lg leading-snug mt-1">${v.nome}</h3>
+              </div>
+            </div>
+
+            <div class="mt-4 pt-4 border-t border-slate-100">
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Atividades Recentes</p>
+              ${v.atividades && v.atividades.length
+                ? `<ul class="space-y-2 text-sm text-slate-600">
+                    ${v.atividades.map(a => `
+                      <li class="line-clamp-2">• <a href="${a.url}" target="_blank" class="hover:text-emerald-700 underline">${a.titulo}</a></li>
+                    `).join("")}
+                   </ul>`
+                : `<p class="text-xs text-slate-400 italic">Sem citações diretas nas últimas publicações coletadas.</p>`
+              }
+            </div>
+          </div>
+
+          <a
+            href="${v.perfil_url}"
+            target="_blank"
+            class="mt-5 block text-center text-sm font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 py-2 rounded-xl transition"
+          >
+            Ver perfil oficial na Câmara →
+          </a>
+        </article>
+      `).join("");
+    }
+
+    function aplicarFiltros() {
+      const termo = document.getElementById("busca-vereador").value.toLowerCase();
+      const partido = document.getElementById("filtro-partido").value;
+
+      const filtrados = todosVereadores.filter(v => {
+        const bateTexto = v.nome.toLowerCase().includes(termo) || v.partido.toLowerCase().includes(termo);
+        const batePartido = !partido || v.partido === partido;
+        return bateTexto && batePartido;
+      });
+
+      renderizarVereadores(filtrados);
+    }
+
+    async function iniciar() {
+      try {
+        const resp = await fetch("dados.json?v=" + Date.now());
+        const dados = await resp.json();
+
+        document.getElementById("status-atualizacao").textContent = dados.atualizado_em;
+        todosVereadores = dados.vereadores || [];
+
+        const partidos = [...new Set(todosVereadores.map(v => v.partido))].sort();
+        const selectPartido = document.getElementById("filtro-partido");
+        partidos.forEach(p => {
+          const opt = document.createElement("option");
+          opt.value = p;
+          opt.textContent = p;
+          selectPartido.appendChild(opt);
+        });
+
+        renderizarVereadores(todosVereadores);
+
+        const movContainer = document.getElementById("lista-movimentacoes");
+        const movs = dados.ultimas_movimentacoes || [];
+        movContainer.innerHTML = movs.length
+          ? movs.map(m => `
+              <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <p class="text-sm font-medium text-slate-800">${m.titulo}</p>
+                <a href="${m.url}" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline shrink-0">
+                  Acessar documento →
+                </a>
+              </div>
+            `).join("")
+          : `<p class="text-sm text-slate-500 py-4">Nenhuma movimentação registrada ainda.</p>`;
+
+      } catch (e) {
+        document.getElementById("status-atualizacao").textContent = "Erro ao ler dados.json";
+      }
+    }
+
+    document.getElementById("busca-vereador").addEventListener("input", aplicarFiltros);
+    document.getElementById("filtro-partido").addEventListener("change", aplicarFiltros);
+    iniciar();
+  </script>
+</body>
+</html>
