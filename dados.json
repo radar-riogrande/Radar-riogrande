@@ -1,8 +1,202 @@
 {
   "cidade": "Rio Grande - RS",
   "fonte": "https://www.riogrande.rs.leg.br",
-  "atualizado_em": "10/12/2026 às 14:34",
-  "total_vereadores": 0,
-  "vereadores": [],
-  "ultimas_movimentacoes": []
+  "atualizado_em": "10/12/2026 — Base 19ª Legislatura (2025-2028)",
+  "total_vereadores": 21,
+  "vereadores": [
+    {
+      "nome": "Paulo Rogério Mattos Gomes (Rogério Gomes)",
+      "partido": "CIDADANIA",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": [
+        {
+          "titulo": "Presidente da Mesa Diretora (2026) — Câmara Municipal do Rio Grande",
+          "resumo": "Presidência dos trabalhos legislativos e representação institucional da Câmara em 2026.",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+        }
+      ]
+    },
+    {
+      "nome": "José Antônio da Silva (Repolhinho)",
+      "partido": "PSDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": [
+        {
+          "titulo": "1º Vice-Presidente da Mesa Diretora (2026)",
+          "resumo": "Integração na Mesa Diretora da Câmara Municipal do Rio Grande no exercício de 2026.",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+        }
+      ]
+    },
+    {
+      "nome": "Fábio de Oliveira Domingues (Fabinho)",
+      "partido": "PSD",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": [
+        {
+          "titulo": "2º Vice-Presidente da Mesa Diretora (2026)",
+          "resumo": "Integração na Mesa Diretora da Câmara Municipal do Rio Grande no exercício de 2026.",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+        }
+      ]
+    },
+    {
+      "nome": "Maria Regina da Conceição Moraes (Professora Regininha)",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": [
+        {
+          "titulo": "1ª Secretária da Mesa Diretora (2026)",
+          "resumo": "Atuação na Mesa Diretora da Câmara Municipal do Rio Grande em 2026.",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+        }
+      ]
+    },
+    {
+      "nome": "Rubilar Borges Tavares Junior (Juquinha)",
+      "partido": "PSB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": [
+        {
+          "titulo": "2º Secretário da Mesa Diretora (2026)",
+          "resumo": "Atuação na Mesa Diretora da Câmara Municipal do Rio Grande em 2026.",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+        }
+      ]
+    },
+    {
+      "nome": "Ângelo Fernando Silva Ribeiro (Nando Ribeiro)",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Denise Rodrigues Marques (Professora Denise Marques)",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Ênio Duarte Fernandez Júnior (Eninho)",
+      "partido": "MDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Filipe de Oliveira Branco",
+      "partido": "MDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Flavio Veleda Maciel",
+      "partido": "PL",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Giovani Bastos Moralles",
+      "partido": "PRD",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Glauber Nunes Pedroso",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Jefferson Bonilha Mendes (Lary)",
+      "partido": "MDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Júlio César Lamim Martins de Oliveira (Júlio Lamim)",
+      "partido": "UNIÃO",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Laura Tais Machado Fagundes (Laurinha)",
+      "partido": "MDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Luciano da Silva Figueiredo (Luka)",
+      "partido": "PSDB",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Luiz Francisco Spotorno",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Nilton Mendes Machado (Nilton Machado)",
+      "partido": "REPUBLICANOS",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Rovam Simões Gonçalves de Castro (Rovam Castro)",
+      "partido": "PT",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Salomão Moraes",
+      "partido": "PL",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Vergilio Franz Souza (Gaúcho dos Bairros)",
+      "partido": "PP",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    }
+  ],
+  "ultimas_movimentacoes": [
+    {
+      "titulo": "Divulgado o resultado da seleção da 8ª edição da “Lei do Livro” (17/11/2026)",
+      "resumo": "Publicação institucional no portal da Câmara Municipal do Rio Grande.",
+      "url": "https://www.riogrande.rs.leg.br/"
+    },
+    {
+      "titulo": "Câmara promove atividade em alusão ao Dia da Consciência Negra (16/11/2026)",
+      "resumo": "Atividade institucional registrada no portal da Câmara Municipal do Rio Grande.",
+      "url": "https://www.riogrande.rs.leg.br/"
+    },
+    {
+      "titulo": "Escola do Legislativo promove workshop de primeiros socorros (11/11/2026)",
+      "resumo": "Iniciativa formativa divulgada no portal oficial da Câmara.",
+      "url": "https://www.riogrande.rs.leg.br/"
+    }
+  ]
 }
