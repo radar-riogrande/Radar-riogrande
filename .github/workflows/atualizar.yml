@@ -2,7 +2,7 @@ name: Atualizar Dados da Câmara de Rio Grande
 
 on:
   schedule:
-    - cron: '0 9 * * *'
+    - cron: '0 10,22 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,7 +23,7 @@ jobs:
       - name: Instalar dependências
         run: pip install requests beautifulsoup4
 
-      - name: Executar coleta de dados
+      - name: Executar coleta de dados e notícias locais
         run: python scraper.py
 
       - name: Salvar alterações no dados.json
@@ -31,5 +31,5 @@ jobs:
           git config user.name "Radar Rio Grande Bot"
           git config user.email "bot@users.noreply.github.com"
           git add dados.json
-          git commit -m "Atualização diária automática" || exit 0
+          git commit -m "Atualização automática (2x/dia)" || exit 0
           git push
