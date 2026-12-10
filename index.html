@@ -359,13 +359,13 @@
       const salarioTexto =
         c.bruto > 0
           ? `${fmtBRL(c.bruto)} <small style="color:var(--muted)">(Líq: ${liquidoLabel})</small>`
-          : `<span style="color:var(--muted)">A confirmar</span>`;
+          : `<span style="color:var(--muted)">A conferir</span>`;
 
       const gabineteTexto = isExecutivo
         ? `<span style="color:var(--muted)">Estrutura do Executivo</span>`
         : c.qtdAssessores > 0 || c.gabMensal > 0
         ? `${c.qtdAssessores} assessores • ${fmtBRL(c.gabMensal)}/mês`
-        : `<span style="color:var(--muted)">A confirmar</span>`;
+        : `<span style="color:var(--muted)">A conferir</span>`;
 
       const atividadesHtml =
         p.atividades && p.atividades.length
@@ -382,10 +382,20 @@
           ? `<div class="meta-line"><strong>Bairros:</strong> ${p.bairros_atuacao.join(", ")}</div>`
           : "";
 
-      const presencaHtml =
-        !isExecutivo && p.presenca
-          ? `<div class="meta-line"><strong>Plenário:</strong> ${p.presenca.presentes}/${p.presenca.total} • Última sessão: ${p.presenca.ultima_sessao}</div>`
-          : "";
+      const pres = p.presenca || {};
+      const temPlacarValido =
+        typeof pres.presentes === "number" &&
+        typeof pres.total === "number" &&
+        pres.total > 0;
+      const placarTexto = temPlacarValido ? `${pres.presentes}/${pres.total}` : "A conferir";
+      const ultimaSessaoTexto =
+        pres.ultima_sessao && pres.ultima_sessao !== "Aguardando sincronização"
+          ? pres.ultima_sessao
+          : "A conferir";
+
+      const presencaHtml = !isExecutivo
+        ? `<div class="meta-line"><strong>Plenário:</strong> ${placarTexto} • Última sessão: ${ultimaSessaoTexto}</div>`
+        : "";
 
       return `
         <article class="card">
