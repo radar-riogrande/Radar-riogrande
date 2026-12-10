@@ -15,7 +15,6 @@ HEADERS = {
 }
 
 URL_CAMARA = "https://www.riogrande.rs.leg.br"
-URL_PREFEITURA = "https://www.riogrande.rs.gov.br"
 
 
 def normalizar_texto(txt: str) -> str:
@@ -75,16 +74,17 @@ def buscar_google_news_rss(query: str, limite: int = 5):
 
 
 def raspar_portal_camara(dados: dict):
-    """Lê Últimas Notícias, Agenda de Eventos e fotos oficiais da Home de riogrande.rs.leg.br."""
+    """Lê Últimas Notícias, Agenda de Eventos, referências de sessões e fotos da Home."""
     noticias_camara = []
     agenda = []
+    sessoes_encontradas = []
     try:
         resp = requests.get(URL_CAMARA, headers=HEADERS, timeout=20)
         if resp.status_code != 200:
-            return noticias_camara, agenda
+            return noticias_camara, agenda, sessoes_encontradas
         soup = BeautifulSoup(resp.text, "html.parser")
 
-        # 1. Tenta complementar fotos faltantes diretamente das tags <img> da Home da Câmara
+        # 1. Complementa fotos faltantes a partir da Home
         mapa_imgs = {}
         for img in soup.find_all("img"):
             alt = normalizar_texto(img.get("alt") or "")
@@ -102,12 +102,13 @@ def raspar_portal_camara(dados: dict):
                         v["foto"] = img_url
                         break
 
-        # 2. Captura links de notícias oficiais da Câmara
+        # 2. Captura links de notícias e documentos de sessão da Câmara
         for a in soup.find_all("a", href=True):
             href = a["href"]
             texto = " ".join(a.get_text(" ", strip=True).split())
+            full_url = URL_CAMARA + href if href.startswith("/") else href
+
             if "/noticia/" in href and len(texto) > 20 and "ler mais" not in texto.lower():
-                full_url = URL_CAMARA + href if href.startswith("/") else href
                 if not any(n["url"] == full_url for n in noticias_camara):
                     noticias_camara.append({
                         "titulo": texto[:180],
@@ -115,6 +116,15 @@ def raspar_portal_camara(dados: dict):
                         "fonte": "Câmara Municipal RG",
                         "data": datetime.now(FUSO_BR).strftime("%d/%m/%Y"),
                         "timestamp": int(datetime.now(FUSO_BR).timestamp())
+                    })
+
+            if any(k in normalizar_texto(href + " " + texto) for k in ["sessao", "sessoes", "ata", "pauta"]):
+                if len(texto) > 5:
+                    data_match = re.search(r"\b\d{2}/\d{2}/202[5-8]\b", texto)
+                    sessoes_encontradas.append({
+                        "titulo": texto[:160],
+                        "url": full_url,
+                        "data": data_match.group(0) if data_match else ""
                     })
 
         # 3. Captura Agenda de Eventos da Home
@@ -126,23 +136,66 @@ def raspar_portal_camara(dados: dict):
                 mes_ano = linhas[i - 1] if i >= 1 else ""
                 desc = linhas[i + 1] if i + 1 < len(linhas) else ""
                 if len(desc) > 10 and len(agenda) < 5:
+                    data_ev = f"{dia}/{mes_ano}".strip()
                     agenda.append({
-                        "data": f"{dia}/{mes_ano}",
+                        "data": data_ev,
                         "hora": linha,
                         "evento": desc[:140]
                     })
+                    if "sess" in normalizar_texto(desc):
+                        sessoes_encontradas.append({
+                            "titulo": desc[:140],
+                            "url": URL_CAMARA,
+                            "data": data_ev
+                        })
     except Exception as e:
         print(f"[AVISO] Erro ao ler portal da Câmara: {e}")
 
-    return noticias_camara[:10], agenda
+    return noticias_camara[:10], agenda, sessoes_encontradas
 
 
-def atualizar_politico(politico: dict, extras_query: str, noticias_oficiais: list, meses_mandato: int):
+def atualizar_sessoes_vereador(vereador: dict, sessoes_encontradas: list, atividades: list):
+    """Atualiza apenas quando houver dado confiável; caso contrário mantém 'A conferir'."""
+    presenca = vereador.setdefault("presenca", {})
+    nome_urna = normalizar_texto(vereador.get("nome_urna", ""))
+
+    # Só mantém presentes/total se já houver números positivos confirmados manualmente
+    presentes_atual = presenca.get("presentes")
+    total_atual = presenca.get("total")
+    if not (isinstance(presentes_atual, int) and isinstance(total_atual, int) and total_atual > 0):
+        presenca["presentes"] = "A conferir"
+        presenca["total"] = "A conferir"
+
+    # Tenta achar data de sessão vinculada ao vereador ou sessão recente com data
+    data_sessao = ""
+    for s in sessoes_encontradas:
+        if nome_urna and nome_urna in normalizar_texto(s.get("titulo", "")) and s.get("data"):
+            data_sessao = s["data"]
+            break
+
+    if not data_sessao:
+        for s in sessoes_encontradas:
+            if s.get("data"):
+                data_sessao = s["data"]
+                break
+
+    if not data_sessao:
+        for at in atividades:
+            if "sess" in normalizar_texto(at.get("titulo", "")) and at.get("data"):
+                data_sessao = at["data"].split(" ")[0]
+                break
+
+    if data_sessao:
+        presenca["ultima_sessao"] = data_sessao
+    elif not presenca.get("ultima_sessao") or presenca.get("ultima_sessao") == "Aguardando sincronização":
+        presenca["ultima_sessao"] = "A conferir"
+
+
+def atualizar_politico(politico: dict, extras_query: str, noticias_oficiais: list, meses_mandato: int, sessoes_encontradas: list):
     nome_urna = politico.get("nome_urna", "")
     nome_completo = politico.get("nome", "")
     termo = nome_urna if len(nome_urna) >= 4 else nome_completo
 
-    # Busca apenas no mandato atual (2025 em diante)
     q_imprensa = f'"{termo}" ("Rio Grande" OR "{extras_query}") after:2025-01-01'
     q_redes = f'"{termo}" "Rio Grande" (site:instagram.com OR site:facebook.com) after:2025-01-01'
 
@@ -152,13 +205,11 @@ def atualizar_politico(politico: dict, extras_query: str, noticias_oficiais: lis
     achados.extend(buscar_google_news_rss(q_redes, limite=2))
     time.sleep(0.4)
 
-    # Cruza com notícias oficiais da Câmara que citem o parlamentar
     termo_norm = normalizar_texto(termo)
     for n_of in noticias_oficiais:
         if termo_norm and termo_norm in normalizar_texto(n_of["titulo"]):
             achados.append(n_of)
 
-    # Deduplica e ordena do mais recente para o mais antigo
     vistos = set()
     atividades_unicas = []
     for item in sorted(achados, key=lambda x: x["timestamp"], reverse=True):
@@ -173,10 +224,12 @@ def atualizar_politico(politico: dict, extras_query: str, noticias_oficiais: lis
         politico["ultima_noticia_ts"] = mais_nova["timestamp"]
         politico["ultima_noticia_data"] = mais_nova["data"].split(" ")[0]
 
-    # Atualiza contagem automática de meses exercidos no mandato (preservando licenças manuais se menores)
     fin = politico.setdefault("financeiro", {})
-    if fin.get("meses_exercidos", 0) == 0:
+    if not fin.get("meses_exercidos"):
         fin["meses_exercidos"] = meses_mandato
+
+    if "presenca" in politico:
+        atualizar_sessoes_vereador(politico, sessoes_encontradas, politico.get("atividades", []))
 
 
 def main():
@@ -185,7 +238,7 @@ def main():
 
     agora_br = datetime.now(FUSO_BR)
     meses_mandato = calcular_meses_mandato(dados.get("inicio_mandato", "2025-01-01"))
-    noticias_camara, agenda_camara = raspar_portal_camara(dados)
+    noticias_camara, agenda_camara, sessoes_encontradas = raspar_portal_camara(dados)
 
     if agenda_camara:
         dados["agenda_camara"] = agenda_camara
@@ -193,22 +246,20 @@ def main():
     todos_eventos = []
 
     for exec_p in dados.get("executivo", []):
-        atualizar_politico(exec_p, "Prefeitura", noticias_camara, meses_mandato)
+        atualizar_politico(exec_p, "Prefeitura", noticias_camara, meses_mandato, sessoes_encontradas)
         for at in exec_p.get("atividades", []):
             todos_eventos.append({**at, "politico": exec_p["nome_urna"]})
 
     for ver in dados.get("vereadores", []):
-        atualizar_politico(ver, "Câmara", noticias_camara, meses_mandato)
+        atualizar_politico(ver, "Câmara", noticias_camara, meses_mandato, sessoes_encontradas)
         for at in ver.get("atividades", []):
             todos_eventos.append({**at, "politico": ver["nome_urna"]})
 
-    # Ordena vereadores pelos mais ativos recentemente no mandato atual
     dados["vereadores"].sort(
         key=lambda v: (v.get("ultima_noticia_ts", 0), 1 if v.get("cargo_mesa") else 0),
         reverse=True
     )
 
-    # Atualiza feed global de últimas movimentações
     vistos_global = set()
     mov_globais = []
     for ev in sorted(todos_eventos, key=lambda x: x["timestamp"], reverse=True):
