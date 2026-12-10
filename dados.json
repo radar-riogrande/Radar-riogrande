@@ -1,202 +1,292 @@
 {
   "cidade": "Rio Grande - RS",
   "fonte": "https://www.riogrande.rs.leg.br",
-  "atualizado_em": "10/12/2026 — Base 19ª Legislatura (2025-2028)",
+  "atualizado_em": "10/12/2026 — Aguardando sincronização das fontes locais",
   "total_vereadores": 21,
   "vereadores": [
     {
-      "nome": "Paulo Rogério Mattos Gomes (Rogério Gomes)",
+      "nome": "Paulo Rogério Mattos Gomes",
+      "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
+      "cargo_mesa": "Presidente da Câmara (2026)",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [
+        { "nome": "Consultar equipe comissionada no Portal da Transparência", "cargo": "Chefia de Gabinete / Assessoria" }
+      ],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": [
         {
-          "titulo": "Presidente da Mesa Diretora (2026) — Câmara Municipal do Rio Grande",
-          "resumo": "Presidência dos trabalhos legislativos e representação institucional da Câmara em 2026.",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
+          "titulo": "Presidente da Mesa Diretora da Câmara Municipal (2026)",
+          "fonte": "Câmara RG",
+          "data": "2026",
+          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura",
+          "fixa": true
         }
       ]
     },
     {
-      "nome": "José Antônio da Silva (Repolhinho)",
+      "nome": "José Antônio da Silva",
+      "nome_urna": "Repolhinho",
       "partido": "PSDB",
+      "cargo_mesa": "1º Vice-Presidente (2026)",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "1º Vice-Presidente da Mesa Diretora (2026)",
-          "resumo": "Integração na Mesa Diretora da Câmara Municipal do Rio Grande no exercício de 2026.",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
-        }
-      ]
+      "atividades": []
     },
     {
-      "nome": "Fábio de Oliveira Domingues (Fabinho)",
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
       "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "2º Vice-Presidente da Mesa Diretora (2026)",
-          "resumo": "Integração na Mesa Diretora da Câmara Municipal do Rio Grande no exercício de 2026.",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
-        }
-      ]
+      "atividades": []
     },
     {
-      "nome": "Maria Regina da Conceição Moraes (Professora Regininha)",
+      "nome": "Maria Regina da Conceição Moraes",
+      "nome_urna": "Professora Regininha",
       "partido": "PT",
+      "cargo_mesa": "1ª Secretária (2026)",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "1ª Secretária da Mesa Diretora (2026)",
-          "resumo": "Atuação na Mesa Diretora da Câmara Municipal do Rio Grande em 2026.",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
-        }
-      ]
+      "atividades": []
     },
     {
-      "nome": "Rubilar Borges Tavares Junior (Juquinha)",
+      "nome": "Rubilar Borges Tavares Junior",
+      "nome_urna": "Juquinha",
       "partido": "PSB",
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "2º Secretário da Mesa Diretora (2026)",
-          "resumo": "Atuação na Mesa Diretora da Câmara Municipal do Rio Grande em 2026.",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura"
-        }
-      ]
-    },
-    {
-      "nome": "Ângelo Fernando Silva Ribeiro (Nando Ribeiro)",
-      "partido": "PT",
+      "cargo_mesa": "2º Secretário (2026)",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Denise Rodrigues Marques (Professora Denise Marques)",
+      "nome": "Ângelo Fernando Silva Ribeiro",
+      "nome_urna": "Nando Ribeiro",
       "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Ênio Duarte Fernandez Júnior (Eninho)",
+      "nome": "Denise Rodrigues Marques",
+      "nome_urna": "Professora Denise Marques",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "atividades": []
+    },
+    {
+      "nome": "Ênio Duarte Fernandez Júnior",
+      "nome_urna": "Eninho",
       "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Filipe de Oliveira Branco",
+      "nome_urna": "Filipe Branco",
       "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Flavio Veleda Maciel",
+      "nome_urna": "Flavio Maciel",
       "partido": "PL",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Giovani Bastos Moralles",
+      "nome_urna": "Giovani Moralles",
       "partido": "PRD",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Glauber Nunes Pedroso",
+      "nome_urna": "Glauber Pedroso",
       "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Jefferson Bonilha Mendes (Lary)",
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
       "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Júlio César Lamim Martins de Oliveira (Júlio Lamim)",
+      "nome": "Júlio César Lamim Martins de Oliveira",
+      "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Laura Tais Machado Fagundes (Laurinha)",
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
       "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Luciano da Silva Figueiredo (Luka)",
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
       "partido": "PSDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Luiz Francisco Spotorno",
+      "nome_urna": "Luiz Francisco Spotorno",
       "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Nilton Mendes Machado (Nilton Machado)",
+      "nome": "Nilton Mendes Machado",
+      "nome_urna": "Nilton Machado",
       "partido": "REPUBLICANOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Rovam Simões Gonçalves de Castro (Rovam Castro)",
+      "nome": "Rovam Simões Gonçalves de Castro",
+      "nome_urna": "Rovam Castro",
       "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
       "nome": "Salomão Moraes",
+      "nome_urna": "Salomão Moraes",
       "partido": "PL",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     },
     {
-      "nome": "Vergilio Franz Souza (Gaúcho dos Bairros)",
+      "nome": "Vergilio Franz Souza",
+      "nome_urna": "Gaúcho dos Bairros",
       "partido": "PP",
+      "cargo_mesa": "",
+      "bens_declarados": "Consultar TSE 2024",
+      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "telefone_gabinete": "(53) 3233-8500",
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "atividades": []
     }
   ],
-  "ultimas_movimentacoes": [
-    {
-      "titulo": "Divulgado o resultado da seleção da 8ª edição da “Lei do Livro” (17/11/2026)",
-      "resumo": "Publicação institucional no portal da Câmara Municipal do Rio Grande.",
-      "url": "https://www.riogrande.rs.leg.br/"
-    },
-    {
-      "titulo": "Câmara promove atividade em alusão ao Dia da Consciência Negra (16/11/2026)",
-      "resumo": "Atividade institucional registrada no portal da Câmara Municipal do Rio Grande.",
-      "url": "https://www.riogrande.rs.leg.br/"
-    },
-    {
-      "titulo": "Escola do Legislativo promove workshop de primeiros socorros (11/11/2026)",
-      "resumo": "Iniciativa formativa divulgada no portal oficial da Câmara.",
-      "url": "https://www.riogrande.rs.leg.br/"
-    }
-  ]
+  "ultimas_movimentacoes": []
 }
