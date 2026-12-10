@@ -3,794 +3,483 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Radar Legislativo — Rio Grande/RS</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-</head>
-<body class="bg-slate-100 text-slate-800 antialiased">
+  <title>Radar Legislativo — Rio Grande/RS (2025–2028)</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --card-border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a855f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 60px;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      border-bottom: 1px solid var(--card-border);
+      padding: 24px 20px;
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .brand h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand h1 span { color: var(--accent); }
+    .brand p { color: var(--muted); font-size: 0.9rem; margin-top: 2px; }
+    .sync-badge {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
 
-  <!-- Cabeçalho Principal -->
-  <header class="bg-emerald-950 text-white shadow-lg border-b border-emerald-800">
-    <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-      <div>
-        <div class="flex flex-wrap items-center gap-2 mb-2">
-          <span class="bg-emerald-700 text-emerald-100 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase tracking-wider">
-            Transparência Cidadã • Diário de Atuação
-          </span>
-          <a
-            href="mailto:radar.legislativo.riogrande@gmail.com?subject=Colabora%C3%A7%C3%A3o%20-%20Radar%20Rio%20Grande"
-            class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-[11px] font-bold px-2.5 py-0.5 rounded-full transition"
-          >
-            ✉ Tem informação? Envie por e-mail
-          </a>
+    /* Placar Global Financeiro no Topo */
+    .global-cost-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(239, 68, 68, 0.1));
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: 14px;
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      align-items: center;
+    }
+    .global-cost-main .label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #fcd34d;
+      font-weight: 700;
+    }
+    .global-cost-main .value {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 4px;
+    }
+    .global-cost-main .sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .global-cost-item {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .global-cost-item .k { font-size: 0.76rem; color: var(--muted); }
+    .global-cost-item .v { font-size: 1.1rem; font-weight: 700; color: var(--text); margin-top: 2px; }
+
+    /* Filtros */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 24px 0 18px;
+    }
+    .controls input, .controls select {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+    }
+    .controls input { flex: 1; min-width: 240px; }
+
+    .section-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin: 28px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: #374151; }
+
+    .card-header { display: flex; gap: 14px; align-items: center; }
+    .avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #1f2937;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+    }
+    .avatar-placeholder {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: #1e293b;
+      border: 2px dashed #475569;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+    .info h3 { font-size: 1.05rem; font-weight: 700; }
+    .info .nome-civil { font-size: 0.78rem; color: var(--muted); }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: #1f2937;
+      color: #e5e7eb;
+    }
+    .badge.mesa { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.4); }
+    .badge.ativo { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge.inativo { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+
+    /* Bloco Financeiro Detalhado */
+    .finance-box {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.83rem;
+    }
+    .fin-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .fin-row .lbl { color: var(--muted); }
+    .fin-row .val { font-weight: 600; color: var(--text); text-align: right; }
+    .fin-gabinete {
+      border-top: 1px dashed #334155;
+      border-bottom: 1px dashed #334155;
+      padding: 7px 0;
+    }
+    .fin-total-cidadao {
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 8px;
+      padding: 9px 10px;
+      margin-top: 2px;
+    }
+    .fin-total-cidadao .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .fin-total-cidadao .titulo {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #fcd34d;
+      text-transform: uppercase;
+    }
+    .fin-total-cidadao .montante {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .fin-total-cidadao .periodo {
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .meta-line { font-size: 0.8rem; color: var(--muted); }
+    .meta-line strong { color: var(--text); }
+
+    .atividades-list {
+      border-top: 1px solid var(--card-border);
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .atividades-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.8rem;
+      display: block;
+    }
+    .atividades-list a:hover { text-decoration: underline; }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+    }
+    .card-footer a { color: var(--muted); text-decoration: none; }
+    .card-footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="top-bar">
+        <div class="brand">
+          <h1>Radar Legislativo <span>Rio Grande/RS</span></h1>
+          <p>Monitoramento Cívico, Atividade Parlamentar e Transparência Financeira (Mandato 2025–2028)</p>
         </div>
-        <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">Radar Legislativo — Rio Grande/RS</h1>
-        <p class="text-emerald-200/90 mt-1 text-xs md:text-sm">
-          Acompanhamento diário do trabalho dos vereadores, Prefeitura e demandas dos bairros de Rio Grande.
-        </p>
+        <div class="sync-badge" id="sync-status">Carregando dados...</div>
       </div>
-      <div class="bg-emerald-900/70 border border-emerald-700/60 rounded-xl px-4 py-2.5 text-xs shrink-0">
-        <p class="text-emerald-300 uppercase font-bold text-[10px]">Última sincronização automática</p>
-        <p id="status-atualizacao" class="font-mono font-semibold text-sm mt-0.5">Carregando...</p>
+
+      <div class="global-cost-banner">
+        <div class="global-cost-main">
+          <div class="label">Custo total para o cidadão até o momento (Executivo + 21 Vereadores)</div>
+          <div class="value" id="global-total-cost">R$ 0,00</div>
+          <div class="sub" id="global-period-label">Acumulado desde Janeiro de 2025 (Legislatura 2025–2028)</div>
+        </div>
+        <div class="global-cost-item">
+          <div class="k">Subsídios + Diárias Acumuladas</div>
+          <div class="v" id="global-subsidios">R$ 0,00</div>
+        </div>
+        <div class="global-cost-item">
+          <div class="k">Estrutura de Gabinetes (Assessores)</div>
+          <div class="v" id="global-gabinetes">R$ 0,00</div>
+        </div>
       </div>
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 py-6 space-y-8">
-
-    <!-- Cronômetro em Tempo Real (Opção 2) -->
-    <section id="card-cronometro" class="bg-slate-900 text-white rounded-3xl p-6 shadow-xl border-2 border-slate-700 transition-colors">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div class="space-y-2 max-w-2xl">
-          <div class="flex items-center gap-2">
-            <span id="badge-status-relogio" class="inline-block w-3 h-3 rounded-full bg-amber-400 animate-ping"></span>
-            <span class="text-xs font-bold uppercase tracking-widest text-slate-300">Monitor de Atividade na Imprensa Local</span>
-          </div>
-          <h2 class="text-lg md:text-xl font-extrabold text-white">
-            Há quanto tempo nenhum político de Rio Grande aparece fazendo algo na imprensa local:
-          </h2>
-          <p id="detalhe-ultima-imprensa" class="text-xs md:text-sm text-slate-300 leading-relaxed">
-            Aguardando primeira sincronização dos portais locais...
-          </p>
-        </div>
-
-        <div class="grid grid-cols-4 gap-2 sm:gap-3 text-center shrink-0">
-          <div class="bg-black/40 border border-white/10 rounded-2xl px-3 py-3 min-w-[68px]">
-            <span id="relogio-dias" class="block font-mono text-2xl md:text-3xl font-black text-amber-400">--</span>
-            <span class="text-[10px] uppercase tracking-wider text-slate-400">Dias</span>
-          </div>
-          <div class="bg-black/40 border border-white/10 rounded-2xl px-3 py-3 min-w-[68px]">
-            <span id="relogio-horas" class="block font-mono text-2xl md:text-3xl font-black text-amber-400">--</span>
-            <span class="text-[10px] uppercase tracking-wider text-slate-400">Horas</span>
-          </div>
-          <div class="bg-black/40 border border-white/10 rounded-2xl px-3 py-3 min-w-[68px]">
-            <span id="relogio-minutos" class="block font-mono text-2xl md:text-3xl font-black text-amber-400">--</span>
-            <span class="text-[10px] uppercase tracking-wider text-slate-400">Min</span>
-          </div>
-          <div class="bg-black/40 border border-white/10 rounded-2xl px-3 py-3 min-w-[68px]">
-            <span id="relogio-segundos" class="block font-mono text-2xl md:text-3xl font-black text-amber-400">--</span>
-            <span class="text-[10px] uppercase tracking-wider text-slate-400">Seg</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bloco Executivo Municipal (Prefeita e Vice) -->
-    <section>
-      <div class="flex items-center justify-between mb-3">
-        <h2 class="text-lg md:text-xl font-bold text-slate-900">Poder Executivo Municipal (2025–2028)</h2>
-        <span class="text-xs text-slate-500">Prefeitura do Rio Grande</span>
-      </div>
-      <div id="lista-executivo" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
-    </section>
-
-    <!-- Filtros de Busca dos Vereadores -->
-    <section class="bg-white p-3.5 rounded-2xl shadow-sm border border-slate-200 flex flex-col md:flex-row gap-3">
-      <input
-        id="busca-vereador"
-        type="text"
-        placeholder="Buscar vereador, bairro de atuação, assessor, partido ou notícia..."
-        class="flex-1 px-3.5 py-2 text-sm rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-600"
-      />
-      <select
-        id="filtro-bairro-vereador"
-        class="px-3.5 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
-      >
-        <option value="">Todos os bairros de atuação</option>
-      </select>
-      <select
-        id="filtro-partido"
-        class="px-3.5 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
-      >
+  <main class="container">
+    <div class="controls">
+      <input type="text" id="busca" placeholder="Buscar por vereador, partido ou bairro..." />
+      <select id="filtro-partido">
         <option value="">Todos os partidos</option>
       </select>
-    </section>
+    </div>
 
-    <!-- Grade dos 21 Vereadores (4 por linha em telas grandes) -->
-    <section>
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-4">
-        <h2 class="text-lg md:text-xl font-bold text-slate-900">Câmara de Vereadores — O que fizeram recentemente</h2>
-        <span id="contador-vereadores" class="text-xs font-medium text-slate-500"></span>
-      </div>
-      <div id="lista-vereadores" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
-    </section>
+    <h2 class="section-title">Poder Executivo Municipal (2025–2028)</h2>
+    <section class="grid" id="grid-executivo"></section>
 
-    <!-- Tribuna dos Bairros (Críticas, Sugestões e Direcionamento) -->
-    <section id="tribuna-bairros" class="bg-white rounded-3xl shadow-sm border border-slate-200 p-6 space-y-6">
-      <div class="border-b border-slate-100 pb-4">
-        <span class="bg-emerald-100 text-emerald-900 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase">
-          Participação Comunitária por Bairro
-        </span>
-        <h2 class="text-xl md:text-2xl font-extrabold text-slate-900 mt-1.5">Tribuna dos Bairros — Críticas e Sugestões</h2>
-        <p class="text-xs md:text-sm text-slate-600 mt-1">
-          Registre demandas do seu bairro (de forma anônima ou identificada). O painel identifica automaticamente os vereadores que atuam na sua região para direcionar a cobrança.
-        </p>
-      </div>
-
-      <!-- Advertência Obrigatória de Convivência -->
-      <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-2xl text-xs text-amber-950 space-y-1">
-        <p class="font-bold uppercase tracking-wide text-amber-900">
-          ⚠ Advertência — Ambiente Independente de Acompanhamento Cidadão
-        </p>
-        <p class="leading-relaxed">
-          Este é um espaço independente voltado exclusivamente à fiscalização cívica e melhoria dos bairros de Rio Grande.
-          <strong>Não há tolerância para ofensas pessoais, xingamentos, calúnias, preconceitos ou discriminação de qualquer natureza</strong>
-          (racial, religiosa, de gênero, orientação sexual, origem ou condição social). Mensagens com termos ofensivos ou dados pessoais privados são bloqueadas automaticamente.
-        </p>
-      </div>
-
-      <!-- Formulário de Envio -->
-      <form id="form-bairro" class="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">1. Selecione o Bairro *</label>
-          <select id="input-bairro" required class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white">
-            <option value="">Escolha o bairro de Rio Grande...</option>
-            <option value="Balneário Cassino">Balneário Cassino</option>
-            <option value="Barra">Barra</option>
-            <option value="Bolaxa">Bolaxa</option>
-            <option value="Buchholz">Buchholz</option>
-            <option value="Castelo Branco">Castelo Branco</option>
-            <option value="Centro">Centro</option>
-            <option value="Cidade Nova">Cidade Nova</option>
-            <option value="Getúlio Vargas">Getúlio Vargas</option>
-            <option value="Hidráulica">Hidráulica</option>
-            <option value="Ilha da Torotama">Ilha da Torotama</option>
-            <option value="Ilha dos Marinheiros">Ilha dos Marinheiros</option>
-            <option value="Jardim do Sol">Jardim do Sol</option>
-            <option value="Junção">Junção</option>
-            <option value="Lar Gaúcho">Lar Gaúcho</option>
-            <option value="Navegantes">Navegantes</option>
-            <option value="Parque Marinha">Parque Marinha</option>
-            <option value="Parque São Pedro">Parque São Pedro</option>
-            <option value="Povo Novo">Povo Novo</option>
-            <option value="Profilurb">Profilurb</option>
-            <option value="Querência">Querência</option>
-            <option value="Quinta">Quinta</option>
-            <option value="Santa Rosa">Santa Rosa</option>
-            <option value="São João">São João</option>
-            <option value="São Miguel">São Miguel</option>
-            <option value="Senandes">Senandes</option>
-            <option value="Taim">Taim</option>
-            <option value="Vila Braz">Vila Braz</option>
-            <option value="Vila Maria">Vila Maria</option>
-            <option value="Vila Militar">Vila Militar</option>
-          </select>
-        </div>
-
-        <div>
-          <label class="block text-xs font-bold text-slate-700 mb-1">2. Identificação (Opcional)</label>
-          <div class="flex gap-2">
-            <input
-              id="input-autor"
-              type="text"
-              placeholder="Seu nome/apelido ou deixe em branco"
-              class="flex-1 px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white"
-            />
-            <label class="flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-white px-3 rounded-xl border border-slate-300 cursor-pointer shrink-0">
-              <input id="check-anonimo" type="checkbox" checked class="accent-emerald-700" />
-              Anônimo
-            </label>
-          </div>
-        </div>
-
-        <!-- Preview de Vereadores Direcionados Automaticamente -->
-        <div id="box-direcionamento" class="md:col-span-2 hidden bg-emerald-50 border border-emerald-200 rounded-xl p-3 text-xs">
-          <p class="font-bold text-emerald-950 mb-1">Parlamentares com atuação / base mapeada neste bairro:</p>
-          <div id="tags-vereadores-bairro" class="flex flex-wrap gap-1.5"></div>
-        </div>
-
-        <div class="md:col-span-2">
-          <label class="block text-xs font-bold text-slate-700 mb-1">3. Crítica, Fiscalização ou Sugestão *</label>
-          <textarea
-            id="input-mensagem"
-            rows="3"
-            required
-            placeholder="Descreva o problema, rua/local de referência ou sugestão de melhoria de forma objetiva e respeitosa..."
-            class="w-full px-3 py-2 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
-          ></textarea>
-          <p id="erro-moderacao" class="hidden text-xs font-bold text-red-700 bg-red-50 border border-red-200 px-3 py-2 rounded-xl mt-2"></p>
-        </div>
-
-        <div class="md:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <span class="text-[11px] text-slate-500">
-            Ao publicar, sua mensagem fica visível no mural abaixo e gera opção de envio direto por e-mail ao gabinete e ao projeto.
-          </span>
-          <button
-            type="submit"
-            class="bg-emerald-800 hover:bg-emerald-700 text-white font-bold text-xs px-5 py-2.5 rounded-xl transition cursor-pointer shrink-0"
-          >
-            Publicar e Direcionar Cobrança
-          </button>
-        </div>
-      </form>
-
-      <!-- Filtro e Lista de Postagens dos Bairros -->
-      <div class="space-y-3">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <h3 class="font-bold text-slate-900 text-sm">Mural de Demandas por Bairro</h3>
-          <select id="filtro-mural-bairro" class="px-3 py-1.5 text-xs rounded-xl border border-slate-300 bg-white">
-            <option value="">Filtrar mural: Todos os bairros</option>
-          </select>
-        </div>
-        <div id="lista-mural-bairros" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
-      </div>
-    </section>
-
-    <!-- Radar da Imprensa Local -->
-    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-        <div>
-          <h2 class="text-lg font-bold text-slate-900">Radar da Imprensa Local — Rio Grande</h2>
-          <p class="text-xs text-slate-500">Manchetes recentes de portais locais e redes públicas</p>
-        </div>
-        <a href="https://www.riogrande.rs.leg.br/transparencia" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline">
-          Portal da Transparência (Folha e Comissionados) →
-        </a>
-      </div>
-      <div id="lista-movimentacoes" class="divide-y divide-slate-100"></div>
-    </section>
-
-    <!-- Banner de Colaboração para campos "Mistério..." -->
-    <section class="bg-amber-50 border border-amber-200 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-      <div>
-        <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-200/70 px-2 py-0.5 rounded-full">
-          Colaboração Cidadã
-        </span>
-        <h2 class="text-base md:text-lg font-bold text-slate-900 mt-1">Viu algum dado marcado como "Mistério..."?</h2>
-        <p class="text-xs text-slate-600 mt-0.5">
-          Tem informações públicas sobre bens, assessores, bairros de atuação ou prints de redes sociais? Envie para acrescentarmos no painel.
-        </p>
-      </div>
-      <a
-        href="mailto:radar.legislativo.riogrande@gmail.com?subject=Informa%C3%A7%C3%A3o%20para%20acrescentar%20-%20Radar%20Rio%20Grande"
-        class="bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs px-4 py-3 rounded-xl text-center shrink-0 transition"
-      >
-        ✉ Enviar para radar.legislativo.riogrande@gmail.com
-      </a>
-    </section>
-
-    <!-- Seção Apoie via Pix -->
-    <section id="apoiar" class="bg-gradient-to-br from-emerald-950 to-slate-900 text-white rounded-3xl p-6 md:p-8 shadow-lg">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-        <div class="md:col-span-2 space-y-3">
-          <span class="inline-block bg-amber-400/20 text-amber-300 text-[11px] font-bold px-3 py-0.5 rounded-full uppercase">
-            Fiscalização Cidadã Independente
-          </span>
-          <h2 class="text-xl md:text-2xl font-bold">Apoie o Radar Legislativo de Rio Grande</h2>
-          <p class="text-slate-300 text-xs md:text-sm leading-relaxed">
-            Ferramenta gratuita e independente para acompanhar o dia a dia do Legislativo e Executivo de Rio Grande/RS.
-            Sua contribuição via Pix ajuda a manter o monitoramento ativo.
-          </p>
-
-          <div class="pt-1">
-            <label class="block text-[11px] uppercase tracking-wider text-slate-400 mb-1">Chave Pix (Aleatória)</label>
-            <div class="flex flex-col sm:flex-row gap-2">
-              <input
-                type="text"
-                readonly
-                value="13012e99-1684-49bd-bf5c-32a371386d9d"
-                class="flex-1 bg-slate-800/90 border border-slate-700 text-emerald-300 font-mono text-xs px-3 py-2 rounded-xl"
-              />
-              <button
-                onclick="copiarPix()"
-                class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs px-4 py-2 rounded-xl transition cursor-pointer"
-              >
-                Copiar Pix
-              </button>
-            </div>
-            <p id="aviso-copia" class="text-xs text-emerald-300 mt-1.5 hidden">Código Pix Copia e Cola copiado!</p>
-          </div>
-        </div>
-
-        <div class="flex flex-col items-center justify-center bg-white p-4 rounded-2xl text-slate-900">
-          <div id="qrcode-pix" class="p-1.5 bg-white rounded-lg"></div>
-          <p class="text-[11px] font-semibold text-slate-600 mt-2 text-center">Escaneie no app do banco</p>
-        </div>
-      </div>
-    </section>
-
+    <h2 class="section-title">Câmara Municipal — 21 Vereadores (2025–2028)</h2>
+    <section class="grid" id="grid-vereadores"></section>
   </main>
 
-  <footer class="text-center text-[11px] text-slate-500 py-6 px-4 space-y-1">
-    <p>Fontes públicas: Câmara Municipal do Rio Grande, Prefeitura do Rio Grande, Justiça Eleitoral e imprensa local.</p>
-    <p>
-      Envio de informações e contato:
-      <a href="mailto:radar.legislativo.riogrande@gmail.com" class="text-emerald-700 font-semibold underline">
-        radar.legislativo.riogrande@gmail.com
-      </a>
-    </p>
-  </footer>
-
   <script>
-    const EMAIL_PROJETO = "radar.legislativo.riogrande@gmail.com";
+    const fmtBRL = (v) =>
+      Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 
-    // --- 1. PIX ---
-    function crc16(str) {
-      let crc = 0xFFFF;
-      for (let i = 0; i < str.length; i++) {
-        crc ^= str.charCodeAt(i) << 8;
-        for (let j = 0; j < 8; j++) {
-          crc = (crc & 0x8000) ? ((crc << 1) ^ 0x1021) : (crc << 1);
-        }
-      }
-      return (crc & 0xFFFF).toString(16).toUpperCase().padStart(4, '0');
-    }
-    function montarCampoEMV(id, valor) {
-      return `${id}${String(valor.length).padStart(2, '0')}${valor}`;
-    }
-    function gerarPayloadPix(chave, nome = "RADAR RIO GRANDE", cidade = "RIO GRANDE") {
-      const gui = montarCampoEMV("00", "br.gov.bcb.pix");
-      const key = montarCampoEMV("01", chave);
-      const merchant = montarCampoEMV("26", gui + key);
-      const semCrc =
-        montarCampoEMV("00", "01") + merchant +
-        montarCampoEMV("52", "0000") + montarCampoEMV("53", "986") +
-        montarCampoEMV("58", "BR") +
-        montarCampoEMV("59", nome.substring(0, 25)) +
-        montarCampoEMV("60", cidade.substring(0, 15)) +
-        montarCampoEMV("62", montarCampoEMV("05", "***")) + "6304";
-      return semCrc + crc16(semCrc);
-    }
-    const payloadPixOficial = gerarPayloadPix("13012e99-1684-49bd-bf5c-32a371386d9d");
-    new QRCode(document.getElementById("qrcode-pix"), {
-      text: payloadPixOficial, width: 150, height: 150,
-      colorDark: "#064e3b", colorLight: "#ffffff", correctLevel: QRCode.CorrectLevel.M
-    });
-    function copiarPix() {
-      navigator.clipboard.writeText(payloadPixOficial).then(() => {
-        const aviso = document.getElementById("aviso-copia");
-        aviso.classList.remove("hidden");
-        setTimeout(() => aviso.classList.add("hidden"), 4000);
-      });
+    function calcularCustoPolitico(p) {
+      const fin = p.financeiro || {};
+      const meses = Number(fin.meses_exercidos || 0);
+      const bruto = Number(fin.salario_mensal_bruto || 0);
+      const diarias = Number(fin.diarias_acumuladas || 0);
+      const gabMensal = Number(fin.gabinete_custo_mensal || 0);
+
+      const custoPolitico = bruto * meses + diarias;
+      const custoGabinete = gabMensal * meses;
+      const totalCidadao = custoPolitico + custoGabinete;
+      return { meses, bruto, liquido: Number(fin.salario_mensal_liquido || 0), diarias, qtdAssessores: Number(fin.gabinete_qtd_assessores || 0), gabMensal, custoPolitico, custoGabinete, totalCidadao };
     }
 
-    // --- 2. FILTRO ANTI-OFENSAS, PRECONCEITO E DADOS SENSÍVEIS ---
-    const PALAVRAS_PROIBIDAS = [
-      "vagabundo", "vagabunda", "ladrao", "ladrão", "safado", "safada", "pilantra",
-      "bandido", "bandida", "verme", "lixo", "idiota", "imbecil", "burro", "burra",
-      "retardado", "retardada", "palhaco", "palhaço", "merda", "bosta", "porra",
-      "caralho", "puta", "fdp", "arrombado", "arrombada", "desgracado", "desgraçado",
-      "corno", "otario", "otário", "macaco", "crioulo", "preto sujo", "favelado",
-      "viado", "bicha", "sapatao", "sapatão", "traveco", "aleijado", "mongoloide",
-      "mongolóide", "matar", "morrer", "tiro", "espancar", "linchar"
-    ];
+    function criarCard(p, isExecutivo = false) {
+      const c = calcularCustoPolitico(p);
+      const iniciais = (p.nome_urna || p.nome || "?")
+        .split(" ")
+        .slice(0, 2)
+        .map((n) => n[0])
+        .join("")
+        .toUpperCase();
 
-    function normalizarTexto(txt) {
-      return txt
-        .toLowerCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/[@4]/g, "a")
-        .replace(/3/g, "e")
-        .replace(/[1!]/g, "i")
-        .replace(/0/g, "o")
-        .replace(/\$/g, "s");
-    }
+      const fotoHtml = p.foto
+        ? `<img class="avatar" src="${p.foto}" alt="${p.nome_urna}" onerror="this.outerHTML='<div class=\\'avatar-placeholder\\'>${iniciais}</div>'" />`
+        : `<div class="avatar-placeholder">${iniciais}</div>`;
 
-    function validarMensagem(texto) {
-      const norm = normalizarTexto(texto);
-      for (const palavra of PALAVRAS_PROIBIDAS) {
-        const pNorm = normalizarTexto(palavra);
-        const regex = new RegExp(`\\b${pNorm}\\b`, "i");
-        if (regex.test(norm)) {
-          return "Sua mensagem contém termos ofensivos, xingamentos ou expressões proibidas pelas regras de convivência. Por favor, reescreva de forma respeitosa.";
-        }
-      }
-      // Bloqueia exposição de CPF ou telefone privado no mural
-      if (/\b\d{3}\.?\d{3}\.?\d{3}-?\d{2}\b/.test(texto)) {
-        return "Por segurança (LGPD), não publique números de CPF no mural.";
-      }
-      if (texto.trim().length < 15) {
-        return "Escreva uma mensagem com pelo menos 15 caracteres detalhando sua crítica ou sugestão.";
-      }
-      return null;
-    }
+      const temAtividade2025 = p.ultima_noticia_data && !p.ultima_noticia_data.endsWith("/2024");
+      const statusBadge = temAtividade2025
+        ? `<span class="badge ativo">Ativo: ${p.ultima_noticia_data}</span>`
+        : `<span class="badge inativo">Sem mídia recente (2025+)</span>`;
 
-    // --- 3. CRONÔMETRO EM TEMPO REAL ---
-    let timestampUltimaImprensa = 0;
+      const mesaBadge = p.cargo_mesa
+        ? `<span class="badge mesa">${p.cargo_mesa}</span>`
+        : isExecutivo
+        ? `<span class="badge mesa">${p.cargo}</span>`
+        : "";
 
-    function iniciarRelogio() {
-      setInterval(() => {
-        if (!timestampUltimaImprensa) return;
-        const agoraSeg = Math.floor(Date.now() / 1000);
-        const diff = Math.max(0, agoraSeg - timestampUltimaImprensa);
+      const salarioTexto =
+        c.bruto > 0
+          ? `${fmtBRL(c.bruto)} <small style="color:var(--muted)">(Líq: ${fmtBRL(c.liquido)})</small>`
+          : `<span style="color:var(--muted)">A confirmar (Transparência)</span>`;
 
-        const dias = Math.floor(diff / 86400);
-        const horas = Math.floor((diff % 86400) / 3600);
-        const minutos = Math.floor((diff % 3600) / 60);
-        const segundos = diff % 60;
+      const gabineteTexto =
+        c.qtdAssessores > 0 || c.gabMensal > 0
+          ? `${c.qtdAssessores} assessor(es) • ${fmtBRL(c.gabMensal)}/mês`
+          : `<span style="color:var(--muted)">A confirmar (Quadro 2026)</span>`;
 
-        document.getElementById("relogio-dias").textContent = String(dias).padStart(2, "0");
-        document.getElementById("relogio-horas").textContent = String(horas).padStart(2, "0");
-        document.getElementById("relogio-minutos").textContent = String(minutos).padStart(2, "0");
-        document.getElementById("relogio-segundos").textContent = String(segundos).padStart(2, "0");
+      const totalTexto =
+        c.totalCidadao > 0 ? fmtBRL(c.totalCidadao) : "Aguardando valores oficiais";
 
-        const card = document.getElementById("card-cronometro");
-        const badge = document.getElementById("badge-status-relogio");
-        const nums = ["relogio-dias", "relogio-horas", "relogio-minutos", "relogio-segundos"].map(id => document.getElementById(id));
+      const atividadesHtml =
+        p.atividades && p.atividades.length
+          ? `<div class="atividades-list">
+              ${p.atividades
+                .slice(0, 2)
+                .map((a) => `<a href="${a.url}" target="_blank" rel="noopener">• [${a.data.split(" ")[0]}] ${a.titulo}</a>`)
+                .join("")}
+            </div>`
+          : "";
 
-        if (dias >= 3) {
-          card.className = "bg-red-950 text-white rounded-3xl p-6 shadow-xl border-2 border-red-500 transition-colors";
-          badge.className = "inline-block w-3 h-3 rounded-full bg-red-400 animate-ping";
-          nums.forEach(n => n.className = "block font-mono text-2xl md:text-3xl font-black text-red-300");
-        } else if (dias >= 1) {
-          card.className = "bg-amber-950 text-white rounded-3xl p-6 shadow-xl border-2 border-amber-500 transition-colors";
-          badge.className = "inline-block w-3 h-3 rounded-full bg-amber-400 animate-ping";
-          nums.forEach(n => n.className = "block font-mono text-2xl md:text-3xl font-black text-amber-300");
-        } else {
-          card.className = "bg-emerald-950 text-white rounded-3xl p-6 shadow-xl border-2 border-emerald-500 transition-colors";
-          badge.className = "inline-block w-3 h-3 rounded-full bg-emerald-400 animate-ping";
-          nums.forEach(n => n.className = "block font-mono text-2xl md:text-3xl font-black text-emerald-300");
-        }
-      }, 1000);
-    }
+      const bairrosHtml =
+        p.bairros_atuacao && p.bairros_atuacao.length
+          ? `<div class="meta-line"><strong>Bairros:</strong> ${p.bairros_atuacao.join(", ")}</div>`
+          : "";
 
-    // --- 4. RENDERIZAÇÃO EXECUTIVO, VEREADORES E MURAL ---
-    let todosVereadores = [];
-    let muralPostagens = [];
+      const presencaHtml =
+        !isExecutivo && p.presenca
+          ? `<div class="meta-line"><strong>Plenário:</strong> ${p.presenca.presentes}/${p.presenca.total} • Última sessão: ${p.presenca.ultima_sessao}</div>`
+          : "";
 
-    function renderizarExecutivo(lista) {
-      const container = document.getElementById("lista-executivo");
-      container.innerHTML = lista.map(ex => {
-        const nomeExib = ex.nome_urna || ex.nome;
-        const avatar = `https://ui-avatars.com/api/?name=${encodeURIComponent(nomeExib)}&background=064e3b&color=fff&size=200&bold=true`;
-        const bens = ex.bens_declarados || "Mistério...";
-        const isMist = bens.toLowerCase().includes("mistério");
-        const mailtoEx = `mailto:${EMAIL_PROJETO}?subject=${encodeURIComponent("Dados Executivo: " + nomeExib)}`;
-
-        return `
-        <article class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between gap-3">
-          <div class="flex items-start gap-3.5">
-            <img src="${ex.foto || avatar}" alt="${nomeExib}" class="w-20 h-20 rounded-2xl object-cover border-2 border-emerald-700 shrink-0" onerror="this.src='${avatar}'" />
-            <div class="flex-1 min-w-0">
-              <div class="flex flex-wrap gap-1.5 mb-1">
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-900">${ex.cargo}</span>
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700">${ex.partido}</span>
-              </div>
-              <h3 class="font-extrabold text-slate-900 text-base">${nomeExib}</h3>
-              <p class="text-[11px] text-slate-400 truncate">${ex.nome}</p>
-              <div class="mt-2 flex flex-wrap gap-2 text-[11px]">
-                <span class="px-2 py-0.5 rounded ${isMist ? 'bg-amber-50 text-amber-800 italic' : 'bg-emerald-50 text-emerald-900 font-bold'}">
-                  Bens: ${bens}
-                </span>
-                <span class="px-2 py-0.5 rounded bg-slate-50 text-slate-600">Tel: ${ex.telefone_gabinete || 'Mistério...'}</span>
+      return `
+        <article class="card">
+          <div class="card-header">
+            ${fotoHtml}
+            <div class="info">
+              <h3>${p.nome_urna}</h3>
+              <div class="nome-civil">${p.nome}</div>
+              <div class="badges">
+                <span class="badge">${p.partido}</span>
+                ${mesaBadge}
+                ${statusBadge}
               </div>
             </div>
           </div>
-          <div class="pt-2 border-t border-slate-100">
-            <p class="text-[10px] font-bold uppercase text-slate-400 mb-1">Últimas na Imprensa & Redes</p>
-            ${(ex.atividades && ex.atividades.length)
-              ? `<ul class="space-y-1 text-xs text-slate-700">
-                  ${ex.atividades.slice(0, 2).map(a => `
-                    <li class="truncate">
-                      <span class="text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 mr-1">${a.fonte}</span>
-                      <a href="${a.url}" target="_blank" class="hover:text-emerald-700 underline">${a.titulo}</a>
-                    </li>
-                  `).join("")}
-                 </ul>`
-              : `<p class="text-[11px] text-slate-400 italic">Mistério... Nenhuma notícia recente capturada.</p>`
-            }
-          </div>
-          <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-[11px]">
-            <a href="${ex.perfil_url}" target="_blank" class="font-semibold text-emerald-700 hover:underline">Portal Prefeitura →</a>
-            <a href="${mailtoEx}" class="text-slate-500 hover:text-emerald-800">✉ Enviar info</a>
-          </div>
-        </article>`;
-      }).join("");
-    }
 
-    function renderizarVereadores(lista) {
-      const container = document.getElementById("lista-vereadores");
-      document.getElementById("contador-vereadores").textContent = `${lista.length} parlamentar(es) • ordenados por atuação mais recente`;
-      const ordenados = [...lista].sort((a, b) => (b.ultima_noticia_ts || 0) - (a.ultima_noticia_ts || 0));
-
-      container.innerHTML = ordenados.map(v => {
-        const nomeExib = v.nome_urna || v.nome;
-        const avatar = `https://ui-avatars.com/api/?name=${encodeURIComponent(nomeExib)}&background=065f46&color=fff&size=200&bold=true`;
-        const bens = v.bens_declarados || "Mistério...";
-        const isMist = bens.toLowerCase().includes("mistério");
-        const pres = v.presenca || { presentes: 0, total: 0, ultima_sessao: "Mistério..." };
-        const mailtoVer = `mailto:${EMAIL_PROJETO}?subject=${encodeURIComponent("Dados sobre " + nomeExib + " - Radar Rio Grande")}`;
-
-        return `
-        <article class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm hover:shadow-md transition flex flex-col justify-between">
-          <div>
-            <div class="flex flex-col items-center text-center">
-              <div class="relative">
-                <img src="${v.foto || avatar}" alt="${nomeExib}" class="w-20 h-20 rounded-2xl object-cover object-top border-2 border-emerald-600 bg-slate-100" onerror="this.src='${avatar}'" />
-                ${v.ultima_noticia_data ? `
-                  <span class="absolute -bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap bg-emerald-700 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow">
-                    Ativo: ${v.ultima_noticia_data}
-                  </span>
-                ` : ''}
-              </div>
-
-              <div class="mt-3.5 flex flex-wrap justify-center gap-1">
-                <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200">${v.partido}</span>
-                ${v.cargo_mesa ? `<span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">${v.cargo_mesa}</span>` : ''}
-              </div>
-
-              <h3 class="font-bold text-slate-900 text-sm leading-tight mt-1.5">${nomeExib}</h3>
-              <p class="text-[10px] text-slate-400 line-clamp-1">${v.nome}</p>
+          <div class="finance-box">
+            <div class="fin-row">
+              <span class="lbl">Salário Mensal (Bruto / Líq.)</span>
+              <span class="val">${salarioTexto}</span>
             </div>
-
-            <!-- Ponto Legislativo (Presença em Plenário) -->
-            <div class="mt-3 bg-slate-900 text-white rounded-xl p-2.5 text-[10px] space-y-1">
-              <div class="flex items-center justify-between">
-                <span class="uppercase font-bold text-emerald-300">Ponto / Plenário:</span>
-                <span class="font-mono font-bold">${pres.total > 0 ? `${pres.presentes}/${pres.total}` : 'Mistério...'}</span>
-              </div>
-              <div class="flex items-center justify-between text-slate-300">
-                <span>Última sessão:</span>
-                <span class="font-semibold">${pres.ultima_sessao || 'Mistério...'}</span>
-              </div>
+            <div class="fin-row">
+              <span class="lbl">Diárias e Extras (Acumulado)</span>
+              <span class="val">${fmtBRL(c.diarias)}</span>
             </div>
-
-            <!-- Bens, Telefone e Assessores -->
-            <div class="mt-2 pt-2 border-t border-slate-100 space-y-1.5 text-[11px]">
-              <div class="flex items-center justify-between ${isMist ? 'bg-amber-50 border-amber-200' : 'bg-emerald-50/70 border-emerald-100'} border px-2.5 py-1 rounded-lg">
-                <span class="text-slate-600">Bens:</span>
-                <span class="font-extrabold ${isMist ? 'text-amber-800 italic' : 'text-emerald-950'}">${bens}</span>
-              </div>
-
-              <div class="bg-slate-50 px-2.5 py-1 rounded-lg text-[10px]">
-                <span class="text-slate-500 block">Bairros de atuação:</span>
-                <span class="font-semibold text-slate-800">${(v.bairros_atuacao && v.bairros_atuacao.length) ? v.bairros_atuacao.join(", ") : "Mistério..."}</span>
-              </div>
-
-              <details class="bg-slate-50 px-2.5 py-1 rounded-lg cursor-pointer">
-                <summary class="font-semibold text-slate-700 select-none text-[10px]">
-                  Assessores (${(v.assessores || []).length > 0 ? v.assessores.length : 'Mistério...'})
-                </summary>
-                <div class="mt-1.5 pt-1.5 border-t border-slate-200 text-[10px] text-slate-600">
-                  ${(v.assessores && v.assessores.length)
-                    ? v.assessores.map(as => `<p class="font-bold text-slate-800">• ${as.nome} (${as.cargo || 'Assessor'})</p>`).join("")
-                    : `<p class="italic text-slate-500">Mistério... <a href="${mailtoVer}" class="text-emerald-700 underline not-italic font-semibold">Sabe quem são? Envie por e-mail →</a></p>`
-                  }
-                </div>
-              </details>
+            <div class="fin-row fin-gabinete">
+              <span class="lbl">Equipe de Gabinete (Assessores)</span>
+              <span class="val">${gabineteTexto}</span>
             </div>
-
-            <!-- O que tem feito (Notícias e Redes) -->
-            <div class="mt-2.5 pt-2 border-t border-slate-100">
-              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-1">O que tem feito</p>
-              ${(v.atividades && v.atividades.length)
-                ? `<ul class="space-y-1.5 text-[11px] text-slate-700">
-                    ${v.atividades.slice(0, 3).map(a => `
-                      <li class="leading-snug border-l-2 border-emerald-500 pl-2">
-                        <span class="text-[9px] font-bold uppercase px-1 rounded bg-slate-100 text-slate-600 mr-1">${a.fonte}</span>
-                        <a href="${a.url}" target="_blank" class="hover:text-emerald-700 underline line-clamp-2 font-medium">${a.titulo}</a>
-                      </li>
-                    `).join("")}
-                   </ul>`
-                : `<p class="text-[10px] text-slate-400 italic">Mistério... Nenhuma ação recente encontrada na mídia.</p>`
-              }
+            <div class="fin-total-cidadao">
+              <div class="top">
+                <span class="titulo">Custo total para o cidadão até o momento</span>
+                <span class="montante">${totalTexto}</span>
+              </div>
+              <div class="periodo">Referente a ${c.meses} meses exercidos no mandato (Jan/2025 – atual)</div>
             </div>
           </div>
 
-          <div class="mt-3 pt-2 border-t border-slate-100 space-y-1">
-            <a href="${v.perfil_url}" target="_blank" class="block text-center text-[11px] font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 py-1.5 rounded-xl transition">
-              Perfil na Câmara →
-            </a>
-            <a href="${mailtoVer}" class="block text-center text-[10px] text-slate-500 hover:text-emerald-800">
-              ✉ Acrescentar info sobre ${nomeExib}
-            </a>
+          ${bairrosHtml}
+          ${presencaHtml}
+          ${atividadesHtml}
+
+          <div class="card-footer">
+            <span>Bens TSE: ${p.bens_declarados || "—"}</span>
+            <a href="${(p.financeiro && p.financeiro.fonte_oficial) || p.perfil_url}" target="_blank" rel="noopener">Portal Transparência ↗</a>
           </div>
-        </article>`;
-      }).join("");
-    }
-
-    function vereadoresDoBairro(bairro) {
-      if (!bairro) return [];
-      return todosVereadores.filter(v =>
-        (v.bairros_atuacao || []).some(b => b.toLowerCase().includes(bairro.toLowerCase()) || bairro.toLowerCase().includes(b.toLowerCase()))
-      );
-    }
-
-    function renderizarMuralBairros() {
-      const filtro = document.getElementById("filtro-mural-bairro").value;
-      const container = document.getElementById("lista-mural-bairros");
-      const filtradas = filtro ? muralPostagens.filter(p => p.bairro === filtro) : muralPostagens;
-
-      container.innerHTML = filtradas.length
-        ? filtradas.map(p => {
-            const assuntoMail = `Cobrança Bairro ${p.bairro} - Radar Rio Grande`;
-            const corpoMail = `Demanda registrada no Radar Legislativo Rio Grande:\n\nBairro: ${p.bairro}\nAutor: ${p.autor}\nDirecionado para: ${(p.direcionado_para || []).join(", ")}\n\nMensagem:\n${p.mensagem}`;
-            const mailtoUrl = `mailto:${EMAIL_PROJETO}?subject=${encodeURIComponent(assuntoMail)}&body=${encodeURIComponent(corpoMail)}`;
-
-            return `
-            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col justify-between gap-2">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-1.5">
-                  <span class="bg-emerald-800 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">${p.bairro}</span>
-                  <span class="text-[10px] text-slate-400">${p.data} • ${p.autor}</span>
-                </div>
-                <p class="text-xs text-slate-800 leading-relaxed">${p.mensagem}</p>
-              </div>
-              <div class="pt-2 border-t border-slate-200/70 flex flex-col gap-1.5">
-                <div class="flex flex-wrap gap-1">
-                  <span class="text-[10px] text-slate-500 font-semibold">Direcionado:</span>
-                  ${(p.direcionado_para || ["Todos os 21 vereadores"]).map(d => `
-                    <span class="text-[9px] font-bold bg-amber-100 text-amber-900 px-1.5 py-0.5 rounded">${d}</span>
-                  `).join("")}
-                </div>
-                <a href="${mailtoUrl}" class="text-[10px] font-bold text-emerald-700 hover:underline">
-                  ✉ Encaminhar esta demanda por e-mail →
-                </a>
-              </div>
-            </div>`;
-          }).join("")
-        : `<p class="text-xs text-slate-500 italic">Nenhuma demanda registrada para este filtro ainda.</p>`;
-    }
-
-    // Eventos do Formulário de Bairros
-    document.getElementById("input-bairro").addEventListener("change", (e) => {
-      const bairro = e.target.value;
-      const box = document.getElementById("box-direcionamento");
-      const tags = document.getElementById("tags-vereadores-bairro");
-      if (!bairro) {
-        box.classList.add("hidden");
-        return;
-      }
-      const ligados = vereadoresDoBairro(bairro);
-      box.classList.remove("hidden");
-      tags.innerHTML = (ligados.length
-        ? ligados.map(v => `<span class="bg-emerald-800 text-white px-2 py-0.5 rounded-full font-semibold">${v.nome_urna || v.nome} (${v.partido})</span>`).join("")
-        : `<span class="bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full">Nenhum vereador específico mapeado ainda (será direcionado à Câmara e Prefeitura)</span>`
-      ) + `<span class="bg-amber-200 text-amber-950 px-2 py-0.5 rounded-full font-semibold">+ Prefeitura RG</span>`;
-    });
-
-    document.getElementById("form-bairro").addEventListener("submit", (e) => {
-      e.preventDefault();
-      const erroBox = document.getElementById("erro-moderacao");
-      erroBox.classList.add("hidden");
-
-      const bairro = document.getElementById("input-bairro").value;
-      const anonimo = document.getElementById("check-anonimo").checked;
-      const autorInput = document.getElementById("input-autor").value.trim();
-      const mensagem = document.getElementById("input-mensagem").value.trim();
-
-      const erro = validarMensagem(mensagem);
-      if (erro) {
-        erroBox.textContent = erro;
-        erroBox.classList.remove("hidden");
-        return;
-      }
-
-      const ligados = vereadoresDoBairro(bairro).map(v => v.nome_urna || v.nome);
-      ligados.push("Prefeitura");
-
-      const novaPostagem = {
-        id: Date.now(),
-        bairro,
-        autor: (anonimo || !autorInput) ? "Morador(a) Anônimo(a)" : autorInput,
-        data: new Date().toLocaleDateString("pt-BR"),
-        direcionado_para: ligados,
-        mensagem
-      };
-
-      muralPostagens.unshift(novaPostagem);
-      localStorage.setItem("radar_rg_mural_local", JSON.stringify(muralPostagens));
-      renderizarMuralBairros();
-      document.getElementById("input-mensagem").value = "";
-    });
-
-    // Filtros dos Vereadores
-    function aplicarFiltrosVereadores() {
-      const termo = document.getElementById("busca-vereador").value.toLowerCase();
-      const partido = document.getElementById("filtro-partido").value;
-      const bairro = document.getElementById("filtro-bairro-vereador").value;
-
-      const filtrados = todosVereadores.filter(v => {
-        const texto = `${v.nome} ${v.nome_urna || ''} ${v.partido} ${(v.bairros_atuacao || []).join(" ")} ${JSON.stringify(v.atividades || [])}`.toLowerCase();
-        const okTexto = texto.includes(termo);
-        const okPartido = !partido || v.partido === partido;
-        const okBairro = !bairro || (v.bairros_atuacao || []).includes(bairro);
-        return okTexto && okPartido && okBairro;
-      });
-      renderizarVereadores(filtrados);
+        </article>
+      `;
     }
 
     async function iniciar() {
-      try {
-        const resp = await fetch("dados.json?v=" + Date.now());
-        const dados = await resp.json();
+      const resp = await fetch("dados.json?v=" + Date.now());
+      const dados = await resp.json();
 
-        document.getElementById("status-atualizacao").textContent = dados.atualizado_em;
+      document.getElementById("sync-status").textContent = `Atualizado: ${dados.atualizado_em}`;
 
-        // Cronômetro
-        const ult = dados.ultima_atividade_imprensa || {};
-        if (ult.timestamp && ult.timestamp > 0) {
-          timestampUltimaImprensa = ult.timestamp;
-          document.getElementById("detalhe-ultima-imprensa").innerHTML =
-            `Último registro encontrado: <strong>${ult.politico}</strong> — "<a href="${ult.url}" target="_blank" class="underline text-amber-300">${ult.titulo}</a>" (${ult.data_hora})`;
-        } else {
-          timestampUltimaImprensa = Math.floor(Date.now() / 1000) - 3600;
-        }
-        iniciarRelogio();
+      const todos = [...(dados.executivo || []), ...(dados.vereadores || [])];
+      let somaPoliticos = 0;
+      let somaGabinetes = 0;
+      todos.forEach((p) => {
+        const c = calcularCustoPolitico(p);
+        somaPoliticos += c.custoPolitico;
+        somaGabinetes += c.custoGabinete;
+      });
+      const somaGeral = somaPoliticos + somaGabinetes;
 
-        // Executivo
-        renderizarExecutivo(dados.executivo || []);
+      document.getElementById("global-total-cost").textContent =
+        somaGeral > 0 ? fmtBRL(somaGeral) : "Aguardando valores oficiais";
+      document.getElementById("global-subsidios").textContent = fmtBRL(somaPoliticos);
+      document.getElementById("global-gabinetes").textContent = fmtBRL(somaGabinetes);
 
-        // Vereadores
-        todosVereadores = dados.vereadores || [];
-        const partidos = [...new Set(todosVereadores.map(v => v.partido))].sort();
-        const selPartido = document.getElementById("filtro-partido");
-        partidos.forEach(p => {
-          const opt = document.createElement("option");
-          opt.value = p;
-          opt.textContent = p;
-          selPartido.appendChild(opt);
+      // Popula filtro de partidos
+      const partidos = [...new Set((dados.vereadores || []).map((v) => v.partido))].sort();
+      const selectPartido = document.getElementById("filtro-partido");
+      partidos.forEach((pt) => {
+        const opt = document.createElement("option");
+        opt.value = pt;
+        opt.textContent = pt;
+        selectPartido.appendChild(opt);
+      });
+
+      function renderizar() {
+        const termo = document.getElementById("busca").value.toLowerCase().trim();
+        const partidoSel = selectPartido.value;
+
+        document.getElementById("grid-executivo").innerHTML = (dados.executivo || [])
+          .map((e) => criarCard(e, true))
+          .join("");
+
+        const filtrados = (dados.vereadores || []).filter((v) => {
+          const matchPartido = !partidoSel || v.partido === partidoSel;
+          const textoBusca = `${v.nome} ${v.nome_urna} ${v.partido} ${(v.bairros_atuacao || []).join(" ")}`.toLowerCase();
+          return matchPartido && (!termo || textoBusca.includes(termo));
         });
 
-        const bairrosUnicos = [...new Set(todosVereadores.flatMap(v => v.bairros_atuacao || []))].sort();
-        const selBairroVer = document.getElementById("filtro-bairro-vereador");
-        const selMuralBairro = document.getElementById("filtro-mural-bairro");
-        bairrosUnicos.forEach(b => {
-          const opt1 = document.createElement("option");
-          opt1.value = b;
-          opt1.textContent = b;
-          selBairroVer.appendChild(opt1);
-
-          const opt2 = document.createElement("option");
-          opt2.value = b;
-          opt2.textContent = b;
-          selMuralBairro.appendChild(opt2);
-        });
-
-        renderizarVereadores(todosVereadores);
-
-        // Mural de Bairros (mescla dados.json + postagens locais do navegador)
-        const locais = JSON.parse(localStorage.getItem("radar_rg_mural_local") || "[]");
-        const baseMural = dados.mural_bairros || [];
-        const idsLocais = new Set(locais.map(l => l.id));
-        muralPostagens = [...locais, ...baseMural.filter(b => !idsLocais.has(b.id))];
-        renderizarMuralBairros();
-
-        // Imprensa Geral
-        const movs = dados.ultimas_movimentacoes || [];
-        document.getElementById("lista-movimentacoes").innerHTML = movs.length
-          ? movs.map(m => `
-              <div class="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <div>
-                  <span class="inline-block text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 mr-1.5">${m.fonte || 'Imprensa'}</span>
-                  ${m.data ? `<span class="text-[11px] text-slate-400 mr-2">${m.data}</span>` : ''}
-                  <span class="text-xs md:text-sm font-medium text-slate-800">${m.titulo}</span>
-                </div>
-                <a href="${m.url}" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline shrink-0">Ler matéria →</a>
-              </div>
-            `).join("")
-          : `<p class="text-xs text-slate-500 py-3">Mistério... Nenhuma manchete carregada ainda. Rode a Action no GitHub para sincronizar.</p>`;
-
-      } catch (e) {
-        document.getElementById("status-atualizacao").textContent = "Erro ao carregar dados.json";
+        document.getElementById("grid-vereadores").innerHTML = filtrados
+          .map((v) => criarCard(v, false))
+          .join("");
       }
-    }
 
-    document.getElementById("busca-vereador").addEventListener("input", aplicarFiltrosVereadores);
-    document.getElementById("filtro-partido").addEventListener("change", aplicarFiltrosVereadores);
-    document.getElementById("filtro-bairro-vereador").addEventListener("change", aplicarFiltrosVereadores);
-    document.getElementById("filtro-mural-bairro").addEventListener("change", renderizarMuralBairros);
+      document.getElementById("busca").addEventListener("input", renderizar);
+      selectPartido.addEventListener("change", renderizar);
+      renderizar();
+    }
 
     iniciar();
   </script>
