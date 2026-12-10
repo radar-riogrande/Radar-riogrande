@@ -311,13 +311,24 @@
       const fin = p.financeiro || {};
       const meses = Number(fin.meses_exercidos || 0);
       const bruto = Number(fin.salario_mensal_bruto || 0);
+      const liquido = Number(fin.salario_mensal_liquido || 0);
       const diarias = Number(fin.diarias_acumuladas || 0);
       const gabMensal = Number(fin.gabinete_custo_mensal || 0);
 
       const custoPolitico = bruto * meses + diarias;
       const custoGabinete = gabMensal * meses;
       const totalCidadao = custoPolitico + custoGabinete;
-      return { meses, bruto, liquido: Number(fin.salario_mensal_liquido || 0), diarias, qtdAssessores: Number(fin.gabinete_qtd_assessores || 0), gabMensal, custoPolitico, custoGabinete, totalCidadao };
+      return {
+        meses,
+        bruto,
+        liquido,
+        diarias,
+        qtdAssessores: Number(fin.gabinete_qtd_assessores || 0),
+        gabMensal,
+        custoPolitico,
+        custoGabinete,
+        totalCidadao
+      };
     }
 
     function criarCard(p, isExecutivo = false) {
@@ -344,18 +355,17 @@
         ? `<span class="badge mesa">${p.cargo}</span>`
         : "";
 
+      const liquidoLabel = c.liquido > 0 ? fmtBRL(c.liquido) : "A conferir";
       const salarioTexto =
         c.bruto > 0
-          ? `${fmtBRL(c.bruto)} <small style="color:var(--muted)">(Líq: ${fmtBRL(c.liquido)})</small>`
-          : `<span style="color:var(--muted)">A confirmar (Transparência)</span>`;
+          ? `${fmtBRL(c.bruto)} <small style="color:var(--muted)">(Líq: ${liquidoLabel})</small>`
+          : `<span style="color:var(--muted)">A confirmar</span>`;
 
-      const gabineteTexto =
-        c.qtdAssessores > 0 || c.gabMensal > 0
-          ? `${c.qtdAssessores} assessor(es) • ${fmtBRL(c.gabMensal)}/mês`
-          : `<span style="color:var(--muted)">A confirmar (Quadro 2026)</span>`;
-
-      const totalTexto =
-        c.totalCidadao > 0 ? fmtBRL(c.totalCidadao) : "Aguardando valores oficiais";
+      const gabineteTexto = isExecutivo
+        ? `<span style="color:var(--muted)">Estrutura do Executivo</span>`
+        : c.qtdAssessores > 0 || c.gabMensal > 0
+        ? `${c.qtdAssessores} assessores • ${fmtBRL(c.gabMensal)}/mês`
+        : `<span style="color:var(--muted)">A confirmar</span>`;
 
       const atividadesHtml =
         p.atividades && p.atividades.length
@@ -408,7 +418,7 @@
             <div class="fin-total-cidadao">
               <div class="top">
                 <span class="titulo">Custo total para o cidadão até o momento</span>
-                <span class="montante">${totalTexto}</span>
+                <span class="montante">${fmtBRL(c.totalCidadao)}</span>
               </div>
               <div class="periodo">Referente a ${c.meses} meses exercidos no mandato (Jan/2025 – atual)</div>
             </div>
@@ -442,12 +452,10 @@
       });
       const somaGeral = somaPoliticos + somaGabinetes;
 
-      document.getElementById("global-total-cost").textContent =
-        somaGeral > 0 ? fmtBRL(somaGeral) : "Aguardando valores oficiais";
+      document.getElementById("global-total-cost").textContent = fmtBRL(somaGeral);
       document.getElementById("global-subsidios").textContent = fmtBRL(somaPoliticos);
       document.getElementById("global-gabinetes").textContent = fmtBRL(somaGabinetes);
 
-      // Popula filtro de partidos
       const partidos = [...new Set((dados.vereadores || []).map((v) => v.partido))].sort();
       const selectPartido = document.getElementById("filtro-partido");
       partidos.forEach((pt) => {
