@@ -1,8 +1,9 @@
-name: Atualizar Dados da Câmara de Rio Grande
+name: Atualizar Dados de Rio Grande
 
 on:
   schedule:
-    - cron: '0 10,22 * * *'
+    # Roda automaticamente de hora em hora (no minuto 0 de cada hora)
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -11,25 +12,26 @@ permissions:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Baixar repositório
+      - name: Baixar código do repositório
         uses: actions/checkout@v4
 
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Instalar dependências
+      - name: Instalar bibliotecas
         run: pip install requests beautifulsoup4
 
-      - name: Executar coleta de dados e notícias locais
+      - name: Rodar robô de atualização
         run: python scraper.py
 
       - name: Salvar alterações no dados.json
         run: |
-          git config user.name "Radar Rio Grande Bot"
-          git config user.email "bot@users.noreply.github.com"
+          git config --local user.email "radar.legislativo.riogrande@gmail.com"
+          git config --local user.name "Radar Rio Grande Bot"
           git add dados.json
-          git commit -m "Atualização automática (2x/dia)" || exit 0
+          git diff --quiet && git diff --staged --quiet || git commit -m "Atualização automática horária"
           git push
