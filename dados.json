@@ -1,1040 +1,444 @@
 {
   "cidade": "Rio Grande - RS",
   "fonte": "https://www.riogrande.rs.leg.br",
-  "atualizado_em": "10/12/2026 às 15:39",
-  "total_vereadores": 21,
+  "email_contato": "radar.legislativo.riogrande@gmail.com",
+  "atualizado_em": "10/12/2026 — Aguardando primeira sincronização",
+  "ultima_atividade_imprensa": {
+    "timestamp": 0,
+    "data_hora": "",
+    "politico": "",
+    "titulo": "",
+    "url": ""
+  },
+  "executivo": [
+    {
+      "cargo": "Prefeita Municipal (2025–2028)",
+      "nome": "Darlene Torrada Pereira",
+      "nome_urna": "Darlene Pereira",
+      "partido": "PT",
+      "bens_declarados": "R$ 412.500,00",
+      "telefone_gabinete": "(53) 3233-8400",
+      "email_gabinete": "gabinete@riogrande.rs.gov.br",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.gov.br",
+      "instagram": "https://www.instagram.com/darlenepereirarg/",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
+    },
+    {
+      "cargo": "Vice-Prefeito Municipal (2025–2028)",
+      "nome": "Paulo Renato Mattos Gomes",
+      "nome_urna": "Renatinho Gomes",
+      "partido": "PSB",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8400",
+      "email_gabinete": "gabinete@riogrande.rs.gov.br",
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.gov.br",
+      "instagram": "https://www.instagram.com/renatinhogomesrg/",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
+    }
+  ],
   "vereadores": [
     {
       "nome": "Paulo Rogério Mattos Gomes",
       "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
       "cargo_mesa": "Presidente da Câmara (2026)",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
-      "assessores": [
-        {
-          "nome": "Consultar equipe comissionada no Portal da Transparência",
-          "cargo": "Chefia de Gabinete / Assessoria"
-        }
-      ],
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Cidade Nova", "Vila Militar"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
+      "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Presidente da Mesa Diretora da Câmara Municipal (2026)",
-          "fonte": "Câmara RG",
-          "data": "2026",
-          "url": "https://www.riogrande.rs.leg.br/pagina/estrutura",
-          "fixa": true
-        },
-        {
-          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 22 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Fri, 02 Jan 2026",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Álbum de figurinhas sobre a história da cidade será lançado na próxima quinta, 25",
-          "fonte": "O Litorâneo",
-          "data": "Tue, 23 Aug 2022",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS1NIYXR5ejRaZWZVYUFQQm1aYlJNT2xNUDYyY0FWVE0zbnZFRUdJbUtXc2N3OF8yTnZfTGd4T1ZRTWNTeXg0SUc4NUE5T2RIUzd6bGwzWGhNWEU0NU5WMTJBbE1aOVZxWjNJQmw3c1ZPQTFYQzh1ZGRUcnd1aDZaekhpMjZHdHd3Q2lTaF9MQl83TVpLaV9UQnk2VW85LXZnYV9HcnpBYS0zOFJsVnlfRm5rN2xRMGFuOHBwZVYyWDNGdDZZLVh0b1FMdDJ1M3dBZ0xNUjRnSEozRjFKeHR6YTNjUTZ0QQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara Municipal do Rio Grande elege nova Mesa Diretora",
-          "fonte": "Rio Grande TEM",
-          "data": "Tue, 23 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU09wbW9NV0RPam5TanJaclE3bjlvNy16YWFHTzV0RFU4c3dhWjlmUlhBS3ZmOG5ZNTlKMWtlU01yTWI1M2hnZkdfRGRVX3QxSGk4enI2dENIbURDVDZJU0tERlpzd21BSTd5SXFQdVZuRThkM05FZFhidHo2dXluV3dxLTJySHhraGNzLXB2cGJRdw?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "https://www.instagram.com/explore/tags/rogeriogomes/",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "José Antônio da Silva",
       "nome_urna": "Repolhinho",
       "partido": "PSDB",
       "cargo_mesa": "1º Vice-Presidente (2026)",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 234.120,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque Marinha", "Bolaxa", "Senandes"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Dois vereadores brigam na Câmara e em hospital de Rio Grande",
-          "fonte": "GZH",
-          "data": "Wed, 10 Jul 2013",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWVdEdkxwTHg4Ykh6ZHJSTWh4anVuczRLWXlkQkc2Yi11U0lyd0pFa0dURnVnSGkwdWFMX21uYXZmOXd5ZVNjQW11bnNUZEYxMlFHM3BWQkt4X084SjFmdXpheXNVMDh0UWotVVVDaFEybF9reXRHamFiVHE2TWhrQTc5T1QyMXEzVUYwWWRBSDJnaGw5R2RRY3hWZlF4djBoOVhGT21TYWF5RDgwMEU4YkxmX1NGeEtWSFN3UjZNVUNJNEk4UkE?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Justiça bloqueia R$ 2 milhões em bens de ex-presidente da Câmara de Rio Grande e mais seis pessoas",
-          "fonte": "GZH",
-          "data": "Wed, 31 Jul 2019",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSEkzU3NFU3VzUmtBWXdJRzFxa21EUVVBcDdnVDY5T0JKSkZvY3R5SlcyXzNDWDNTaTBTRmFBLS1LZTRVb0ZLNG5FM0tTaTk5dW1PMjV0LURGUVA2RWNYZEdYamYwODRTVkJkMGUxcGhZUTM4TVBUNXJQSzNuT25kVjVYbzladUpwbnMzV3Q3TEFsMHpYMm5SZGRSQk9KWk5fNzBRWTd1c2k3YU14SGdvblpiUzNTZWZ6dFJ1QzRmSkNtWU1VR3BIZVRoa2drazNxRk1ILXFYcGROMXBYOWp3eDdYVlZFZmhHN1VQclBqZ295T2pUTW56c05Uem1Tbk9YUm1sek1wbUtlbUFyRGVwLVJqcw?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Alex Waywerine, Repolhinho, Xurras e mais: confira 20 candidatos com nomes curiosos nas eleições deste ano",
-          "fonte": "GZH",
-          "data": "Wed, 14 Sep 2022",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQU1DTXdSRWc2UkgwWE1xbjRKVUpjTW1CRWN6OWRMaGxTTWRjUlRjTzJsVVQ5a0E1YkhodzY1NFhJeU5jX2NZaEtHRG5fcDJvc3BKOGluVXBGb2pGVDdINzRtV2kwRFIwRm9RUFh0TzVqbWZfclItQ1JPZHhYaUVDRGswOVdQT0kxUm1reTMyYXFrMmVvRzVyTV9kdmhMLW9qQmF6ZEk1M0Etdi1jOEotQks1MWczd1ZETWpsdkgzdjl6aml6VHhJOFJzeWlpTzY4R29UdDVldjZWcWZDN3ZCRncwY1FfaE1BbWozaDFhVFZ0RWRKeG1hSmVublNPZ3Z0cWRUZVljX1V3bUZIYlNCdTNmTnNrOFJNREh4WVp4OUNqQ0ktR2RF?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Fábio de Oliveira Domingues",
       "nome_urna": "Fabinho",
       "partido": "PSD",
       "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 20.000,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Junção", "São Miguel", "Castelo Branco"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "https://gauchazh.clicrbs.com.br/sitemap/2026/10/22.xml",
-          "fonte": "GZH",
-          "data": "Thu, 22 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43YnBLY0gwRm9OdE1wNV92Z05acTkwWU5DbXFMX29MT3NMZWpiOW1vRFdLQ1pqMWZHNFJFVmN2dWZKbVA3b2d0SWFrSmdtQlFNYkp5QXJ5UEpOS2VISG1EeDVmWkM?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Quem é o maior culpado pelo rebaixamento do Inter? Veja resultado da enquete",
-          "fonte": "GZH",
-          "data": "Thu, 03 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNVBjYW1JSGtncFQzZVBwbHkyMWtmTnNCdERzb0xEY3FYWDdRT1BYOXBpOHFQckU1dTdfal9IeWtWanhWNkNycDVQQjUycTVQRnZ0bjZOaUlIUDhCbWJ5OG1MVm1VMG43ckRXRVVsVnM2aWlwbGVhMUdoemt6Z1RCdXBzOFJJT2ljWGpXcjJjdkY2dHFQUmtCOGpyZzROWHFtMzBQZFFjSEVpTTltSFJyTTI4LWxDUDR6ckVQeXNNNFlvaTd6MkNURmd0VzBkcGJRVXhQcHFkSm1UMWZHc25hMWR6UzNHWW9pZlE5bzlvWVJZVkZWSjJ5RlZtcDlOQQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 22 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Maria Regina da Conceição Moraes",
       "nome_urna": "Professora Regininha",
       "partido": "PT",
       "cargo_mesa": "1ª Secretária (2026)",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 59.000,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Lar Gaúcho", "Navegantes"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Rubilar Borges Tavares Junior",
       "nome_urna": "Juquinha",
       "partido": "PSB",
       "cargo_mesa": "2º Secretário (2026)",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 181.834,50",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Cassino", "Querência"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Quem é Juquinha, candidato a deputado federal pelo Rio Grande do Sul nas eleições de 2026",
-          "fonte": "GZH",
-          "data": "Sun, 16 Aug 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNy1CVFF4Uk5fQjhTa2lSUWpvamhPdTlGR21ZV2FNOGdMZ0J1bUQ4M2xLSnVUZVFpaWxxMnhydGF6Wnkyc3pac3dla0d3Q3hDQkY2eUQzN1JkN0c4enpkbjE2amNJTmtVVDhuQkhkaGh6SjBpZ1NIS2phaVRBM2k5ejJ3YlRyNzk1SnIzTElBSVpydjc2N2xMSlkxQXg3SE5kbDNMWlFiaHFOblZZQ3Q5TlFwVl9ORmg1cDh2dktmVURQbzZDc1pWNEVYLUFWcU90VmVGRGR2RUxhTkVCNGc0RnpyOFJfdEx1Nnc2UldwRWRacDV6UWVlTWtkMTlMWXVYWXYzVzV0UzN6VF9ER3ltT01BQQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "fonte": "GZH",
-          "data": "Sun, 04 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "PSB Rio Grande apresenta pré-candidaturas para as próximas eleições",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 11 Apr 2024",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeFh4YnpuYkRXMmxFQ05ocjhNUVNOc1pfQ3V2OGEtb2NmOW42cFhtdzFoR3RFQlpoM1hZNVV6TEoxdkJNZ0hvaEw2amJiVTVyTkprVUxBQ0RRS3RhVDdXVVRXbUs2YjFULV96bjNCMHRaZEhhZUFjbDJDODMwenZIOV9UQ19xUHdWMkRUUTNYOFBHakNyWXdBSDhQaTJ5RDM4SGc?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Vereador propõe modelo de assinatura mensal para reduzir a tarifa do transporte público em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Fri, 29 Sep 2023",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWm1PbExTa29hbHVEVWExVC1LaDdhOThrQ2lGNTZlRTVIb0dZNDV1NVVoVVVyaU1zQ1I5dHZIUmFkY1VDQnFxdUlDQnlYaXdDN2x6WmYtcHBPY0NmcUcxZ1lpNkdPLXRqMjUwVklrUmpKZGtoeUZrWFNHcktuV2pMRFJwM010UzJaQ0ZId3dCZ0tYVV9pbVN2VTU3OE9MTEFpQWRFdkdtaEhHNnd1MHNzbWk5aXNMOVBJVllwa1Vwb3AyWHVFWTFtWGlxR1c3WDA?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Ângelo Fernando Silva Ribeiro",
       "nome_urna": "Nando Ribeiro",
       "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 4,53",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque São Pedro", "Vila Maria", "Getúlio Vargas"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Prefeita assina decreto que oficializa a criação do Parque Urbano Bosque das Caturritas no Cassino",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 23 Feb 2025",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdWlmWEg2NFAwbTRHWmdaN0JROGpZZW5BZEFsdU5Bc0FHWm5IeTRPeS1kVEtTbEpFWDFydkJDNHFQQUdiWW1USTNCeEFFREJQNFFXdmtRN0NOUzBBaXJ6TGU3czRtd0VldDlhQUNNdW9BRDdyNzh6NDhjSUhUbm5aRV9hTVdkd1NyOFVxWEJGZWRsMTQwaEJvSUFzM29OWWZrT3hzNkRtbFRab2dkaUNIVVRaMmsxQVlWNU1FQ0lsMk9DM2VETEotTnZBSQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Denise Rodrigues Marques",
       "nome_urna": "Professora Denise Marques",
       "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 82.993,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Cassino", "Cidade Nova"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Semana da Pessoa com Deficiência é aberta oficialmente na Câmara de Vereadores do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Fri, 22 Aug 2025",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDFNeC1VNzNidHpxRkctQUdqS3ZKd1BZTkxPLWlPUXA0TFNSTnR6YXhfNnlFeVlESFo0dGxqcFBjYzl3Q2ltRXp4MlZaUkdVOXFuYUFsdi1leENNc09BUHozU2FPbktDLXJxVUxjSDJQcFBnZFR0SWJINTdsbE1uUGd4T21lMmxOS3RBTV9kOHUyQlJIa2FUYWVOWGs2WUp0UUdhS1RhNUhOUDhDeHhXRy1KRGZYXzB6cmo3amdYSTFadGs?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Ênio Duarte Fernandez Júnior",
       "nome_urna": "Eninho",
       "partido": "MDB",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 1.947.194,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Buchholz", "Jardim do Sol"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara aprova reajuste de servidores municipais de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 15 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFB2LXBBRV9GdFZ3bF9GbF9zdUpkQUpTbWVjZW1BSTlNenRXNDBkZWJYUThmamNKYmVxQ0RnTHo2SVZhYkg3VUdGTmZ6NXpaODFNNHdmemRCSG5sTE1oVWsySGU4VUR5MVpucFdZZFRoV3U3aFRJcGlwRzVodUt4ZGdnanJEdHVuYktpekY4LXZiY1d0ck1URGJBWjZoSThoNl9NSTlXaXVhWnR2RWROdHJ2R0xHd1JqbFNGMmh4RGlBRWZrczBuVlpacTN4X1RrNkp2a0VMbEJWNWFuR1Q3Yl9hOVRGRGpYZ2xr?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Torres recebe lendas do surfe no fim de fevereiro",
-          "fonte": "GZH",
-          "data": "Tue, 01 Feb 2011",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmtBREdWY29MdlpGWmQzb3p4ZkduU2hiR1liMTR5NGdnVGFtRkcwNzhxMEYxMUhCaDV2VGxoSnd1MnV4VmFRcnhOSE1vdHhqR3pKV1hBX3FleVBJRlJOWTcwckVwUXQ0bnNvV0VMVlIxZFR0RUNkdGIzZjVCWFU1Mk9ULV9VRld1c2F2enZjbDhpcEpCeElLbzJrQXR3VHZMRGZXWEUyZFpDWUdiZnFzVS1yMUR3Q1F3cDVj?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "fonte": "O Litorâneo",
-          "data": "Wed, 21 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDFHTjhWaTRmU2p2dTB0LUJpeVVFUlB5akE4THJsU0hBMFVyM1loTTVCOExOczB5blQwdjFwZ1NjQmdIOTh3NThBUm05dmFiOXVybHE2UGlsYVZZcTgtWGJrUWZhTkFHYnhQZ0VlUWVZSE9sSXk2QnVQc2tJU3JJSHNzSmZPd1Jobjl0a3ZKQjdPWjdBVUUtN2pSMjBTYmhDS2RUSVU2TllVeFVBQm9FYnhmYTl3SC1zWDdJYm1adkZOTkFycXNVT3BDcXNmUQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Filipe de Oliveira Branco",
       "nome_urna": "Filipe Branco",
       "partido": "MDB",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 360.007,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Quinta", "Povo Novo", "Taim"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Irmão substitui Fábio Branco por um dia e é o quarto da família a assumir como prefeito de Rio Grande",
-          "fonte": "GZH",
-          "data": "Tue, 28 Dec 2021",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQa0ZLU19BbG84RkE1Z0FRLWp1OG56NG9FaWJsZHlsbWVDMDlVREV5QXlVX3JDTVhqMVVqcjU4NFlYd0lEWTJkUjIzMjZRaldFa3ZtZm84OXBVSVRlYWg1VUVwOE5NQzIxTnVjenBLYnVwUU1mMGNoWUlyUEk3ZDJuSFRSM3lfenJpYVQ4ckhMSF80MkhUVjdBb1NtZzg4S2VQYmRqa1E3ZkVFakJKdlNRU3FySHN5ejNEZHZuYzBDMGs5YjhSUzJob0FmRWN4aXFYWWVRSUZMWjdscEFtZzFEZDVlUC1zZzZtQ096QXlTU0gtVkRCYUtZb1VOZlRaUUJWMHBXYkV6WWx2OFJqZXlIQ1BfZ1d3NzBRWW01LWMxUXMtcE5YVWVHbjllRXprSTItWHJZQw?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rio Grande será beneficiada com emenda para saúde depois de solicitação da vereadora Regininha",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 20 May 2021",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaVd4SkRGRU1jZkpuUlg0d1RvY2F2SmV5UnNzbTU3MVFJV25YMmgxZWVfN3lOdGtERmtVUDk5dWdLdW9qaW13RHhnc2t3MlRoX1BFUHBpWkFHV1h3anltbXhzRmN1c0tRX0tLdnozMDBNcWZac0l1V2RzREJRcU9XVUhXT2lobnR5elFOc2VDdXBmUkdyTGhwQlhLME04cXBJMi1ZNnFZQnJzbFJGWjlCZVhnS3p0YjZZX2lSLUVNdzVjcnl1b0E?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "AMAR inaugura nova sede no Praça Rio Grande Shopping",
-          "fonte": "Rio Grande TEM",
-          "data": "Wed, 07 Apr 2021",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWFpLeHYySUdmaG5VM1F5YmxTQVQ3Sy0tVF9FN1E4UTFtZDV6V3RVdWpWc0h6Y1BFSUs1bHljenZySjF6OUlsbE9kb081WXJKU2xrWVByM0JTS3JqRlRXbFY3ZVkyLWhOaVkyb2I0ekU5LUFmT09mbndsZjZQV0traWhfaXAzUUZpUGpkcW1B?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Flavio Veleda Maciel",
       "nome_urna": "Flavio Maciel",
       "partido": "PL",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 248.500,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Cassino", "Centro"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Presidente da Câmara de Vereadores de Rio Grande é suspeito de pedir parte dos salários de assessores",
-          "fonte": "GZH",
-          "data": "Thu, 21 Jun 2018",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOUkxxakM2V19CRks0X2Ftdk53ejJVTldseHRHOVZoRTFYYloxTzJzRGEybEFMSndJY0prSkhyUkVTZGxNcVdrTm40QmNBV09wdjl6eXNIazloUkJKbl93LUZiNE9jUDA1WlZFNHpoZFRsZE9YTHk1d051aEVoWHlvMDY1UjRycjMzYkxlQ0FUdFdyc3NMemFVRmhaTVpubndFUm5DSzVCdTJaUkZwOHU2bzY5T1dZd2lJTzZUbE5GcE5uQzJmSWs4OVoxdnV6VHZUOFZPa3RweEt5NEJEb0tXbTdFR1VDU3RYcl81ZVVWZHBpSU5sOG1EcEppZTZwSGxCazllV2hWTFpQUnFyaUp5ck0tbWNRSzZB?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
-          "fonte": "GZH",
-          "data": "Fri, 22 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "fonte": "GZH",
-          "data": "Fri, 22 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Giovani Bastos Moralles",
       "nome_urna": "Giovani Moralles",
       "partido": "PRD",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["São João", "Santa Rosa", "Barra"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Saiba mais sobre a nova taxa de iluminação pública de Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sat, 08 Apr 2023",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlltVUdXUVdjbGh3eXdxX0RqRkYxa1BHQWF0cm0yQzFoT2NDUWZ3NUpNek1mNjhaX3NjVjZZdDVRVkNNOWUxS2liekFXTG9Yd3BlOV8tb2F1V1hCNkFvYk1GMGZnSHZFdVJ4MGVUcnRVQTBKckE4RXF5ZjdZOHlXblE3UUFZdlRnNk1HSW94cWwtN01OajNTQk1BNUt0X1o3bEF2TXZra2xWWlk?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Aprovada Taxa de Iluminação Pública em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Mon, 27 Dec 2021",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3I5RjZSYlR1Y0IwQm5WajJ5QlNCT0JzQUNtMEpJUUJzOUVoMFItc3RzQTA3WC1jN1JCd1BiTlZLd3ZFOXlkeE1QUGpSTUIzS1UtNXdqZl82NG1GdTVkSzQtTzJCMC0ybm52MHdRLWNtTkxQU2JIOXBuT0NnRkNrUm1sSEVaREJfekE?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara aprova reajuste de servidores municipais de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 15 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFB2LXBBRV9GdFZ3bF9GbF9zdUpkQUpTbWVjZW1BSTlNenRXNDBkZWJYUThmamNKYmVxQ0RnTHo2SVZhYkg3VUdGTmZ6NXpaODFNNHdmemRCSG5sTE1oVWsySGU4VUR5MVpucFdZZFRoV3U3aFRJcGlwRzVodUt4ZGdnanJEdHVuYktpekY4LXZiY1d0ck1URGJBWjZoSThoNl9NSTlXaXVhWnR2RWROdHJ2R0xHd1JqbFNGMmh4RGlBRWZrczBuVlpacTN4X1RrNkp2a0VMbEJWNWFuR1Q3Yl9hOVRGRGpYZ2xr?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Glauber Nunes Pedroso",
       "nome_urna": "Glauber Pedroso",
       "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Ilha dos Marinheiros", "Ilha da Torotama", "Rural"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
-          "fonte": "GZH",
-          "data": "Fri, 22 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara aprova reajuste de servidores municipais de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 15 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFB2LXBBRV9GdFZ3bF9GbF9zdUpkQUpTbWVjZW1BSTlNenRXNDBkZWJYUThmamNKYmVxQ0RnTHo2SVZhYkg3VUdGTmZ6NXpaODFNNHdmemRCSG5sTE1oVWsySGU4VUR5MVpucFdZZFRoV3U3aFRJcGlwRzVodUt4ZGdnanJEdHVuYktpekY4LXZiY1d0ck1URGJBWjZoSThoNl9NSTlXaXVhWnR2RWROdHJ2R0xHd1JqbFNGMmh4RGlBRWZrczBuVlpacTN4X1RrNkp2a0VMbEJWNWFuR1Q3Yl9hOVRGRGpYZ2xr?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "fonte": "GZH",
-          "data": "Fri, 22 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Caso Joca: CPI aprova relatório e aponta falhas graves no atendimento que terminou na morte de menino na UPA Cassino",
-          "fonte": "O Litorâneo",
-          "data": "Fri, 22 May 2026",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNTBUUDJYdVg3ZE1MbWtFYmMzUzR1MjdPNlBuYkNHbmtiRE0xUHdYUnI2UTRCWjVlNXRJZnRyWm9CRDhwVW1KUE82WjUzV3Z3eVZkMU56bVp2WVhPZWpERmg0Q2FUWU9fd2QxQl9XVDF2dUpVazF0VVBFZU5aZThLVzNLN3ZUSmJtNXdPYWstejRVTHN0b2k1cy00SWxQN1JUX1NoTmZfSjNXYm5SXzJ6T2czWXRIVm04RVh6cVk3YlVpcVZTQnVnR2Zkc01GenEwdklxdWlkOWs0dmVCRGo2UzNVSWF4Q2VqSC1QZWd1alU3ajk4d0d3MTBDaU0yRkxlU1pnSVVueEVaQklCemNzRHdaLWQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Jefferson Bonilha Mendes",
       "nome_urna": "Lary",
       "partido": "MDB",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque Marinha", "Hidráulica"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Obras de pavimentação e drenagem serão retomadas no bairro Getúlio Vargas",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 20 Jul 2023",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRTd1a0hqcFV2VkFlTG9FRFZTMVktNXFDZnRwVnZQRmlkTkxsZUpDZmJLR3NlWElCMDNpR0lTY1JHek5rM3dzZTBmSzh2NDcwUUwyclpjUlluSVJlUjF1dU4zNDgxWGlCVkUzcG8zSG9UMk16UG1xaTZpQi13cWlXOXNQZlBSaHdTdnJCZFJxakZDeUtNMTF1dFlRb2NQOW14d1d3eFJCZlNkdw?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Júlio César Lamim Martins de Oliveira",
       "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 56.150,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Miguel de Castro Moreira"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
-          "fonte": "GZH",
-          "data": "Sun, 16 Aug 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "fonte": "GZH",
-          "data": "Sun, 04 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Laura Tais Machado Fagundes",
       "nome_urna": "Laurinha",
       "partido": "MDB",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque Marinha", "Profilurb", "Castelo Branco"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "fonte": "GZH",
-          "data": "Fri, 04 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "fonte": "Rio Grande TEM",
-          "data": "Sat, 05 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Praça Shopping e Cinesystem realizam sessão de cinema especial para pets",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 19 Aug 2021",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzJMTGRXWUxkbmZidFdnRlIxdjZrdF9xcDJ4T0hNd2Nwb2NsTEtDRHJhTzdGcW9PektjTHNPczdCSjZhbF9pRzkxRE1ySHhaclFLcjJfZHQwQ3h4VFRGRHA3NWZMR1FzZlpFVVAxREtzelcza2M2ZG5PdlE0QWJkZWtVWDJvLUV6Qm04RGpnbFJvTnNmS0tyV3FrTGRIV2tJZjhhVi1R?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Luciano da Silva Figueiredo",
       "nome_urna": "Luka",
       "partido": "PSDB",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 439.000,00",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Cassino", "Querência", "Bolaxa"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Quem é Luciano Figueiredo - Luka, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
-          "fonte": "GZH",
-          "data": "Sun, 16 Aug 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNb1VDR29jaWdsRlhmS1dZRFZxQWRYY0NXc3NxOHlXQkFPTVQ4blBFeENWNkpURG5tMWxvazNFS1ZLQkhrRUx0NlpXSExodXV5VHZWdVA2VVJveW9vUkNuN3g5eFV5bGZ2M09sMWpXNVhLYURqTXZibFNjZ3NveEFyX3FOeklyT1gteGFTVV82T2dabWlia2hndXFOcy1tMXVDQnhmMlhIY3dqeGx5TDlRbWVHb0NkNzROaDloUk5iS1poQVZiU0hGQWNZRF9JWXR6N2lHQ284MjdLNlFjOWI5SjJUNnBUN0dEWkU0WUtsc1BFZS1MNVEzRWg3Tl9FRlQtM3VUQVlhamxDV294bzVLb28xbE1CYm1RM3YyY3dxVWVhMVZZZklEbQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "fonte": "GZH",
-          "data": "Sun, 04 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Luiz Francisco Spotorno",
       "nome_urna": "Luiz Francisco Spotorno",
       "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "R$ 1.369.682,10",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Cidade Nova", "Barra"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
-          "fonte": "GZH",
-          "data": "Thu, 09 Jul 2026",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "COMISSÃO DE TRANSMISSÃO DE CARGO ELETIVO",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 31 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXhKbWNuRExwOHozLXNkelgxWEo1T25nSDY2SzZPeWQ5YVNCdHFiNE92YVpUZXVfYTdNZGhUclRTSFNYREhEVExOQ2VxbEoyNDVMSnlOUGpock9mWkcxdUpKbC1Ba050bzB5WFgwWVU3cmxSN3o1bzc5NTBrUFhYS0FUd3E1ODlObnMzOG5ibW5LQQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Nilton Mendes Machado",
       "nome_urna": "Nilton Machado",
       "partido": "REPUBLICANOS",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque Marinha", "Junção", "Vila Militar"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "fonte": "GZH",
-          "data": "Sun, 16 Aug 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Rovam Simões Gonçalves de Castro",
       "nome_urna": "Rovam Castro",
       "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Centro", "Trevo", "Vila Maria"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara Municipal do Rio Grande elege nova Mesa Diretora",
-          "fonte": "Rio Grande TEM",
-          "data": "Tue, 23 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU09wbW9NV0RPam5TanJaclE3bjlvNy16YWFHTzV0RFU4c3dhWjlmUlhBS3ZmOG5ZNTlKMWtlU01yTWI1M2hnZkdfRGRVX3QxSGk4enI2dENIbURDVDZJU0tERlpzd21BSTd5SXFQdVZuRThkM05FZFhidHo2dXluV3dxLTJySHhraGNzLXB2cGJRdw?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "IFRS campus Rio Grande discute abertura de novo curso na área de cinema e audiovisual",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 30 Mar 2025",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHlLMk9ZTjNhV3owbHhvTnQxMmdxdU1EUXVBQ0trRllwaVZfMlh5bkkzSEVoUDhWNTZPLXF6cU8wOHNFVnU0NTl2aWxaX25GS0tOMWpyNUJ6Zk1HdmZEV3FrUlNLNkdxSXZMelpzZUhuSmpwNUdqYkZMVzIzWHROblgtRFhYSktCSjhVVFBmRlIzeXF4bTQ3U3piVmRuUXVQUlRBZWdaRWdqc2NHeGFLX1RBS1NWN0N6NWc?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PL",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Cassino", "Centro", "Cidade Nova"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "fonte": "GZH",
-          "data": "Sun, 04 Oct 2026",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     },
     {
       "nome": "Vergilio Franz Souza",
       "nome_urna": "Gaúcho dos Bairros",
       "partido": "PP",
       "cargo_mesa": "",
-      "bens_declarados": "Consultar TSE 2024",
-      "tse_url": "https://divulgacandcontas.tse.jus.br/",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": ["Parque Marinha", "Profilurb", "Vila Braz", "São João"],
+      "presenca": { "presentes": 0, "total": 0, "ultima_sessao": "Mistério..." },
       "assessores": [],
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "atividades": [
-        {
-          "titulo": "Veja quais são os 21 vereadores eleitos em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Sun, 06 Oct 2024",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelMzNmN6TDBJM2tTZXJkNVd4NnFBbk9TcE0xYlJxT25yS0FfT0RORUthQnQ3WGkwN21EMC14bzA1OWRfcDdpMDJNdU1JQ0Z4VkVzbVVoVjdNZ2dxUURIanBWT0hTS0RZRWFiTHJjZDZ3ZXJXWVF4NWVJTXhZNk9LYlNNTWI3V3Y3cFVmTXVfTQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Rovam Castro (PT) é eleito Presidente da Câmara Municipal do Rio Grande",
-          "fonte": "Rio Grande TEM",
-          "data": "Thu, 02 Jan 2025",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSjlreDFiQURhY3dlc0ZybU52WkRYdkUzWm5oZlo4aVBZeWh0dXlTOFl2UE5NcmRVTWlGVnhyaFRoMHJGcjU1WDRXb0RhUllISTdSX0NYa0dDRXRLUThQeUhOYnlGWWZ5VVBqS1F0Qkowdm1zT1FKalhBSmI0SlRoTDE2b0xRUjJ3UmVjUTR4a1o3TXVyTXpSSFU5Z0t5NWlyTHdXMQ?oc=5",
-          "fixa": false
-        },
-        {
-          "titulo": "Câmara aprova reajuste de servidores municipais de Rio Grande",
-          "fonte": "GZH",
-          "data": "Mon, 15 Dec 2025",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaFB2LXBBRV9GdFZ3bF9GbF9zdUpkQUpTbWVjZW1BSTlNenRXNDBkZWJYUThmamNKYmVxQ0RnTHo2SVZhYkg3VUdGTmZ6NXpaODFNNHdmemRCSG5sTE1oVWsySGU4VUR5MVpucFdZZFRoV3U3aFRJcGlwRzVodUt4ZGdnanJEdHVuYktpekY4LXZiY1d0ck1URGJBWjZoSThoNl9NSTlXaXVhWnR2RWROdHJ2R0xHd1JqbFNGMmh4RGlBRWZrczBuVlpacTN4X1RrNkp2a0VMbEJWNWFuR1Q3Yl9hOVRGRGpYZ2xr?oc=5",
-          "fixa": false
-        }
-      ]
+      "instagram": "",
+      "ultima_noticia_ts": 0,
+      "ultima_noticia_data": "",
+      "atividades": []
     }
   ],
-  "ultimas_movimentacoes": [
+  "ultimas_movimentacoes": [],
+  "mural_bairros": [
     {
-      "titulo": "Promotoria inaugura sua nova sede em Rio Grande",
-      "fonte": "O Litorâneo",
-      "data": "Sat, 22 Oct 2022",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aTjEyZTJBMnlUdXRGS1J0TnpiZWtaN0ltVzBfSTV4UFVtNTRhalFnQUw5ZV9OLVRSODhHUVVBN1RpZUJvbzE1RjR0YXhrbEt6NHVwX1RYWGx4S3J6d3dxR0R6ZXhBYzQ?oc=5"
+      "id": 1,
+      "bairro": "Balneário Cassino",
+      "autor": "Morador Anônimo",
+      "data": "10/12/2026",
+      "direcionado_para": ["Juquinha", "Denise Marques", "Flavio Maciel", "Luka", "Salomão Moraes", "Prefeitura"],
+      "mensagem": "Falta manutenção na iluminação pública e limpeza das valetas nas ruas transversais próximas à Av. Rio Grande."
     },
     {
-      "titulo": "Semeadura da soja chega a 79% no Rio Grande do Sul",
-      "fonte": "O Litorâneo",
-      "data": "Wed, 08 Jun 2022",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tcjFFQzlWX01XRlpQTzl2Vi10cm43dGQ3MGZGVTh0SmhJRmJGQXhzYlFxWVJRZmloYll0UGF6UTZYOXNsTVVLd2NJdVk4M0dmQmgtOW0zM09QSHVoZi03aHhkQnRtcFE?oc=5"
-    },
-    {
-      "titulo": "Três escolas municipais do Rio Grande receberão melhorias na infraestrutura",
-      "fonte": "O Litorâneo",
-      "data": "Thu, 20 Jul 2023",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaXhnckF4dFhlNnlvck1iUTNSR09fNW5ldHJIVWVJM3FRSkFpTEp2ME1aZ00xeGRrRFlqV1JjQUVFWWRCSy1jbC1ZemNNUzluSFFYelpvdWhuRmRQMFc4c0tOeFpVNjN5bnBjVmw1cGNlLUdQc1pOMDJYRXRKODJFV3dlZDhJLTFuQXhnaGN4RDhJOUw4TTRiWXc4QlAzV3N4ZWNDelQycV93Zjd1TFQtS0hvUmh2ZHZtS1RQUEZpUDFLVkMwd0w0NGNlV1ZRSDMybHBzS1ZSTXY4NHViWHBJ?oc=5"
-    },
-    {
-      "titulo": "Eleita a nova direção de conselhos da Santa Casa do Rio Grande",
-      "fonte": "O Litorâneo",
-      "data": "Sat, 16 Dec 2023",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQVBsX3FGa0JsMGp6a3Q2dHlXSkFreGVhNlNTdFZzTzB0YkE2ZmlXZ3JPeDhvdmo1ZEllUEUyM1RNZ2Nmby1oVFlGQ3ljczdPOEpxX05tQ0RIakpGVE1YWjU1NmktRXE2Ry14dmMwbG5IV2RIdTBYSC1Ra050VlBGQTl6bmRSMWYxWHA3MmxFZHZKUENHUlUyTmtGcXJJOFZVeFVpaWo0QlNUby1HeEZldDRzcTFuck5QdzQtelVKQTBLMHc4REkzS0JMZUp1Zw?oc=5"
-    },
-    {
-      "titulo": "Iniciadas as eleições em Rio Grande",
-      "fonte": "O Litorâneo",
-      "data": "Sun, 02 Oct 2022",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGlENWloNVhWWlBIakNJTnQ0OHlDa2dTMDFHUUFZLWNFa3VnOHpqeDdfS0xwTmdHR2ZqWEdWUS0zdGZMVzMweWM0ejh5OGpPN1g5X0o2OFZreVVyOG92VXFvVzhfamhxQy02cDZ4SjF5bVVkekZFYVBRRlI2Zi1SbG12cDZidlV2LUkxdlFiMk5lVnJCMnplS2NpRnQ2YU94cVBQeWhlSEdFUjh5dXc?oc=5"
-    },
-    {
-      "titulo": "PREFEITURA DO RIO GRANDE E NOVA RHEINGANTZ - UMA PARCERIA QUE DEIXARÁ TRAÇOS NA HISTÓRIA",
-      "fonte": "Papareia News",
-      "data": "Sat, 05 Jun 2021",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UVjlnTnd0aTRyQ2JISk9WX21zSDdpS24wbjZ6aHJHZmM3cGU5TEgtQ0RVdWZzUV93VGhFbG1zcnhEVENTT1JDT3N4S3gwc0d1bFF0cFBvSXlaVnh6bVpLdFdyU0lXQnJWZWg1MlFCdDZHMmRGcl9lMEsxM1F2Zw?oc=5"
-    },
-    {
-      "titulo": "ESCOLA CIPRIANO PORTO ALEGRE REALIZA MOSTRA CULTURAL E FEIRA DE CIÊNCIAS",
-      "fonte": "Papareia News",
-      "data": "Sat, 25 Nov 2023",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX0FqYldOOUR0dmxpc3VmRV8zZlkwVXMwZ0t5NmV2YVR4b185c2dFTGhoZEEyclZEZXJMc2NKU0VVaE9jbTBEMHEycUJIN2hfOUs3UG1ndzJMRkpJY0VnRW5BNV9oMFFpQXFtVTRzaUd0VWNDQk9zTW5vMlRTMjM2NHo0bDY3VEZRMl9Fck9fVmxjSmdjUzJMVFViSTNpam1lZU1VVDNKSmtFeFUwOEduaDlkYUxlU0FvbXhUQngzRQ?oc=5"
-    },
-    {
-      "titulo": "PRF INAUGURA NOVA UNIDADE OPERACIONAL DE RG",
-      "fonte": "Papareia News",
-      "data": "Sun, 03 Dec 2023",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUFKRVFLQjVhQ2hnOXE1MnQ3eUxIYmdOdjB6amdmelBab09kSVE4Q3pYZlBBU25TdGVKOXJvdFpNTEVpQVpIZklVLWdUN2xHNUMxYnlzRHUyWEZ1RmZXb1kxN0ZNMkd4em9vcDBxS0h1VFkzX2pSTWpPNnBXZkZuVmFwWE9CN2xDaGNqeGQ5cFNxQU80SE13Rg?oc=5"
-    },
-    {
-      "titulo": "Listando notícias com a tag Corpo de Bombeiros",
-      "fonte": "Papareia News",
-      "data": "Wed, 01 Apr 2020",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXlVVzJsVEJsdmlRd1pEQ1FZZEd6elpIYWZXYS11U2tfbldEaW9tbFIwdjczWllnb0JxQzlkdXdGM2NiaUNOUlg2c2laVzdubEp3V2lMQlVsVjRxWWlhTVRaX05SM3Z0LTZhMXpCczhiOWg2dkU4RFRXc0ZnZVBkdkRCMzIyUnc?oc=5"
-    },
-    {
-      "titulo": "6º GAC PROMOVE CAFÉ DA MANHÃ COM A IMPRENSA PARA DIVULGAÇÃO DE AÇÕES",
-      "fonte": "Papareia News",
-      "data": "Fri, 25 Sep 2020",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xUVRaNlJHWlp5cm1fVUVlUlplM3hBb05UTDhPcjh3UDd5RjkwcVRNWFhmT2ltbExZTjJnbFFkQUwyckFjV2ZuejF2THpISzNoX3RIQVAxeUtzYWtnVmlPQXlVdTRvM1BnUnJBYUNfV0R4Ymt4R1c3ay0tWEhjUQ?oc=5"
-    },
-    {
-      "titulo": "Vagas Sine Rio Grande 09/12/2026",
-      "fonte": "Rio Grande TEM",
-      "data": "Tue, 08 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04S25wYU1VVFBFRGowa0hITFFkdUEwLUhjaUlFdHdhMmY0VnAzdFB4SzN6NVExQkllV3JQQk5rNGU5a3ZHb1RQLXo5Um5QNlV1dmFyMXN0Qi1GZVd6dHNBdVBMdDRNREhUX3NYQ09zbnREams?oc=5"
-    },
-    {
-      "titulo": "Programação Cinesystem Praça Rio Grande Shopping de 19/11/2026 a 25/11/2026",
-      "fonte": "Rio Grande TEM",
-      "data": "Fri, 20 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUJydjFhOVp0Tk1ZLWZ6NElwQml5cW9tRmRCbDdJeEtSVEhvWUp6X19aQXNpSFZ2RkhSSGJ4aDdSbDlMb0pvVFlvbi12SWNPZXpGQU1Md3FxMWp1WXR2WnprejVhTGYxRlVhOFZIcm1sb0liY2dudlowaUFuaG42X3FON0g0cTlhalFOajlFMGV0cGFUWmpENnRVMXJVOVc3cHY3Zm8zVDNqWmx1?oc=5"
-    },
-    {
-      "titulo": "Escolinha Tia Gleci inaugurou exposição de Natal no Praça Shopping",
-      "fonte": "Rio Grande TEM",
-      "data": "Wed, 02 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzZxVU9JSmZtZFEzX3hqdS10Ui1fLTM1NGt4ckljdndqejF3MnZzcFFlVEtUNURSSHlaYy05NXVDTnUzNmJyUW1ZdGRuSXZQUDVocm9CRlZWNTVhWDBObENuWEoxLUNEY2xOdHVFYlQ4eHdJbW9yWlphZXQ4aGVaVTBDLUI5SlU3bW5TYzlnalh2RjJ3SGJxNVdSVDktMHAy?oc=5"
-    },
-    {
-      "titulo": "Black Friday do Praça Shopping acontece nesta sexta-feira",
-      "fonte": "Rio Grande TEM",
-      "data": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmpTeFZDcjJULXV2UDU4d3B1RUE0S3pycEpTbENZY25hUzZSbHBZU3N1am5kc0tydHBtZ2FFOTRrcGZiRy1mb2M3OURzelBCX3ZxXzQ0NmpSQnFQU1VYbXVDV3ZsNVhHNkZ3SW9JYTJVYmxERHhjbURGMmV1NkpNZ3kyWjFXUGsyTURVX2pSWTB3RHRF?oc=5"
-    },
-    {
-      "titulo": "Vagas Sine Rio Grande 04/12/2026",
-      "fonte": "Rio Grande TEM",
-      "data": "Fri, 04 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBINldpWTUyWmpvbzV5MFZ2aFNUZXZiM1pKRlRKOEpqUDdRc2NtdnBsdTVJR3RRWXRDdnZtOWluU2JpMmZSU1ZvQ3ZoOEE0b2ZVaE9yU19lWEtGTlJoeDRsem9fbkw3dU9vVDZreW5uOGp1Zw?oc=5"
-    },
-    {
-      "titulo": "Presidente da ABCS fala sobre o futuro do carvão no Rio Grande do Sul",
-      "fonte": "GZH",
-      "data": "Wed, 09 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0c0LU9DOEdZQlM1MzdTQjNKNVhRS2pMZ3NsdnBRRGlOYjZxaUZyc19LUE9pR2xTOU9QanM4UGl5SldrZnhuSlZDUDlsME4zZGdjeFpaZFhuZ2p0TEFicUQtVXR2WGZQd29RU2lVcEgwQ0tyTmExZjVldkpfdVpjV3QyRmdIUzEyWG81bkRUMGNUcUFLUzNrVWhNZV9UYmdPLU5NM0pjcGpiS1hIYTFiQWF0a0paMzVEZHJDNzlxSVl2eGlxOGllZkYwYTl4VEkwTk1VSw?oc=5"
-    },
-    {
-      "titulo": "Após seis anos de queda, nascimentos voltam a aumentar em Rio Grande, aponta IBGE",
-      "fonte": "GZH",
-      "data": "Wed, 09 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOVdPQXAzUTNIS2hKclVVYlIxeVVWM1R4aUtLaXdsYVVqeDVHdW0yaFJsVUJMZlJjUk5NSGR3eFRoZHgwNU1hV2tacDJSR3ptaDMyVkJZMVBBTXpZVUZnUWhLdlh0ZzVGMmRvcEQ2Sk9LZWRDWGZYbm9fWnhETy01QXNsQXQ2UE1tb2RYeUFPakNCSFliZ1JQU0p2eG5nOGxVUDFjWTRXT0t6bTRoTmo4VUo5dGJvVWpfdjBlN0RjVkV0aldsa25KZGZ3dGtGeVdwOFVORUdnSmlsQUNBeV9PaTc4RE9KRnB6NUZVSjJzSkxpd044QXVranBYaGVDQ0k?oc=5"
-    },
-    {
-      "titulo": "Rio Grande do Sul corre o risco de ficar sem ministros no governo Lula 4",
-      "fonte": "GZH",
-      "data": "Mon, 07 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQZHZzVEJmOFhveWZBQndDenozUVhmX29tLW16NHdJdGd4RzRSckRpWGZZQl9HVHZNcXVRX1RSa3lXeW14N3d6bHJ1ejY5ZVNhdURGSUNRT29xUzlFT0xoUmtybEM0OENUTnQ5V3NRWmZoSlgwSE9QV1dwTlA4UHV6SGZHdXRxbHZSd2dNVDZIdWstdU1PNDJFeDU2U1BTYTJNbHBVcFpiSHpjWlZzTWowcFJTLXFacVBMN1ZSMFNQTFlJQjVDckd4N0NRd0UxbEhlTFpjbUtyTjNYbTRaaTBNOFotWElhU1pMcU1SVXJEZGVmendFTG5pNWRiaGRWRTU3cjBkVTlEY1BoZXBRcGc?oc=5"
-    },
-    {
-      "titulo": "Imagens de orixás são destruídas em ato de vandalismo em Rio Grande",
-      "fonte": "GZH",
-      "data": "Mon, 07 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORUN1UG1FbENBLUNQWVVYbDVXdmZQNDVwWElCNmdrZVE2R1A0ZkRCcko0YmdkWWdMN21yQUJwVEZhck82Z0F6ZlRUSUlEZ1NwZEpQUlQ4MV9jNU8xd21XcTdtcUpHcDBSMnFqU1dHWVBXbnVOSkVhUm9yd1A4YXJsSmMyN0JoOWt4TFE3cExHZ21uQXUxVW9Ra1g0WEdoaDA2bi11ekF6V1Fjbi11MXRpUnFwdjN4THJFWE55WjRiUU1STWc5WV8xaGRCaW81M2FIaXc?oc=5"
-    },
-    {
-      "titulo": "Como ocupar e preservar a orla de Rio Grande? Consulta pública identifica conflitos ambientais e sociais",
-      "fonte": "GZH",
-      "data": "Tue, 08 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxObzdjdGNMZGlGcm9QQnk2S2kyblg2Q1UxSU96RVVTYk1GbHVzWGE4M0N1dUlPT1paeDA3VXpvd1pRQkdDQzRMTkVMWkdpaXF1bW9McVhjRGhmYkQ1MmdRbkxMQmd5V2NRdnQxam5yVG1xb042V2IxV3hIVWVpVVN0VGlhXzdNT0Jrcmd1TmJlREQxSHRGNTVwcjVYTGZmZUZoRmJzQlJzVFBQRDRSU2FhSEpwaVVwdXd0TjJzb2RMcEQzOGRkVTBuNW9QUnZsY1ZpZG1GTDh2YS1WSGg0eDRJcnBnY3RsQ19HbHc5RGhhenB6NjJIbDlCaGlIREdxNUVLLVRRZ3MwQkdQcFg2aXVoNkpCeXpDYVVhUnhiNUdkOFFJclU?oc=5"
-    },
-    {
-      "titulo": "Oceano e ameaças renováveis: a resistência ancestral no litoral do Rio Grande do Norte",
-      "fonte": "((o))eco | Jornalismo Ambiental",
-      "data": "Tue, 08 Dec 2026",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDFPdnAtMVBkNTVSaUhfSWwySERzYlVnYlR3TWUzYldHaUZDMTlKd1A1eS1yRTQ2VE1pckhxekllWTlOTUxEWWFLSUNhaUV3R3pMZkZUME5RdmxJb0xPTWJRTlptaWRHRGIxNFVZSUEtZVg2R1pZVTVRTnNMUEdfWVJSVl8wcl9vZlhnMzF3ek9TcmdIYTc1ZXBGSHNiUF9yM3loOXBGeDZMOHhXaHdDQ0lPemwxamxlbUE?oc=5"
-    },
-    {
-      "titulo": "Previsão para sexta-feira (11) e sábado (12):",
-      "fonte": "INMET",
-      "data": "Thu, 10 Sep 2026",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUFVckZBZVM0MGIybERWX2ZuMk1MNlZUTkotV0gwLWFjOXd6THZXYTlyajlxaHhiNzluTUlFcnktSElnQUIzWE54QUdCMHg0Z0ZiM1lXVG5ZTlZVQ0RhcnlQQXRrYU8tSUkyWVZBSGtKZEVud0VFMHBUVVNFZVp0NU95U2RvaGRtUTl5R3hGT1U?oc=5"
-    },
-    {
-      "titulo": "Tempestades e granizo atingem Rio Grande do Sul",
-      "fonte": "Agência Brasil",
-      "data": "Fri, 17 Jul 2026",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaml3Mnh2TW1FeDEtei1zdUNST1ZzZDBGWUdPaFZQSWtLZjFETXloYU1vNUdJWk5JVDJTS2JwcV84Wk11LThjYkQ2VVpPSHYxbXlkQ2tOT1lmbmVTclYySE5zWkZtLThkVUE0cGRfTkJ0ejNOaWl3Mjc2blRmZFljMU5qbXJOREU2R3I0X1dLVjRvSHZaWTFIRjJ4YXRWZVQ0ZzFxMjZuUTBmbmM2YmtxN0FR?oc=5"
-    },
-    {
-      "titulo": "Ciclone atua no oceano e RS tem previsão de chuva para o fim de semana de Eleições; confira a previsão",
-      "fonte": "G1",
-      "data": "Sat, 03 Oct 2026",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSGwzSnhDZlB0NkYzMFd0WjNYa2xULVptZkpGcFFWVDgxNTFhM0JiS0RxQlZkWWRkVG8wVXR4UEc0SXJhTWJiZEFKN3gwZGU1dXNYTl95VlpiSjNnTG1JSDlpNnZicWpZUWVGbU96bEVaR2tzVG8weEprVG93U0h5clJScWNEWl94RWpBS3dHT0t5WEQtWUxaRmFEeU9CZUR6Q0Z6aDhVaFVPZVl1SWhyMDN1Y01pMGlRWXVkT19GRzRQSUVWUHZNVWdzNnYyRGdtQ09qNnQzeHpqY2t3OHJCYjlnQm5RbWE4b3pTTVFieTBuWE1WUlI4NFJ6MlDSAYsCQVVfeXFMTzIwWll2XzJFbGtKbnNXUFhpOGd5QV9qXzhoemxsMjloZXdvOHI1eTR4bzFkeW5YVGhNMWpqYXdXTjZLQ2xvc3BXTEtPeVk4ZThwSDR0UGw4X0M0Zk9yMDJPajZseFRhTmd3RjdIb1RzdnR6SUVEVGNXQW10NXdvajNRR2UxeURVblpZblhEU1o5TV90ZnB6ZlFrcUJvWFMzNTlyeFJqQTNXa0p6a3RxVk0xcVhOOWNHX04zckhWLWV2d25oY2U5VVRNbFlkWW16R0NsaXhuRGhZWGNrS0dZcThnRTFTT1NlbXVQNzJfdFNmbHJRN3YxZXRlaEdUWndlZXNwclVhZzFzYV9R?oc=5"
-    },
-    {
-      "titulo": "Ciclone extratropical em formação no oceano entre o Rio Grande do Sul e o Uruguai impulsiona frente fria",
-      "fonte": "RBA TV",
-      "data": "Thu, 06 Aug 2026",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbWwzZDZidDhid1RHeG84TWluMUl0RWdTcElBS29MWGdDUGtNY19jR3FMdUdyaG5VWEtEZWw5RTVjY0ltS0JpSkN1ZFlhd1FGczhONkVaUnQxMUJCczFHNkdXUVpRZHZ5NVBJTDlFcFRlX1UwNE85b1VuMExpU0xVTGhiMHFZNXNzeXp0RjhNTnA2Tkt2SDBkMmxqTzFpQmhlOVlBZjNoQlBmT0tBZWc4ZUVDMmJkUXpiTGpIbV9vdEZXU3paMUpzMk5ZcUpJeTNuT2hVS3B3?oc=5"
+      "id": 2,
+      "bairro": "Parque Marinha",
+      "autor": "Comunidade Marinha",
+      "data": "10/12/2026",
+      "direcionado_para": ["Repolhinho", "Lary", "Laurinha", "Nilton Machado", "Gaúcho dos Bairros", "Prefeitura"],
+      "mensagem": "Solicitamos fiscalização nos horários do transporte coletivo nos horários de pico e patrolamento nas vias sem calçamento."
     }
   ]
 }
