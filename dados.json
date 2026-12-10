@@ -1,8 +1,8 @@
 {
   "cidade": "Rio Grande - RS",
-  "fonte": "https://www.riogrande.rs.leg.br/vereadores",
+  "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "10/12/2026 às 14:33",
+  "atualizado_em": "10/12/2026 às 14:50",
   "ultima_atividade_imprensa": {
     "timestamp": 1796761754,
     "data_hora": "08/12/2026 às 17:29",
@@ -123,9 +123,9 @@
         "Profilurb"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
@@ -184,9 +184,9 @@
         "Vila Militar"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
@@ -242,9 +242,9 @@
         "Centro"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/ce/60002129518.jpg?qs=2024102501",
@@ -301,9 +301,9 @@
         "Querência"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "",
@@ -361,8 +361,8 @@
       ],
       "presenca": {
         "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
@@ -419,9 +419,9 @@
         "Senandes"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002071160_div.jpg?quality=80&auth=b3c58c0633cd5b45485796e47bf19949dc1472c15a6b5bcf321e0294ee0d53ad&width=1200&height=675&smart=true",
@@ -465,64 +465,6 @@
       ]
     },
     {
-      "nome": "Rubilar Borges Tavares Junior",
-      "nome_urna": "Juquinha",
-      "partido": "PSB",
-      "cargo_mesa": "2º Secretário (2026)",
-      "bens_declarados": "R$ 181.834,50",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "camara@riogrande.rs.leg.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Querência"
-      ],
-      "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
-      },
-      "assessores": [],
-      "foto": "https://vereadorjuquinha.com.br/wp-content/uploads/2023/07/about1.png",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1794556800,
-      "ultima_noticia_data": "13/11/2026",
-      "atividades": [
-        {
-          "titulo": "Juquinha Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQWJkSG0tWWNJYmNabDBJQnlESFQxQmlCOUkxdFNrdDFIUDN4Mmp0LVJ5VkNYdVRLTG94ZWZMOHNwV3BJMjByYlBMUXNBRS1PMHRjc0R2RFhHZDZaNDFSbGpPOHlCOGNGVTZRNGJtUW1neDl0VjlwOG1YTHQ1ZzBhLW5YblR3ZnFCYW1STXZwZHBTWnpIclhDU0JoQUhpdVNhSkxJeFQyNE8?oc=5",
-          "fonte": "Imprensa Local",
-          "ts": 1794556800,
-          "data": "13/11/2026",
-          "data_hora": "13/11/2026 às 05:00"
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Juquinha (PSB)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC05VFc0Tkt0a09qY3NNZU5hdS1YU3pITmJzWE1kYzMwRHlFNmYyWVVlNWN0Q0h3bG1ERzBYR1o1Y0UtQmFvb21FV01jT2FHZWY0TWw1bTJBX0UtQmdyY1Vub3N0VUJLYTNpby1rLXE5RE9zYWxnekRhdVc5R2xwQWFKMlB5WjV6ZDVxREdYeFB3djVRYUhkeUR2QUdlZlN4M2FlVXJyNGY0NkYw?oc=5",
-          "fonte": "Imprensa Local",
-          "ts": 1793692800,
-          "data": "03/11/2026",
-          "data_hora": "03/11/2026 às 05:00"
-        },
-        {
-          "titulo": "Juquinha Psb. . 🚧 Mais segurança e mobilidade para o bairro Parque São Pedro! 🚧\n\nAtendendo aos pedidos da comunidade, garantimos a realização de importantes obras de trânsito para a nossa região. \nO poder executivo confirmou a construção da tão aguardada rótula na esquina do Supermercado Millennium (Rua E com a Av. Osvaldo Martensen), a inversão da preferência das vias e a implementação da nova ciclofaixa. Estas medidas foram desenhadas para reduzir os acidentes e assegurar mais qualidade de vida e proteção para todos os que moram, caminham e trafegam pelo bairro. \n\n🗣️ Reunião da Comunidade 🗣️\nConvido todos os moradores e colegas vereadores para estarem presentes amanhã, às 19 horas, na Associação de Moradores do Parque São Pedro. Estarei no local com a minha assessoria para demonstrar o avanço do nosso trabalho contínuo em prol da segurança da população.",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNXhUbWVQcENQc1ZFUC1weTVTdW9HYy1sUXBVYm5GalA5TEE0MGhsem51WnNiRW95QXhhSm8zcFhSeWZvSUp5X0dZRU9TZGg4ajdNNkV2R3RkS0pPVjZGNlpzYV82TV9xNWZ0R3pkb3BrVkMxMWozeGF5djktcmRMeW5IN3phUXBtMHAwWlpUYXFYeWFTSmdNX0c4LXR4V0RFUGFGN3dLVnVpbE5kaDFGOURISGwzWjVkZ09lVGl6bVB6QWVISVpmZk1pbXpxX2Rpa1daRXY5VUpVdnd0aVpiU0x5c08xaUpTaXc?oc=5",
-          "fonte": "Imprensa Local",
-          "ts": 1793084400,
-          "data": "27/10/2026",
-          "data_hora": "27/10/2026 às 04:00"
-        },
-        {
-          "titulo": "JUQUINHA - Deputado Federal em Rio Grande do Sul",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm5nVXdvMG9PSnNaQ3NFWUZFS2RTb3NzT0FxM0F1djFGQmFZZkhoc25nR0lwOTlrVU5hYnVqUzFXX3B0VWU0UFRQYkNGczJJR0drOUdJZDJGTEZWZUUwTEN6UE5nVnJnaV9vMERQMEhEckhDajFSNGlrVGJZRkJ1TXJRMERrWlhIcnM5S0xFUHRneUQ5TG1v?oc=5",
-          "fonte": "Imprensa Local",
-          "ts": 1790292064,
-          "data": "24/09/2026",
-          "data_hora": "24/09/2026 às 20:21"
-        }
-      ]
-    },
-    {
       "nome": "Júlio César Lamim Martins de Oliveira",
       "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
@@ -535,9 +477,9 @@
         "Miguel de Castro Moreira"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
@@ -594,9 +536,9 @@
         "Vila Militar"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
@@ -653,9 +595,9 @@
         "São Miguel"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
@@ -713,9 +655,9 @@
         "Vila Maria"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "",
@@ -759,6 +701,48 @@
       ]
     },
     {
+      "nome": "Rubilar Borges Tavares Junior",
+      "nome_urna": "Juquinha",
+      "partido": "PSB",
+      "cargo_mesa": "2º Secretário (2026)",
+      "bens_declarados": "R$ 181.834,50",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "camara@riogrande.rs.leg.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência"
+      ],
+      "presenca": {
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
+      },
+      "assessores": [],
+      "foto": "https://vereadorjuquinha.com.br/wp-content/uploads/2023/07/about1.png",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1793084400,
+      "ultima_noticia_data": "27/10/2026",
+      "atividades": [
+        {
+          "titulo": "Juquinha Psb. . 🚧 Mais segurança e mobilidade para o bairro Parque São Pedro! 🚧\n\nAtendendo aos pedidos da comunidade, garantimos a realização de importantes obras de trânsito para a nossa região. \nO poder executivo confirmou a construção da tão aguardada rótula na esquina do Supermercado Millennium (Rua E com a Av. Osvaldo Martensen), a inversão da preferência das vias e a implementação da nova ciclofaixa. Estas medidas foram desenhadas para reduzir os acidentes e assegurar mais qualidade de vida e proteção para todos os que moram, caminham e trafegam pelo bairro. \n\n🗣️ Reunião da Comunidade 🗣️\nConvido todos os moradores e colegas vereadores para estarem presentes amanhã, às 19 horas, na Associação de Moradores do Parque São Pedro. Estarei no local com a minha assessoria para demonstrar o avanço do nosso trabalho contínuo em prol da segurança da população.",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNXhUbWVQcENQc1ZFUC1weTVTdW9HYy1sUXBVYm5GalA5TEE0MGhsem51WnNiRW95QXhhSm8zcFhSeWZvSUp5X0dZRU9TZGg4ajdNNkV2R3RkS0pPVjZGNlpzYV82TV9xNWZ0R3pkb3BrVkMxMWozeGF5djktcmRMeW5IN3phUXBtMHAwWlpUYXFYeWFTSmdNX0c4LXR4V0RFUGFGN3dLVnVpbE5kaDFGOURISGwzWjVkZ09lVGl6bVB6QWVISVpmZk1pbXpxX2Rpa1daRXY5VUpVdnd0aVpiU0x5c08xaUpTaXc?oc=5",
+          "fonte": "Imprensa Local",
+          "ts": 1793084400,
+          "data": "27/10/2026",
+          "data_hora": "27/10/2026 às 04:00"
+        },
+        {
+          "titulo": "Juquinha Psb. . Quem melhor para falar sobre mim do que quem vive essa caminhada ao meu lado? ❤️\n\nAssista até o final. 🙏\n\n#Juquinha #Família #Propósito #RioGrandeRS",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbmRySGhFcjZ5UVNoampWeHRPUjF3eTU5MVdUaFNxQ095UFNoc1lTSHozenk5d2FZYTRkcHJUZHJ5aG92bVNtNEZicmg4dW5NTURwc21SckRkd1ltdEJhQkN6eUJvdnNiMGNKdE0tOE1HVm5CVWtld3M1NmhCdWpQWDFGbUY3dGNJMURpYWx5dDJxc011U19Zd0M3SDhqd0RITjY1YklLYlBPYUtMTXl1bmppcUV4aWpObEpuX0VCT2VfcnoxbS16TGFRNW16ekI5UnhvWlp5RnVvZWJq?oc=5",
+          "fonte": "Imprensa Local",
+          "ts": 1787036400,
+          "data": "18/08/2026",
+          "data_hora": "18/08/2026 às 04:00"
+        }
+      ]
+    },
+    {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PL",
@@ -772,9 +756,9 @@
         "Cidade Nova"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
@@ -831,9 +815,9 @@
         "Jardim do Sol"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "",
@@ -890,9 +874,9 @@
         "Parque Marinha"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "",
@@ -926,12 +910,12 @@
           "data_hora": "26/09/2024 às 08:31"
         },
         {
-          "titulo": "Obras de pavimentação e drenagem serão retomadas no bairro Getúlio Vargas",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRTd1a0hqcFV2VkFlTG9FRFZTMVktNXFDZnRwVnZQRmlkTkxsZUpDZmJLR3NlWElCMDNpR0lTY1JHek5rM3dzZTBmSzh2NDcwUUwyclpjUlluSVJlUjF1dU4zNDgxWGlCVkUzcG8zSG9UMk16UG1xaTZpQi13cWlXOXNQZlBSaHdTdnJCZFJxakZDeUtNMTF1dFlRb2NQOW14d1d3eFJCZlNkdw?oc=5",
+          "titulo": "Apuração das Eleições em Rio Grande (RS) | Eleições 2024",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmszU2puYWdORU00WFhSMmRJak9hemJ3dzdmamF5NVhQSTF6TXR4TW00bUk4aE13V0llQ2pZVEExS3RpX2xra3FkeVFZX2VocEZrcmk5eXB5UjFDOGl1eHFkeHVQMlByWDdiY1p6cTRqeTFHVHJVTVkxejJ3Qm9CU3NkUEV5dE5iSmUyNjIxbWE5WmNYN0hDTG1pdnM?oc=5",
           "fonte": "Imprensa Local",
-          "ts": 1689836400,
-          "data": "20/07/2023",
-          "data_hora": "20/07/2023 às 04:00"
+          "ts": 1726241871,
+          "data": "13/09/2024",
+          "data_hora": "13/09/2024 às 12:37"
         }
       ]
     },
@@ -950,8 +934,8 @@
       ],
       "presenca": {
         "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
@@ -1008,9 +992,9 @@
         "Taim"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
@@ -1067,9 +1051,9 @@
         "Rural"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042769_div.jpg?quality=80&auth=45ffdcc81c001fb5d3e07fe6e93bae400a8593c036cbc157b15eeabcdc1e1ea5&width=1200&height=675&smart=true",
@@ -1110,9 +1094,9 @@
         "Vila Maria"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
@@ -1170,8 +1154,8 @@
       ],
       "presenca": {
         "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://s2-g1.glbimg.com/q43a_mJqrYyFe54ivOG0FyBlwWc=/0x96:724x639/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/9/J/BbNHZMTBu2hkMeLGr8vg/regininha.jpeg",
@@ -1229,9 +1213,9 @@
         "Vila Braz"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "",
@@ -1290,9 +1274,9 @@
         "São João"
       ],
       "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "10/12/2026"
+        "presentes": 2,
+        "total": 2,
+        "ultima_sessao": "Dezembro 2026"
       },
       "assessores": [],
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
@@ -1402,20 +1386,36 @@
       "data_hora": "04/10/2026 às 04:00"
     },
     {
-      "titulo": "RN: eleitores vão escolher entre Allyson e Cadu de Lula para governo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQTkxdmtyZ2JHYkNPcEM1Q0ZJaFliQ0ZVeGdtLVgzeGs1QTIxQUJ2R3VhVGl1aFJ2WmxkMm56RnZGQlh0bkh3MTJWR095UmFJa1FiaktPaXNqbzRlU0pQUG13cV9vNlh6Mjd4X1l2RDRjel9DZnAzWWk0UDdwdXZmRDJBS3cyUmNLaFFrT2MxS2lreC1KNmVaVkhZcndjbXdYTUZSdVRXeThfN3RCNmI4RXVPaDhJenJWQXVTekdCd0YwMFU?oc=5",
-      "fonte": "Imprensa Local",
-      "ts": 1792652400,
-      "data": "22/10/2026",
-      "data_hora": "22/10/2026 às 04:00"
+      "titulo": "Câmara Municipal realiza solenidade de entrega do Título de Cidadão Rio-Grandino e da Medalha de Mérito",
+      "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-realiza-solenidade-de-entrega-do-titulo-de-cidadao-rio-grandino-e-da-medalha-de-merito/e2c3de6cafdefa336693de92859872c1",
+      "fonte": "Câmara RG",
+      "ts": 1796924993,
+      "data": "10/12/2026",
+      "data_hora": "10/12/2026 às 14:49"
     },
     {
-      "titulo": "Cabo Deyvison perde mandato de vereador de Mossoró por desfiliação partidária, decide TRE-RN",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdE45TkJTZElWcXo5X21MdEd0M2RZQnNnWGF5dmNTemtfdV9zYWl6UVFnWTlKbFVDa2x6NVZpdVFRa3VYWDRhSm9mX3BKaGZhLWN6ZGt4MmllOVZiYWh2TkV6NFFCWlpVMEtyY294dGhZcGpYOUtELTAzS2hBY09ZVFBwd01rWjlLLUR1VW13Y0VoZ0NWMkZGY1Z6bEhlNEZERm5zTm53OWxENmcxUzRoeXp1eW9oNm9NamJ0ekFjcTcwblYtY0hwcHBybldxemU1LXRCeXRidmRuTXpOeTVtcTFvd1pYX0JGUGNzUEoyOUxUUdIBgAJBVV95cUxPaXRQTFpKNFBCc3gtdmxZTUNnUE5KVmt3aF9rSlVkdG9SaXU1dHh2UFc3YUM4WU00SlZDWWdMa2dnbzMzR3p6WktMNElxaDNMaUNIcWVGTVZPb05KTVd5ekd0eFg1U0N4LXNtUlVyS1hxc2Z2c1VXTnY5ek51bm0wNFYwdmZoYkxBTTlVanV2UmNkREZBbTZwaE83a0tsaGV6Vk5VQ0F5dy1IVHM2SEk0aDVWMUxBVDY4QkU5MlhtYS1tbmFpaFRhTDNqdUR6Ym95OVFGWlB4WDNwOEs5c0p4clRDRTU5bVVRSUt1QjcxX09vUFd1a0VPWnc5Y09LQmZh?oc=5",
-      "fonte": "GZH",
-      "ts": 1791270000,
-      "data": "06/10/2026",
-      "data_hora": "06/10/2026 às 04:00"
+      "titulo": "Divulgado o resultado da seleção da 8ª edição da “Lei do Livro”",
+      "url": "https://www.riogrande.rs.leg.br/noticia/divulgado-o-resultado-da-selecao-da-8a-edicao-da-lei-do-livro/7934e495bbe48533b0bc0df526f726a8",
+      "fonte": "Câmara RG",
+      "ts": 1796924993,
+      "data": "10/12/2026",
+      "data_hora": "10/12/2026 às 14:49"
+    },
+    {
+      "titulo": "Câmara promove atividade em alusão ao Dia da Consciência Negra",
+      "url": "https://www.riogrande.rs.leg.br/noticia/camara-promove-atividade-em-alusao-ao-dia-da-consciencia-negra/a6a8ed7079a6f42059afc88487363e5c",
+      "fonte": "Câmara RG",
+      "ts": 1796924993,
+      "data": "10/12/2026",
+      "data_hora": "10/12/2026 às 14:49"
+    },
+    {
+      "titulo": "Escola do Legislativo promove workshop de primeiros socorros nesta quinta-feira",
+      "url": "https://www.riogrande.rs.leg.br/noticia/escola-do-legislativo-promove-workshop-de-primeiros-socorros-nesta-quinta-feira-2/d92494e3003def2a764d7a9a6538f1eb",
+      "fonte": "Câmara RG",
+      "ts": 1796924993,
+      "data": "10/12/2026",
+      "data_hora": "10/12/2026 às 14:49"
     }
   ],
   "mural_bairros": [
