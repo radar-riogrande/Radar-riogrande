@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "10/12/2026 às 17:55",
+  "atualizado_em": "10/12/2026 às 18:07",
   "agenda_camara": [
     {
       "data": "10/DEZ/2026",
@@ -437,77 +437,6 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Junção",
-        "São Miguel",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": 0,
-        "total": 0,
-        "ultima_sessao": "Aguardando sincronização"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796440440,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Internacional define primeiras saídas para 2027; saiba quais",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlRPVWNPclBWTzdLTmtLdThOLUJsRHlkY1Z1RE5tU1JFVXZTYVh4UzFRQ3MtVkRXN0hzMm52aU9kMEhzR1VkcmtIRlRWdlBIRnNVTWp2QUF6M05vWkhTXzhtWUR6VEJPZ2NyNExnTHlQU3AxbHRqbDdSNDFXRkdBTUZ4cXBaMDRFampJeXhLMnJUb3pXaThYSXBibVpXRHhTc1E?oc=5",
-          "fonte": "CartaCapital",
-          "data": "05/12/2026 00:14",
-          "timestamp": 1796440440
-        },
-        {
-          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
-          "fonte": "Jornal Atual",
-          "data": "25/11/2026 17:05",
-          "timestamp": 1795637114
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
-        },
-        {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
-          "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
-        },
-        {
-          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        }
-      ]
-    },
-    {
       "nome": "Flavio Veleda Maciel",
       "nome_urna": "Flavio Maciel",
       "partido": "PL",
@@ -578,17 +507,17 @@
       ]
     },
     {
-      "nome": "Salomão Moraes",
-      "nome_urna": "Salomão Moraes",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Cassino",
-        "Centro",
-        "Cidade Nova"
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
       ],
       "presenca": {
         "presentes": 0,
@@ -605,46 +534,46 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1795593600,
+      "ultima_noticia_ts": 1795637114,
       "ultima_noticia_data": "25/11/2026",
       "atividades": [
         {
-          "titulo": "Com a proximidade das festas de final de ano e com o aumento da movimentação no Calçadão e nas demais ruas do centro da cidade, o 6º Batalhão de Polícia Militar (BPM) lançou, na manhã desta quarta-feira (25), mais uma edição da Operação Papai No",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdlJSWlhZVkdveXZ6YjVvM09FZm5vSS1KdmRCc3E2VXJXUzFlblpPOUl1Tlc0Rkt3TkNuSFliUTFPV3d2Qzh2MFVMWFE2ajhVd0E?oc=5",
+          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
+          "fonte": "Jornal Atual",
+          "data": "25/11/2026 17:05",
+          "timestamp": 1795637114
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
+          "fonte": "Prefeitura de Iguaba Grande",
+          "data": "28/10/2026 04:00",
+          "timestamp": 1793170800
+        },
+        {
+          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
           "fonte": "Instagram",
-          "data": "25/11/2026 05:00",
-          "timestamp": 1795593600
+          "data": "10/10/2026 04:00",
+          "timestamp": 1791615600
         },
         {
-          "titulo": "Eleições em Rio Grande (RS): veja a apuração do 1º turno",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUkyUVJ6eDRwQTdob1gyQVRPUmEwM2JJcXdNVWJTMlhOSW15dTRDLXlOZnhfd0FpNFRRWDRmM05XdjZaNlA2XzBvUWtodmtvT0FiSVplMUE5aDg1T2hWVWNGVW1zbXBpaW9vMTVnLWpfSm5WN2tQWHBNbzlQMWVFejFrWGhJRGdFR1VIc1RwMGtsb0hISE1Ja0JlUG1XbjVGOHE2Z05LbmhCU1pCSUlyU0xmM20wQkZpSUFLc0I4b0hZR0XSAdIBQVVfeXFMUFJZbjhqYWhjWTNzakZ1aXQwcGtuNFBrYTBYLVBPMEFzdFluemZXYm5yVy1xdjJDQ2lsSlkzcDNNSTJlSFE5UFA1dnlSZ2tqZTM3MFZ2QmJJZUprWkZqaFNGT3NHNC04a3huN3hhZFFUeUFsRWh0bFB2ZFlTd3VYRF9uenJ5UUpJbDRNUVloY21rMkVFNExTSnNVQ2p3MUllQWl1UF9MWGtnMnNfc3VCVkY4T0FLSmRzdmtMSHJhMTAxOVVPd2Zra25RaXNjaUx2RkN3?oc=5",
-          "fonte": "O GLOBO",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Salomão Moraes — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
           "fonte": "www.plural.jor.br",
-          "data": "04/08/2026 04:00",
-          "timestamp": 1785826800
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
         }
       ]
     },
@@ -768,18 +697,18 @@
           "timestamp": 1794816000
         },
         {
-          "titulo": "🤰 Rio Grande abre a 4° Semana Municipal de Conscientização e Luta pelo Parto Humanizado Foi aberta oficialmente nesta segunda-feira (16), no Salão Nobre da Prefeitura, a IV Semana Municipal de Conscientização e Luta pelo Parto Humanizado. A inicia",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aRkhmcDF5STdhc1R1ZVRBRWpTdVBYdm5iZVRHNzVtOUdVdVNuS2hzd285bTFFRTM1RXgycW4zbkRLaGl4cDFhdlNaTjBUT3VuelE?oc=5",
-          "fonte": "Instagram",
-          "data": "16/11/2026 05:00",
-          "timestamp": 1794816000
-        },
-        {
           "titulo": "⚠️ ATENÇÃO ASSOCIADOS(AS) ⚠️",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGY3aWZETTI4VTh6N2E5WjVTckUydHIzMVlzQzF5eEc3VmdyeFdzS09kV0d1Q0ZlSHdPTTBxdnE3LXNwemlZbXZoR3NtbUlMRURnWTdydEVKYUhvcDYwZHc2SmVJVXl3RE9nLWlKZEM5Y1JLVDljOTB6V3F5M25qNjluX19ITXhLS2VYN3IxN1IydzlrMEpPM3BwU3E2dw?oc=5",
           "fonte": "Facebook",
           "data": "26/08/2026 04:00",
           "timestamp": 1787727600
+        },
+        {
+          "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm53dkQ5clRhalVjUUdHNXpCYll0dGxuSFRXenVZdzJabTJWRWF2R3lSOGVmU096RGFVZV9ycl9oWWtKSXB0UjY0TGktOUJkdHdSbXJuNkFDQnM5dmI0TUZ2RnQxLVlqQ0VMY2loUGNvSDRsNlM1QnFmSmxBMW54Q0xKRk42b0gwZFRFS0Q3M2tvcU5jNGh3UXEtTTJrN29DX1lCZ1pqZUFkVk5UaWNuUml3SnF3bjh6Q3NhN3Zma2xLbnNseUlVMk9XR0xTc3d2RWRVWjRCTEstVGRhT2pnRzFGaWM?oc=5",
+          "fonte": "Facebook",
+          "data": "24/10/2025 04:00",
+          "timestamp": 1761289200
         },
         {
           "titulo": "Vereadora Professora Denise é nomeada líder do governo na Câmara Municipal de Rio Grande",
@@ -1201,6 +1130,77 @@
       ]
     },
     {
+      "nome": "Salomão Moraes",
+      "nome_urna": "Salomão Moraes",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Centro",
+        "Cidade Nova"
+      ],
+      "presenca": {
+        "presentes": 0,
+        "total": 0,
+        "ultima_sessao": "Aguardando sincronização"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1791183600,
+      "ultima_noticia_data": "05/10/2026",
+      "atividades": [
+        {
+          "titulo": "Eleições em Rio Grande (RS): veja a apuração do 1º turno",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUkyUVJ6eDRwQTdob1gyQVRPUmEwM2JJcXdNVWJTMlhOSW15dTRDLXlOZnhfd0FpNFRRWDRmM05XdjZaNlA2XzBvUWtodmtvT0FiSVplMUE5aDg1T2hWVWNGVW1zbXBpaW9vMTVnLWpfSm5WN2tQWHBNbzlQMWVFejFrWGhJRGdFR1VIc1RwMGtsb0hISE1Ja0JlUG1XbjVGOHE2Z05LbmhCU1pCSUlyU0xmM20wQkZpSUFLc0I4b0hZR0XSAdIBQVVfeXFMUFJZbjhqYWhjWTNzakZ1aXQwcGtuNFBrYTBYLVBPMEFzdFluemZXYm5yVy1xdjJDQ2lsSlkzcDNNSTJlSFE5UFA1dnlSZ2tqZTM3MFZ2QmJJZUprWkZqaFNGT3NHNC04a3huN3hhZFFUeUFsRWh0bFB2ZFlTd3VYRF9uenJ5UUpJbDRNUVloY21rMkVFNExTSnNVQ2p3MUllQWl1UF9MWGtnMnNfc3VCVkY4T0FLSmRzdmtMSHJhMTAxOVVPd2Zra25RaXNjaUx2RkN3?oc=5",
+          "fonte": "O GLOBO",
+          "data": "05/10/2026 04:00",
+          "timestamp": 1791183600
+        },
+        {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Salomão Moraes — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "04/08/2026 04:00",
+          "timestamp": 1785826800
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
+        },
+        {
+          "titulo": "\"Que saia, que vá embora. Ele não segue a orientação do partido.\" Um clima de insatisfação nos eleitores do PL em Rio Grande, seguida de uma forte pressão sobre o partido. O vereador Salomão Moraes, que se elegeu sob a legenda de Jair Bolsonaro co",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04VW1DNUZvMV9QSzRrUlYtZmE2OXl2T2lSLU1CMU1zdnk5M0J0b25CaDdSZG1OU3dtV2REd3F2V3FqSVBtLXVhcmlsdGNvYmUzUmc?oc=5",
+          "fonte": "Instagram",
+          "data": "02/07/2025 04:00",
+          "timestamp": 1751439600
+        }
+      ]
+    },
+    {
       "nome": "Filipe de Oliveira Branco",
       "nome_urna": "Filipe Branco",
       "partido": "MDB",
@@ -1566,7 +1566,7 @@
       "fonte": "Rio Grande TEM",
       "data": "05/12/2026 19:56",
       "timestamp": 1796511372,
-      "politico": "Rogério Gomes"
+      "politico": "Laurinha"
     },
     {
       "titulo": "O Vice-Prefeito de Rio Grande, Renatinho Gomes, esteve presente na FEMDAC representando o executivo municipal. Em entrevista à nossa reportagem, Renatinho falou sobre a importância da iniciativa da Rádio Cultura para a cidade. 📹 @adryelzdradekk",
@@ -1583,14 +1583,6 @@
       "data": "05/12/2026 11:59",
       "timestamp": 1796482767,
       "politico": "Gaúcho dos Bairros"
-    },
-    {
-      "titulo": "Internacional define primeiras saídas para 2027; saiba quais",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlRPVWNPclBWTzdLTmtLdThOLUJsRHlkY1Z1RE5tU1JFVXZTYVh4UzFRQ3MtVkRXN0hzMm52aU9kMEhzR1VkcmtIRlRWdlBIRnNVTWp2QUF6M05vWkhTXzhtWUR6VEJPZ2NyNExnTHlQU3AxbHRqbDdSNDFXRkdBTUZ4cXBaMDRFampJeXhLMnJUb3pXaThYSXBibVpXRHhTc1E?oc=5",
-      "fonte": "CartaCapital",
-      "data": "05/12/2026 00:14",
-      "timestamp": 1796440440,
-      "politico": "Fabinho"
     },
     {
       "titulo": "O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
@@ -1631,6 +1623,14 @@
       "data": "02/12/2026 22:29",
       "timestamp": 1796261387,
       "politico": "Renatinho Gomes"
+    },
+    {
+      "titulo": "Flávio Maciel (@flaviomacielrg) · Rio Grande, RS",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZWkctR3pWTVhFMGlEQ3hDLW1nblZaNGR6MHhTdVJpQ0NlU0dCbnExdjdzSUhPV2N5ZENvMFlmVmNtbjYwVEtHRGtTb1A2TnFlWGNj?oc=5",
+      "fonte": "Instagram",
+      "data": "30/11/2026 05:00",
+      "timestamp": 1796025600,
+      "politico": "Flavio Maciel"
     }
   ],
   "mural_bairros": [
