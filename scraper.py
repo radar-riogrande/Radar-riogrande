@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 import requests
 from bs4 import BeautifulSoup
 
-URL_CAMARA = "https://www.riogrande.rs.leg.br/vereadores"
+URL_CAMARA = "https://www.riogrande.rs.leg.br"
 URL_SAPL = "https://sapl.riogrande.rs.leg.br"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
@@ -32,51 +32,136 @@ def carregar_base():
     return {"executivo": [], "vereadores": [], "ultimas_movimentacoes": [], "mural_bairros": []}
 
 
-def extrair_dados_camara(vereadores_base):
-    """Tenta atualizar fotos oficiais e dados públicos do portal da Câmara."""
-    try:
-        resp = requests.get(URL_CAMARA, headers=HEADERS, timeout=20)
-        if resp.status_code != 200:
-            return vereadores_base
-        soup = BeautifulSoup(resp.text, "html.parser")
-        mapa_fotos = {}
-        for img in soup.find_all("img"):
-            alt = (img.get("alt") or "").strip().lower()
-            src = img.get("src") or ""
-            if alt and src and not src.startswith("data:"):
-                if src.startswith("/"):
-                    src = "https://www.riogrande.rs.leg.br" + src
-                mapa_fotos[alt] = src
+def normalizar(txt):
+    import unicodedata
+    return "".join(
+        c for c in unicodedata.normalize("NFD", (txt or "").lower())
+        if unicodedata.category(c) != "Mn"
+    )
 
-        for v in vereadores_base:
-            nome_l = v["nome"].lower()
-            urna_l = (v.get("nome_urna") or "").lower()
-            for alt_txt, url_img in mapa_fotos.items():
-                if nome_l in alt_txt or (urna_l and urna_l in alt_txt):
-                    v["foto"] = url_img
-                    break
+
+def extrair_portal_novo_camara(vereadores_base):
+    """Lê notícias oficiais, fotos e agenda de sessões do portal atual (riogrande.rs.leg.br)."""
+    noticias_oficiais = []
+    ultima_agenda = ""
+
+    # 1. Página de Vereadores (fotos)
+    try:
+        resp = requests.get(f"{URL_CAMARA}/vereadores", headers=HEADERS, timeout=20)
+        if resp.status_code == 200:
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for img in soup.find_all("img"):
+                alt = normalizar(img.get("alt"))
+                src = img.get("src") or ""
+                if alt and src and not src.startswith("data:"):
+                    if src.startswith("/"):
+                        src = URL_CAMARA + src
+                    for v in vereadores_base:
+                        if not v.get("foto"):
+                            if normalizar(v["nome"]) in alt or normalizar(v.get("nome_urna")) in alt:
+                                v["foto"] = src
     except Exception as e:
-        print(f"Aviso portal Câmara: {e}")
-    return vereadores_base
+        print(f"Aviso fotos portal Câmara: {e}")
 
-
-def extrair_presenca_sapl(vereadores_base):
-    """Consulta o SAPL da Câmara para tentar atualizar a última sessão registrada."""
+    # 2. Agenda de Sessões Plenárias / Audiências
     try:
-        resp = requests.get(f"{URL_SAPL}/sessao/pesquisar-sessao", headers=HEADERS, timeout=15)
+        resp = requests.get(f"{URL_CAMARA}/agendas", headers=HEADERS, timeout=20)
         if resp.status_code == 200:
             soup = BeautifulSoup(resp.text, "html.parser")
             texto = soup.get_text(" ", strip=True)
             datas = re.findall(r"\b\d{2}/\d{2}/202\d\b", texto)
             if datas:
-                ultima = datas[0]
-                for v in vereadores_base:
-                    if "presenca" not in v:
-                        v["presenca"] = {"presentes": 0, "total": 0, "ultima_sessao": ultima}
-                    else:
-                        v["presenca"]["ultima_sessao"] = ultima
+                ultima_agenda = datas[0]
+            else:
+                # Fallback para mês/ano exibido na agenda
+                m_mes = re.search(r"(Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro)\s+202\d", texto, re.I)
+                if m_mes:
+                    ultima_agenda = m_mes.group(0)
     except Exception as e:
-        print(f"Aviso SAPL: {e}")
+        print(f"Aviso agenda Câmara: {e}")
+
+    # 3. Últimas Notícias Oficiais da Câmara
+    try:
+        resp = requests.get(URL_CAMARA, headers=HEADERS, timeout=20)
+        if resp.status_code == 200:
+            soup = BeautifulSoup(resp.text, "html.parser")
+            for a in soup.find_all("a", href=True):
+                href = a["href"]
+                if "/noticia/" in href:
+                    titulo = a.get_text(" ", strip=True)
+                    if len(titulo) > 15 and "LER MAIS" not in titulo.upper():
+                        full_url = href if href.startswith("http") else URL_CAMARA + href
+                        noticias_oficiais.append({
+                            "titulo": titulo,
+                            "url": full_url,
+                            "fonte": "Câmara RG",
+                            "ts": int(time.time()),
+                            "data": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y"),
+                            "data_hora": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y às %H:%M")
+                        })
+    except Exception as e:
+        print(f"Aviso notícias portal Câmara: {e}")
+
+    return vereadores_base, noticias_oficiais[:6], ultima_agenda
+
+
+def extrair_presenca_sessoes(vereadores_base, ultima_agenda):
+    """Lê resumos de sessões e listas de presença no SAPL para somar frequência real."""
+    contagem_presenca = {v["nome"]: 0 for v in vereadores_base}
+    total_sessoes_lidas = 0
+    ultima_data_sessao = ultima_agenda
+
+    try:
+        resp = requests.get(f"{URL_SAPL}/sessao/pesquisar-sessao", headers=HEADERS, timeout=20)
+        if resp.status_code == 200:
+            soup = BeautifulSoup(resp.text, "html.parser")
+            links_sessao = []
+            for a in soup.find_all("a", href=True):
+                m = re.search(r"/sessao/(\d+)", a["href"])
+                if m:
+                    sid = m.group(1)
+                    if sid not in links_sessao:
+                        links_sessao.append(sid)
+
+            # Inspeciona as últimas 10 sessões listadas
+            for sid in links_sessao[:10]:
+                try:
+                    r_resumo = requests.get(f"{URL_SAPL}/sessao/{sid}/resumo", headers=HEADERS, timeout=15)
+                    if r_resumo.status_code != 200:
+                        continue
+                    txt_resumo = BeautifulSoup(r_resumo.text, "html.parser").get_text(" ", strip=True)
+                    txt_norm = normalizar(txt_resumo)
+
+                    if "lista de presenca" in txt_norm or "presenca" in txt_norm:
+                        total_sessoes_lidas += 1
+                        if not ultima_data_sessao:
+                            datas = re.findall(r"\b\d{2}/\d{2}/202\d\b", txt_resumo)
+                            if datas:
+                                ultima_data_sessao = datas[0]
+
+                        for v in vereadores_base:
+                            nome_n = normalizar(v["nome"])
+                            urna_n = normalizar(v.get("nome_urna"))
+                            # Verifica sobrenome principal ou nome de urna na lista de presença
+                            partes = [p for p in nome_n.split() if len(p) > 3]
+                            sobrenome = partes[-1] if partes else nome_n
+                            if (urna_n and urna_n in txt_norm) or (sobrenome in txt_norm and partes[0] in txt_norm):
+                                contagem_presenca[v["nome"]] += 1
+                    time.sleep(0.2)
+                except Exception:
+                    continue
+    except Exception as e:
+        print(f"Aviso leitura sessões: {e}")
+
+    for v in vereadores_base:
+        if "presenca" not in v:
+            v["presenca"] = {"presentes": 0, "total": 0, "ultima_sessao": "Mistério..."}
+        if total_sessoes_lidas > 0:
+            v["presenca"]["presentes"] = contagem_presenca[v["nome"]]
+            v["presenca"]["total"] = total_sessoes_lidas
+        if ultima_data_sessao:
+            v["presenca"]["ultima_sessao"] = ultima_data_sessao
+
     return vereadores_base
 
 
@@ -142,14 +227,14 @@ def buscar_noticias_rss(query, limite=6):
 def main():
     atual = carregar_base()
     executivo = atual.get("executivo", [])
-    vereadores = extrair_dados_camara(atual.get("vereadores", []))
-    vereadores = extrair_presenca_sapl(vereadores)
+    vereadores, noticias_oficiais, ultima_agenda = extrair_portal_novo_camara(atual.get("vereadores", []))
+    vereadores = extrair_presenca_sessoes(vereadores, ultima_agenda)
 
     mais_recente_global = atual.get("ultima_atividade_imprensa", {
         "timestamp": 0, "data_hora": "", "politico": "", "titulo": "", "url": ""
     })
 
-    # Atualiza Executivo (Prefeita e Vice)
+    # Atualiza Executivo
     for ex in executivo:
         nome_busca = ex.get("nome_urna") or ex["nome"]
         q_imprensa = f'"{nome_busca}" "Rio Grande"'
@@ -173,9 +258,9 @@ def main():
                     "titulo": unicas[0]["titulo"],
                     "url": unicas[0]["url"]
                 }
-        time.sleep(0.35)
+        time.sleep(0.3)
 
-    # Atualiza os 21 Vereadores (Imprensa + Facebook/Instagram públicos + Detecção de Bairros)
+    # Atualiza os 21 Vereadores
     for v in vereadores:
         nome_busca = v.get("nome_urna") or v["nome"]
         q_imprensa = f'"{nome_busca}" ("Rio Grande" OR "Câmara")'
@@ -208,17 +293,19 @@ def main():
                     "titulo": unicas[0]["titulo"],
                     "url": unicas[0]["url"]
                 }
-        time.sleep(0.35)
+        time.sleep(0.3)
 
     vereadores.sort(key=lambda x: x.get("ultima_noticia_ts", 0), reverse=True)
 
-    # Radar geral da imprensa de Rio Grande
+    # Radar geral da imprensa de Rio Grande + notícias oficiais da Câmara
     manchetes_gerais = buscar_noticias_rss(
         '("Câmara de Vereadores" OR "Prefeitura" OR "vereador") "Rio Grande" (O Litorâneo OR Papareia OR Rio Grande TEM OR GZH OR Oceano)',
-        limite=10
+        limite=8
     )
     if not manchetes_gerais:
-        manchetes_gerais = buscar_noticias_rss('"Câmara de Vereadores" "Rio Grande" RS', limite=8)
+        manchetes_gerais = buscar_noticias_rss('"Câmara de Vereadores" "Rio Grande" RS', limite=6)
+
+    todas_manchetes = manchetes_gerais + noticias_oficiais
 
     if manchetes_gerais and manchetes_gerais[0]["ts"] > mais_recente_global.get("timestamp", 0):
         mais_recente_global = {
@@ -239,7 +326,7 @@ def main():
         "ultima_atividade_imprensa": mais_recente_global,
         "executivo": executivo,
         "vereadores": vereadores,
-        "ultimas_movimentacoes": manchetes_gerais if manchetes_gerais else atual.get("ultimas_movimentacoes", []),
+        "ultimas_movimentacoes": todas_manchetes if todas_manchetes else atual.get("ultimas_movimentacoes", []),
         "mural_bairros": atual.get("mural_bairros", [])
     }
 
