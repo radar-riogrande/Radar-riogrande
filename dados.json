@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "11/12/2026 às 08:28",
+  "atualizado_em": "11/12/2026 às 10:24",
   "agenda_camara": [
     {
       "data": "11/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1796942475,
-    "data_hora": "10/12/2026 19:41",
-    "politico": "Lary",
-    "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul\n\nProjeto propõe que recursos devolvidos pela Câmara Municipal possam custear indenização à empresa. Na prática, o projeto de autoria do vereador Lary autoriza o Executivo a iniciar levantamento para definir o futuro do contrato\n\n🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitoraneo.com.br/noticia/32331/\n\nEnvie sua notícia, dúvida ou sugestão pelo WhatsApp: 53 99960.6064\nAnuncie conosco pelo 53 99948.9099",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa2ZUaFQ0UjRVT3V1UHhiOW4wcmxvanN1M3BWZ3RqcVZmcm4tUmpGWE5BQ3BuNkZKRlZUcnlyeXpWLTNmdUFwRVpfTVI1WmFxaWRUcy15RnVvREl4YnA4Rm9WM0RBS29zalFYcWkzQUdtU0JlNUpGVV8xRVlMLWJUZUdoaDVHay1mUXBfYUh0WjBpdXNDUGZXeDBma1UtWTdrT2pXdzNDVmV4TnhQM21SWXlTVTJUdDJRaUhselVjMjRTS2ZoZUloODZCbXVOSXdzeDVHM2MtSTc3S2hXWUpTX2R4aXc?oc=5"
+    "timestamp": 1796944818,
+    "data_hora": "10/12/2026 20:20",
+    "politico": "Professora Denise Marques",
+    "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5"
   },
   "executivo": [
     {
@@ -68,16 +68,16 @@
           "timestamp": 1789196400
         },
         {
+          "titulo": "\"Cerca de 900 famílias ficaram em situação de risco\", diz prefeita sobre decreto de emergência em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUUNjZXVuRGN1c2pNUUplcVdzQXBSMjhuNjZoLWw0VmZ4Um5lVTlCUktOamR3b0FZRXJMSzNhN0dfc0dMZC00MVNvcmxGdDBZZjFNbWtUZTl0QlE0ZU5kYmt0NXAyaHBOXzJ3STZ2TWVSNjM1VnJBdTROX000NnNpYnlEWHc4QXp5SFFvLVcwbXlPOFY5M2d4ODBTTWdELWlzUXp0c1Z4UkdWamE0cGNZb0VLZ05HYjVfQVVlWXQ1V3J0M0tUc2tROENTMzNnN2YtcnBQQ0lxU3N4ZEJSdWtkSExPSUFjbXhIQkhjd2VkZmNwX3EtRndKWmMxYkxNR2FXZDdFVFNSMUF4V1lVLXdrdF9vdkRzUUd5TV9sQVhDd25NUzhHQkE?oc=5",
+          "fonte": "GZH",
+          "data": "14/08/2026 04:00",
+          "timestamp": 1786690800
+        },
+        {
           "titulo": "Inundações levam Rio Grande a decretar situação de emergência",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzFKSWZhb25wS3pRQkEtMC1pMExCaGJPTFF0LXdaeWp4dG9Ia25lREtoako2akZoaS1vcHRicGhfR0V5MW1NNFFnZmhuWTZuMnBfbmpXenB3MDY1b1RMaENRV0FOVmpqOHFwemtZcW9mUG0zd3hUNU9FWHJFbGowZ2hBVER0YnpQWFNHd0xJNEMxLXNBdVVRcU52WWlLbFJJWncyZTVxTzZ2OGMxdVFDeg?oc=5",
           "fonte": "A Hora do Sul",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        },
-        {
-          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
-          "fonte": "GZH",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
         },
@@ -153,6 +153,77 @@
   ],
   "vereadores": [
     {
+      "nome": "Denise Rodrigues Marques",
+      "nome_urna": "Professora Denise Marques",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 82.993,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cassino",
+        "Cidade Nova"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796944818,
+      "ultima_noticia_data": "10/12/2026",
+      "atividades": [
+        {
+          "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "10/12/2026 20:20",
+          "timestamp": 1796944818
+        },
+        {
+          "titulo": "Rio Grande abre oficialmente a 4ª Semana Municipal de Conscientização e Luta pelo Parto Humanizado",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0RNZ2dmUjU5RXlZUU1wcHlhNDNESFR6VWxpODh0VGJXdmhKVXBtSjNyYU1FT2FTcmppYW9WYmg3cEV4ZkNnalp4YXNjbmwxLTVNczRDaXBaaWxzeVVnZURFSDFNdmUtY01HcHZiak5vZU1OZ3FEQ2RFRmVOZVliT2pCeEpfaXozVkxrdHhLWlVKNEZkUTE3dURiakdzeW9oSFR1eU9rTWtMbktENWZNMGx1a3ZGbEQ5RlQxdXM2YzAtSkFOY3pMNTJ2UFNIdkxVZ1Ywb3FsajkwV1VjM0FNQ2dmUEk2ZFJSSm5WTENTZVNheFJONFJHLTdn?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "16/11/2026 05:00",
+          "timestamp": 1794816000
+        },
+        {
+          "titulo": "⚠️ ATENÇÃO ASSOCIADOS(AS) ⚠️",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGY3aWZETTI4VTh6N2E5WjVTckUydHIzMVlzQzF5eEc3VmdyeFdzS09kV0d1Q0ZlSHdPTTBxdnE3LXNwemlZbXZoR3NtbUlMRURnWTdydEVKYUhvcDYwZHc2SmVJVXl3RE9nLWlKZEM5Y1JLVDljOTB6V3F5M25qNjluX19ITXhLS2VYN3IxN1IydzlrMEpPM3BwU3E2dw?oc=5",
+          "fonte": "Facebook",
+          "data": "26/08/2026 04:00",
+          "timestamp": 1787727600
+        },
+        {
+          "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm53dkQ5clRhalVjUUdHNXpCYll0dGxuSFRXenVZdzJabTJWRWF2R3lSOGVmU096RGFVZV9ycl9oWWtKSXB0UjY0TGktOUJkdHdSbXJuNkFDQnM5dmI0TUZ2RnQxLVlqQ0VMY2loUGNvSDRsNlM1QnFmSmxBMW54Q0xKRk42b0gwZFRFS0Q3M2tvcU5jNGh3UXEtTTJrN29DX1lCZ1pqZUFkVk5UaWNuUml3SnF3bjh6Q3NhN3Zma2xLbnNseUlVMk9XR0xTc3d2RWRVWjRCTEstVGRhT2pnRzFGaWM?oc=5",
+          "fonte": "Facebook",
+          "data": "24/10/2025 04:00",
+          "timestamp": 1761289200
+        },
+        {
+          "titulo": "Vereadora Professora Denise é nomeada líder do governo na Câmara Municipal de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUZ0b25tZVNwT3N2Rkh1NFE2S3NONG92MU1VakNRWEo4TTNUM1BsZVdDNGV3bWhzTVEwWXZ5TEI4TVRqUmN4WHhMcThlUGxldXJQVGQ5Ni1FZEdxWmJMbU9XS3NxTnZUc3JoZFg0V0xlM2NrSERSMDdqcHBjYy1idnB0NWVYc3hmMHZDU1RzdTNHdkJyamQ3bktRaVBYaXBvRkZYc1h4RlktUzl5aVh4cWtzUjBOOVRmMTd1V0RVdGdLUW9TaVJkZTJWbnJjMEY0Sno0eG1Vdw?oc=5",
+          "fonte": "Jornal Tradição Regional",
+          "data": "25/06/2025 04:00",
+          "timestamp": 1750834800
+        }
+      ]
+    },
+    {
       "nome": "Jefferson Bonilha Mendes",
       "nome_urna": "Lary",
       "partido": "PODEMOS",
@@ -182,15 +253,22 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796942475,
+      "ultima_noticia_ts": 1796924340,
       "ultima_noticia_data": "10/12/2026",
       "atividades": [
         {
-          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul\n\nProjeto propõe que recursos devolvidos pela Câmara Municipal possam custear indenização à empresa. Na prática, o projeto de autoria do vereador Lary autoriza o Executivo a iniciar levantamento para definir o futuro do contrato\n\n🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitoraneo.com.br/noticia/32331/\n\nEnvie sua notícia, dúvida ou sugestão pelo WhatsApp: 53 99960.6064\nAnuncie conosco pelo 53 99948.9099",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa2ZUaFQ0UjRVT3V1UHhiOW4wcmxvanN1M3BWZ3RqcVZmcm4tUmpGWE5BQ3BuNkZKRlZUcnlyeXpWLTNmdUFwRVpfTVI1WmFxaWRUcy15RnVvREl4YnA4Rm9WM0RBS29zalFYcWkzQUdtU0JlNUpGVV8xRVlMLWJUZUdoaDVHay1mUXBfYUh0WjBpdXNDUGZXeDBma1UtWTdrT2pXdzNDVmV4TnhQM21SWXlTVTJUdDJRaUhselVjMjRTS2ZoZUloODZCbXVOSXdzeDVHM2MtSTc3S2hXWUpTX2R4aXc?oc=5",
+          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "10/12/2026 14:39",
+          "timestamp": 1796924340
+        },
+        {
+          "titulo": "ATENÇÃO, RIO GRANDE! \nCONFIRA O CRONOGRAMA DA COLETA PROGRAMADA! 🚛♻️\n\nA organização da nossa cidade começa com informação! \n\nJá está disponível o cronograma da coleta programada para os meses de outubro e novembro, com as datas e os bairros que serão atendidos.\n\n📅 Arrasta para o lado e confira quando a coleta passará pelo teu bairro!\n\n⚠️ Fique atento:\nNos dias 30/10, 02/11 e 20/11 não haverá coleta devido aos feriados e ao Dia do Funcionário Público.\nEm caso de chuva, o recolhimento será transferido para o dia seguinte, respeitando a ordem do sorteio realizado.\n\n📲 Compartilha essa informação com teus vizinhos! Assim, mais moradores ficam sabendo quando a coleta vai acontecer.\n\nInformação também é cuidado com a nossa comunidade!",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS2xOUjgwV3FocDlNWHpCdlpzZGtocWNTT1c1Ym9CM3R6dUlReG1lNVFnQS1GN2FSWkRBVTltMk12eW1kX1RVb2lSYVUwdWZySHFZc1YtU1Q1YVpMWlZJX2Ntckt2RkprVWNqMHVQYWpaRUE4Ujh2Wm0yMHVlWm9LcHdpTGhHb0otdE8wR285X2ZqLURKMzVKWFlmbGdlOG0yZ0FmZVVZa2Q0a01OUUNvVC03QlNNN3RDQzlOT1Q4aWh2V0xZcHRLeTVWWlM2WkJEc1lYT1lVNURMY0JtVnU0SlNaX3pIZkRlbzI5RHlocWhJdEtXbUdnVGhWSQ?oc=5",
           "fonte": "Facebook",
-          "data": "10/12/2026 19:41",
-          "timestamp": 1796942475
+          "data": "19/10/2026 04:00",
+          "timestamp": 1792393200
         },
         {
           "titulo": "Prêmio Mulheres Pérolas Negras terá mais uma edição nesta quarta-feira na Câmara de Nova Friburgo",
@@ -385,6 +463,13 @@
           "timestamp": 1796658369
         },
         {
+          "titulo": "Estampa do rio grande . Tibúrcio da Estância · Rancheira do Manco. Vamos dançar rancheira  Laurinha  #fyyy #for #gaucho #foryou",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVAxT3hYZTBtdjhrcnBQcDFUZXJWQzFObEVJTkJ5QmNrRVVzN3RUMUlQTHo4X2xpLU96Z0hsYi1qR3BiQ3duczRyRUJfXzhOT3hJMUJXUmtjQTlLSzBMeGdESTJObmxJNHJWanJUWjdWX3RrZDd1eHBGTTdsT2xJTE1UdVVtNW51czU1UThPQnp6dDcwRlpaeUxOeDBHbXpPamxXNjR6VzQxeFkxbTAzelZmZnF6X01iSXpmdlRidmc5Zw?oc=5",
+          "fonte": "Facebook",
+          "data": "06/12/2026 15:15",
+          "timestamp": 1796580908
+        },
+        {
           "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
           "fonte": "Rio Grande TEM",
@@ -404,13 +489,6 @@
           "fonte": "BBC",
           "data": "18/08/2026 04:00",
           "timestamp": 1787036400
-        },
-        {
-          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
-          "fonte": "Correio Braziliense",
-          "data": "20/07/2026 04:00",
-          "timestamp": 1784530800
         }
       ]
     },
@@ -456,13 +534,6 @@
           "timestamp": 1796511372
         },
         {
-          "titulo": "O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU3Y0X01kTkNPaWJleTBtVXJPSGluMEcyUmJ2bVlsc1pDcC1EZFN5bUJETUZ6cFZHVndydXNKR3FkUXFFQWRteEZiVlFfUGpBaTBmNE80dkhFekg2enJRU3E4UV9sQkh5Vjhvc3hJb1JkRVFYOU9BVkdkbkxfUkFlTXYzNkxOUHR3eC01OW1FM1AzcTNTejdGeWpaLVp5RVNISXJuQ0ZTQk5uQW1WRXllay1LOVdkTXJQQ25Uak1oNnZ1NF9GS3hJdm1DamFvMkh2U2ZUSXRqZzRPRGJTR3M2WXFlWlg?oc=5",
-          "fonte": "Facebook",
-          "data": "04/12/2026 18:44",
-          "timestamp": 1796420687
-        },
-        {
           "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
           "fonte": "O Litorâneo",
@@ -482,6 +553,13 @@
           "fonte": "Grupo RBJ de Comunicação",
           "data": "03/12/2026 11:30",
           "timestamp": 1796308204
+        },
+        {
+          "titulo": "🏛️ Presidente da Câmara, Rogério Gomes, assume como prefeito em exercício até sexta-feira (4)\n\nO presidente da Câmara Municipal, Rogério Gomes, assumiu, na manhã desta quinta-feira (3), o cargo de prefeito em exercício do Rio Grande, em razão do afastamento temporário da prefeita Darlene Pereira, que está em período de férias, e do vice-prefeito Renatinho Gomes, que cumpre agendas em Porto Alegre.\n\nDurante o período, Rogério dará continuidade ao trabalho desenvolvido pela Administração Municipal, seguindo as orientações deixadas pela prefeita e pelo vice-prefeito.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: Contém texto alternativo.",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNXzRfNGdTX2Z0d29RUll3WDRkdlVYV1dkOEN3RjY2cFZwWlJsMGxpcVFYZl96cGlCbW5pLVRsalZlb1JnRFRsU0tUM3g3NndJSGVZRE1YTmJBY2Z0TXFNV1lBMmRqQUNNTVlLdlo1SmZTbUVfRHd4dGUySUFSVlVhYTVVdjRoNF94N3JWTDFQYmtycVhXSFRaeU1HYldISnhLMVlIbVR6YWNtVW00THA0Q2o4amxKZVRuVUNpX0IzeTRzcXZYbUE2VmJ2c0FZazZxaDhuUTJXM2tSem5FOXJ5elpPSGdDQndmczhYR0ZJMHlBY3NxTFQyQ0lodTFZYW1M?oc=5",
+          "fonte": "Facebook",
+          "data": "03/12/2026 10:44",
+          "timestamp": 1796305474
         }
       ]
     },
@@ -547,11 +625,11 @@
           "timestamp": 1792479600
         },
         {
-          "titulo": "Marciano Perondi (PL) foi eleito deputado federal na noite deste domingo (4). Catarinense, o político passou a residir em Pelotas e já havia disputado a Prefeitura do município nas eleições de 2024. Na eleição municipal, Perondi chegou ao segundo turno, m",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TenpRcVppcU9kNm5VZHFpMms3V0xVR1ZMT0F0Nm4wSHJrdk5ZTkVPNmV4cFBqTk0zN1FfY0htX0ltVjY3T2diZFNna0NIR01qYXc?oc=5",
+          "titulo": "🏥 UBSF Ver. Ciro Lopes Hoje realizamos uma visita à unidade de saúde, onde ouvimos as reivindicações da comunidade local. 📢 A principal queixa é sobre o atendimento precário e, principalmente, a falta de médicos para atender quem mais precisa. 😔👩‍⚕",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pZV96OGJ6SUprM3lQR0g5LVdydzFfNzVJWmdhZzFrbXJtUksxUUFTRjY3MnlpdXQzbFJkSWc1Q3hjN0p5WlNiMHFGU1Y0czhqYllnWmxB?oc=5",
           "fonte": "Instagram",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
+          "data": "27/06/2025 04:00",
+          "timestamp": 1751007600
         }
       ]
     },
@@ -738,6 +816,13 @@
           "timestamp": 1794556800
         },
         {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
           "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
           "fonte": "CNN Brasil",
@@ -750,13 +835,6 @@
           "fonte": "Facebook",
           "data": "23/09/2026 04:00",
           "timestamp": 1790146800
-        },
-        {
-          "titulo": "Júlio Lamim 44100 - Candidato a deputado estadual do RS pelo UNIÃO | Eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2xRVExoSjVPU3lMTm52SnltbXZZMWsyMmF0X19ZWC0wWmR2N1JxSnpUWnpGdkRQWFo3WHV3Q1hzb2dNSFdfTkotT1pSSGoxRThvbWZtUTIzWGFTSVdycHJmSldvbVc4Qno0VG9yWDBXdFhtZ1Y5ZHRteW94cGJtUTlLWXJ4d2F3NktzRnA2bw?oc=5",
-          "fonte": "ND Mais",
-          "data": "11/08/2026 04:32",
-          "timestamp": 1786433575
         },
         {
           "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
@@ -964,18 +1042,18 @@
           "timestamp": 1792306800
         },
         {
-          "titulo": "Dentre os mais votados em Rio Grande, apenas um foi eleito",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFNEOWlkcTJHMDRRV0x4SWZXWjgwWVhUNlJUcFNRY2EzbHQ4bzZtc2lhWmo0N2pJMHg3TzdiTklGaGVBenZrUXJwLXJfWU95VnVYeXBRZVdNZGZxdjlnRDVjN3M4TkVWZHlXT29rUXdkUFF0aGFQSWVuekRvVlhHMWVGWThBNEotTE5hNTlSbk9LX2s4RmVINm1iRlVtYnBZOXRlT2FITXNkdUdibVk3Um41WEVnTG5sV3ZJTm1tSkNEVzdfNXJfaHllcw?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
+          "titulo": "Quem é Juquinha, candidato a deputado federal do RS pelo PSB",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdWJxaERhdlBJQ0ozU0xZblRYRzA1UjBoRUNSRF9sOVY3WVJmSlJ4YUxud1BLMXhwMEVYRTh5XzYtdDFnYmdHODhKZVlzRjEtNF9heWlsekVTVVZjSUg5bzdEY2xqUEdxS0hIYU53NkJBVlFBU3pwYTdkVjdYczU1Y2JVSUpFTFBuME5yOThlMTBFRHVOSW15Mjd1QzNhWFhiZ3hDcDNvaWQwX0xpQ2ZZSmw4Nno0SzAwVlVyRTdxMURocjB0U3lmSlBUUHBjazgtTGhBNUtDY09XZU1wQ3JFcTFkdFZ5eUNuNXdOdDFtNWlZQlgyMm5iUEFYY2FpaHJG?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "titulo": "Quem é Juquinha, candidato a deputado federal pelo Rio Grande do Sul nas eleições de 2026",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNy1CVFF4Uk5fQjhTa2lSUWpvamhPdTlGR21ZV2FNOGdMZ0J1bUQ4M2xLSnVUZVFpaWxxMnhydGF6Wnkyc3pac3dla0d3Q3hDQkY2eUQzN1JkN0c4enpkbjE2amNJTmtVVDhuQkhkaGh6SjBpZ1NIS2phaVRBM2k5ejJ3YlRyNzk1SnIzTElBSVpydjc2N2xMSlkxQXg3SE5kbDNMWlFiaHFOblZZQ3Q5TlFwVl9ORmg1cDh2dktmVURQbzZDc1pWNEVYLUFWcU90VmVGRGR2RUxhTkVCNGc0RnpyOFJfdEx1Nnc2UldwRWRacDV6UWVlTWtkMTlMWXVYWXYzVzV0UzN6VF9ER3ltT01BQQ?oc=5",
           "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
+          "data": "16/08/2026 12:35",
+          "timestamp": 1786894521
         }
       ]
     },
@@ -1047,78 +1125,6 @@
           "fonte": "Facebook",
           "data": "17/06/2025 04:00",
           "timestamp": 1750143600
-        }
-      ]
-    },
-    {
-      "nome": "Vergilio Franz Souza",
-      "nome_urna": "Gaúcho dos Bairros",
-      "partido": "PP",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Vila Braz",
-        "São João"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792825200,
-      "ultima_noticia_data": "24/10/2026",
-      "atividades": [
-        {
-          "titulo": "Oktoberfest leva música, chopp e tradição alemã ao PUGA Cápsula, na Nova Rheingantz",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOekVsQTNGODE0SUxZaG83YlRBZk5ZU254Xy1pbEhKQ1E5UXN6Z2JzVFRTZDlIak9ONElUekxMeHdueW9renpGTnNiR2NGMHViZ2sxTUU2WXhXWGhZRTRhcnlrWFJta1F4VzBXZ0FrNWpyVHZLSHZuTDRubWxxYS1Ca1ZHLXA1QnRXNTFOalgwam02SnlVQXRHV0J0SFd1ZnFDaHhCSk9pdkVHRW4wNmNzMFg0OEJQN0ozWElOV0lMdGw5WGU5TEFBM2czaUN5ZDZKbXFtY1VCVlZSRTExUVprY2RpNU1yN00?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "24/10/2026 04:00",
-          "timestamp": 1792825200
-        },
-        {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
-        },
-        {
-          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/10/2026 04:00",
-          "timestamp": 1791010800
-        },
-        {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -1315,17 +1321,18 @@
       ]
     },
     {
-      "nome": "Denise Rodrigues Marques",
-      "nome_urna": "Professora Denise Marques",
-      "partido": "PT",
+      "nome": "Vergilio Franz Souza",
+      "nome_urna": "Gaúcho dos Bairros",
+      "partido": "PP",
       "cargo_mesa": "",
-      "bens_declarados": "R$ 82.993,00",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Centro",
-        "Cassino",
-        "Cidade Nova"
+        "Parque Marinha",
+        "Profilurb",
+        "Vila Braz",
+        "São João"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -1342,25 +1349,46 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
+      "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1787727600,
-      "ultima_noticia_data": "26/08/2026",
+      "ultima_noticia_ts": 1792479600,
+      "ultima_noticia_data": "20/10/2026",
       "atividades": [
         {
-          "titulo": "⚠️ ATENÇÃO ASSOCIADOS(AS) ⚠️",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGY3aWZETTI4VTh6N2E5WjVTckUydHIzMVlzQzF5eEc3VmdyeFdzS09kV0d1Q0ZlSHdPTTBxdnE3LXNwemlZbXZoR3NtbUlMRURnWTdydEVKYUhvcDYwZHc2SmVJVXl3RE9nLWlKZEM5Y1JLVDljOTB6V3F5M25qNjluX19ITXhLS2VYN3IxN1IydzlrMEpPM3BwU3E2dw?oc=5",
-          "fonte": "Facebook",
-          "data": "26/08/2026 04:00",
-          "timestamp": 1787727600
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
         },
         {
-          "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm53dkQ5clRhalVjUUdHNXpCYll0dGxuSFRXenVZdzJabTJWRWF2R3lSOGVmU096RGFVZV9ycl9oWWtKSXB0UjY0TGktOUJkdHdSbXJuNkFDQnM5dmI0TUZ2RnQxLVlqQ0VMY2loUGNvSDRsNlM1QnFmSmxBMW54Q0xKRk42b0gwZFRFS0Q3M2tvcU5jNGh3UXEtTTJrN29DX1lCZ1pqZUFkVk5UaWNuUml3SnF3bjh6Q3NhN3Zma2xLbnNseUlVMk9XR0xTc3d2RWRVWjRCTEstVGRhT2pnRzFGaWM?oc=5",
-          "fonte": "Facebook",
-          "data": "24/10/2025 04:00",
-          "timestamp": 1761289200
+          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
+        },
+        {
+          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
+          "fonte": "GZH",
+          "data": "22/05/2026 04:00",
+          "timestamp": 1779433200
+        },
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
+        },
+        {
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
         }
       ]
     },
@@ -1406,6 +1434,13 @@
           "timestamp": 1784962800
         },
         {
+          "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2026 05:00",
+          "timestamp": 1767340800
+        },
+        {
           "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
           "fonte": "GZH",
@@ -1425,13 +1460,6 @@
           "fonte": "Facebook",
           "data": "08/12/2025 05:00",
           "timestamp": 1765180800
-        },
-        {
-          "titulo": "Vereadora Professora Denise é nomeada líder do governo na Câmara Municipal de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUZ0b25tZVNwT3N2Rkh1NFE2S3NONG92MU1VakNRWEo4TTNUM1BsZVdDNGV3bWhzTVEwWXZ5TEI4TVRqUmN4WHhMcThlUGxldXJQVGQ5Ni1FZEdxWmJMbU9XS3NxTnZUc3JoZFg0V0xlM2NrSERSMDdqcHBjYy1idnB0NWVYc3hmMHZDU1RzdTNHdkJyamQ3bktRaVBYaXBvRkZYc1h4RlktUzl5aVh4cWtzUjBOOVRmMTd1V0RVdGdLUW9TaVJkZTJWbnJjMEY0Sno0eG1Vdw?oc=5",
-          "fonte": "Jornal Tradição Regional",
-          "data": "25/06/2025 04:00",
-          "timestamp": 1750834800
         }
       ]
     },
@@ -1524,11 +1552,19 @@
   ],
   "ultimas_movimentacoes": [
     {
-      "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul\n\nProjeto propõe que recursos devolvidos pela Câmara Municipal possam custear indenização à empresa. Na prática, o projeto de autoria do vereador Lary autoriza o Executivo a iniciar levantamento para definir o futuro do contrato\n\n🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitoraneo.com.br/noticia/32331/\n\nEnvie sua notícia, dúvida ou sugestão pelo WhatsApp: 53 99960.6064\nAnuncie conosco pelo 53 99948.9099",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa2ZUaFQ0UjRVT3V1UHhiOW4wcmxvanN1M3BWZ3RqcVZmcm4tUmpGWE5BQ3BuNkZKRlZUcnlyeXpWLTNmdUFwRVpfTVI1WmFxaWRUcy15RnVvREl4YnA4Rm9WM0RBS29zalFYcWkzQUdtU0JlNUpGVV8xRVlMLWJUZUdoaDVHay1mUXBfYUh0WjBpdXNDUGZXeDBma1UtWTdrT2pXdzNDVmV4TnhQM21SWXlTVTJUdDJRaUhselVjMjRTS2ZoZUloODZCbXVOSXdzeDVHM2MtSTc3S2hXWUpTX2R4aXc?oc=5",
-      "fonte": "Facebook",
-      "data": "10/12/2026 19:41",
-      "timestamp": 1796942475,
+      "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
+      "fonte": "Prefeitura Municipal de Rio Grande",
+      "data": "10/12/2026 20:20",
+      "timestamp": 1796944818,
+      "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
+      "fonte": "O Litorâneo",
+      "data": "10/12/2026 14:39",
+      "timestamp": 1796924340,
       "politico": "Lary"
     },
     {
@@ -1564,6 +1600,14 @@
       "politico": "Laurinha"
     },
     {
+      "titulo": "Estampa do rio grande . Tibúrcio da Estância · Rancheira do Manco. Vamos dançar rancheira  Laurinha  #fyyy #for #gaucho #foryou",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTVAxT3hYZTBtdjhrcnBQcDFUZXJWQzFObEVJTkJ5QmNrRVVzN3RUMUlQTHo4X2xpLU96Z0hsYi1qR3BiQ3duczRyRUJfXzhOT3hJMUJXUmtjQTlLSzBMeGdESTJObmxJNHJWanJUWjdWX3RrZDd1eHBGTTdsT2xJTE1UdVVtNW51czU1UThPQnp6dDcwRlpaeUxOeDBHbXpPamxXNjR6VzQxeFkxbTAzelZmZnF6X01iSXpmdlRidmc5Zw?oc=5",
+      "fonte": "Facebook",
+      "data": "06/12/2026 15:15",
+      "timestamp": 1796580908,
+      "politico": "Laurinha"
+    },
+    {
       "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
       "fonte": "Rio Grande TEM",
@@ -1588,14 +1632,6 @@
       "politico": "Fabinho"
     },
     {
-      "titulo": "O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU3Y0X01kTkNPaWJleTBtVXJPSGluMEcyUmJ2bVlsc1pDcC1EZFN5bUJETUZ6cFZHVndydXNKR3FkUXFFQWRteEZiVlFfUGpBaTBmNE80dkhFekg2enJRU3E4UV9sQkh5Vjhvc3hJb1JkRVFYOU9BVkdkbkxfUkFlTXYzNkxOUHR3eC01OW1FM1AzcTNTejdGeWpaLVp5RVNISXJuQ0ZTQk5uQW1WRXllay1LOVdkTXJQQ25Uak1oNnZ1NF9GS3hJdm1DamFvMkh2U2ZUSXRqZzRPRGJTR3M2WXFlWlg?oc=5",
-      "fonte": "Facebook",
-      "data": "04/12/2026 18:44",
-      "timestamp": 1796420687,
-      "politico": "Rogério Gomes"
-    },
-    {
       "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
       "fonte": "O Litorâneo",
@@ -1610,14 +1646,6 @@
       "data": "04/12/2026 13:27",
       "timestamp": 1796401666,
       "politico": "Laurinha"
-    },
-    {
-      "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
-      "fonte": "Instagram",
-      "data": "03/12/2026 14:57",
-      "timestamp": 1796320639,
-      "politico": "Rogério Gomes"
     }
   ],
   "mural_bairros": [
