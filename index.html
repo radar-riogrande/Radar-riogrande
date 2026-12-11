@@ -66,18 +66,21 @@
     }
     .tolerance-banner strong { color: var(--accent); }
 
-    /* Placar Global */
+    /* Placar Global + Contador de Inatividade */
     .global-cost-banner {
       background: linear-gradient(135deg, rgba(245, 158, 11, 0.14), rgba(239, 68, 68, 0.08));
       border: 1px solid rgba(245, 158, 11, 0.38);
       border-radius: 12px;
       padding: 12px 16px;
       display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
+      grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
       gap: 12px;
       align-items: center;
     }
-    @media (max-width: 768px) {
+    @media (max-width: 960px) {
+      .global-cost-banner { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
       .global-cost-banner { grid-template-columns: 1fr; }
     }
     .global-cost-main .label {
@@ -87,8 +90,8 @@
       color: #fcd34d;
       font-weight: 700;
     }
-    .global-cost-main .value { font-size: 1.45rem; font-weight: 800; color: #fff; }
-    .global-cost-main .sub { font-size: 0.74rem; color: var(--muted); }
+    .global-cost-main .value { font-size: 1.4rem; font-weight: 800; color: #fff; }
+    .global-cost-main .sub { font-size: 0.73rem; color: var(--muted); }
     .global-cost-item {
       background: rgba(15, 23, 42, 0.65);
       border: 1px solid var(--card-border);
@@ -96,7 +99,38 @@
       padding: 8px 12px;
     }
     .global-cost-item .k { font-size: 0.72rem; color: var(--muted); }
-    .global-cost-item .v { font-size: 0.98rem; font-weight: 700; color: var(--text); }
+    .global-cost-item .v { font-size: 0.96rem; font-weight: 700; color: var(--text); }
+
+    /* Cartão do Contador de Tempo Sem Atividade */
+    .idle-counter-box {
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.38);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .idle-counter-box .k {
+      font-size: 0.71rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #fca5a5;
+      font-weight: 700;
+    }
+    .idle-counter-box .v {
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: #fff;
+      font-variant-numeric: tabular-nums;
+      margin-top: 1px;
+    }
+    .idle-counter-box .sub {
+      font-size: 0.7rem;
+      color: #cbd5e1;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .idle-counter-box a { color: #fca5a5; text-decoration: underline; }
 
     /* Barra de Busca + Alternador Rápido */
     .toolbar {
@@ -180,7 +214,7 @@
     }
     .badge.mesa { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
     .badge.ativo { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; }
-    .badge.inativo { background: rgba(156, 163, 175, 0.14); color: var(--muted); }
+    .badge.inativo { background: rgba(239, 68, 68, 0.15); color: #fca5a5; }
 
     /* Bloco Financeiro */
     .fin-compact {
@@ -378,6 +412,11 @@
           <div class="k">Gabinetes (105 Assessores)</div>
           <div class="v" id="global-gabinetes">R$ 0,00</div>
         </div>
+        <div class="idle-counter-box">
+          <div class="k">⏱️ Sem registro novo na Câmara</div>
+          <div class="v" id="idle-timer">A conferir</div>
+          <div class="sub" id="idle-last-ref">Aguardando sincronização de atividade</div>
+        </div>
       </div>
     </div>
   </header>
@@ -465,7 +504,6 @@
   <script>
     const STORAGE_KEY_ULTIMO_ENVIO = "radar_rg_ultimo_envio_ts";
 
-    // Lista de palavras bloqueadas (normalizada sem acentos)
     const PALAVRAS_BLOQUEADAS = [
       "porra", "caralho", "puta", "puto", "vagabundo", "vagabunda", "safado", "safada",
       "ladrao", "ladra", "corrupto", "bandido", "pilantra", "canalha", "fdp", "filho da puta",
@@ -509,6 +547,43 @@
     const fmtBRL = (v) =>
       Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 
+    function formatarTempoDecorrido(tsSegundos) {
+      const diffMs = Math.max(0, Date.now() - tsSegundos * 1000);
+      const totalSeg = Math.floor(diffMs / 1000);
+      const dias = Math.floor(totalSeg / 86400);
+      const horas = Math.floor((totalSeg % 86400) / 3600);
+      const mins = Math.floor((totalSeg % 3600) / 60);
+      const segs = totalSeg % 60;
+      const pad = (n) => String(n).padStart(2, "0");
+      return `${dias}d ${pad(horas)}h ${pad(mins)}m ${pad(segs)}s`;
+    }
+
+    function iniciarContadorInatividade(ultimaAtiv) {
+      const timerEl = document.getElementById("idle-timer");
+      const refEl = document.getElementById("idle-last-ref");
+
+      if (!ultimaAtiv || !ultimaAtiv.timestamp || Number(ultimaAtiv.timestamp) <= 0) {
+        timerEl.textContent = "A conferir";
+        refEl.textContent = "Nenhuma atividade sincronizada ainda";
+        return;
+      }
+
+      const ts = Number(ultimaAtiv.timestamp);
+      const politico = ultimaAtiv.politico || "Câmara RG";
+      const dataHora = ultimaAtiv.data_hora || "";
+      if (ultimaAtiv.url) {
+        refEl.innerHTML = `Último: <a href="${ultimaAtiv.url}" target="_blank" rel="noopener">${politico} (${dataHora})</a>`;
+      } else {
+        refEl.textContent = `Último: ${politico} (${dataHora})`;
+      }
+
+      const atualizarRelogio = () => {
+        timerEl.textContent = formatarTempoDecorrido(ts);
+      };
+      atualizarRelogio();
+      setInterval(atualizarRelogio, 1000);
+    }
+
     function calcularCustoPolitico(p) {
       const fin = p.financeiro || {};
       const meses = Number(fin.meses_exercidos || 0);
@@ -547,10 +622,13 @@
         ? `<img class="avatar" src="${p.foto}" alt="${p.nome_urna}" onerror="this.outerHTML='<div class=\\'avatar-placeholder\\'>${iniciais}</div>'" />`
         : `<div class="avatar-placeholder">${iniciais}</div>`;
 
-      const temAtividade2025 = p.ultima_noticia_data && !p.ultima_noticia_data.endsWith("/2024");
-      const statusBadge = temAtividade2025
-        ? `<span class="badge ativo">Ativo: ${p.ultima_noticia_data}</span>`
-        : `<span class="badge inativo">Sem mídia (2025+)</span>`;
+      const tsNoticia = Number(p.ultima_noticia_ts || 0);
+      const temAtividade2025 = tsNoticia > 0 && p.ultima_noticia_data && !p.ultima_noticia_data.endsWith("/2024");
+      let statusBadge = `<span class="badge inativo">Sem atividade registrada (2025+)</span>`;
+      if (temAtividade2025) {
+        const diasSem = Math.floor(Math.max(0, Date.now() - tsNoticia * 1000) / 86400000);
+        statusBadge = `<span class="badge ativo">Último reg.: ${p.ultima_noticia_data} (há ${diasSem}d)</span>`;
+      }
 
       const mesaBadge = p.cargo_mesa
         ? `<span class="badge mesa">${p.cargo_mesa}</span>`
@@ -651,6 +729,8 @@
       document.getElementById("btn-ajude-email").href =
         `mailto:${emailContato}?subject=${encodeURIComponent("Colaboração - Radar Legislativo Rio Grande")}`;
 
+      iniciarContadorInatividade(dados.ultima_atividade_imprensa);
+
       const executivo = dados.executivo || [];
       const vereadores = dados.vereadores || [];
       const todos = [...executivo, ...vereadores];
@@ -683,7 +763,6 @@
         selectVereadorForm.appendChild(opt);
       });
 
-      // Contador de caracteres
       const txtMsg = document.getElementById("cid-mensagem");
       const charCount = document.getElementById("char-count");
       txtMsg.addEventListener("input", () => {
@@ -724,7 +803,6 @@
         window.location.href = `mailto:${emailContato}?subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
       });
 
-      // Agenda Oficial da Câmara
       if (dados.agenda_camara && dados.agenda_camara.length) {
         document.getElementById("lista-agenda").innerHTML = dados.agenda_camara
           .slice(0, 4)
