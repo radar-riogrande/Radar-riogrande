@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "11/12/2026 às 16:10",
+  "atualizado_em": "11/12/2026 às 18:01",
   "agenda_camara": [
     {
       "data": "11/DEZ/2026",
@@ -415,6 +415,77 @@
       ]
     },
     {
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796829491,
+      "ultima_noticia_data": "09/12/2026",
+      "atividades": [
+        {
+          "titulo": "Oito mandatos e experiência política marcam chegada de Zé Domingos à presidência da Câmara",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYaklEMXVsV1I4ZzdrNFA2VmhTUllwMnlfeHFuVmdHbEw4dEt4Ri0xdjc2VzV1b3RXSFpOT093OWpXVjVoUkhrVEVhWHFwbWQta0NNOVFzVDhSVGI2RFNKVk5jWEx2QmE0Zm9vZWZWN3hqQ3djZjRRZ0hxNGg?oc=5",
+          "fonte": "Jornal Atual",
+          "data": "09/12/2026 12:18",
+          "timestamp": 1796829491
+        },
+        {
+          "titulo": "Internacional define primeiras saídas para 2027; saiba quais",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlRPVWNPclBWTzdLTmtLdThOLUJsRHlkY1Z1RE5tU1JFVXZTYVh4UzFRQ3MtVkRXN0hzMm52aU9kMEhzR1VkcmtIRlRWdlBIRnNVTWp2QUF6M05vWkhTXzhtWUR6VEJPZ2NyNExnTHlQU3AxbHRqbDdSNDFXRkdBTUZ4cXBaMDRFampJeXhLMnJUb3pXaThYSXBibVpXRHhTc1E?oc=5",
+          "fonte": "CartaCapital",
+          "data": "05/12/2026 00:14",
+          "timestamp": 1796440440
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/10/2026 04:00",
+          "timestamp": 1791615600
+        },
+        {
+          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
+        }
+      ]
+    },
+    {
       "nome": "Laura Tais Machado Fagundes",
       "nome_urna": "Laurinha",
       "partido": "MDB",
@@ -527,18 +598,18 @@
           "timestamp": 1796511372
         },
         {
+          "titulo": "O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU3Y0X01kTkNPaWJleTBtVXJPSGluMEcyUmJ2bVlsc1pDcC1EZFN5bUJETUZ6cFZHVndydXNKR3FkUXFFQWRteEZiVlFfUGpBaTBmNE80dkhFekg2enJRU3E4UV9sQkh5Vjhvc3hJb1JkRVFYOU9BVkdkbkxfUkFlTXYzNkxOUHR3eC01OW1FM1AzcTNTejdGeWpaLVp5RVNISXJuQ0ZTQk5uQW1WRXllay1LOVdkTXJQQ25Uak1oNnZ1NF9GS3hJdm1DamFvMkh2U2ZUSXRqZzRPRGJTR3M2WXFlWlg?oc=5",
+          "fonte": "Facebook",
+          "data": "04/12/2026 18:44",
+          "timestamp": 1796420687
+        },
+        {
           "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
           "fonte": "O Litorâneo",
           "data": "04/12/2026 15:53",
           "timestamp": 1796410380
-        },
-        {
-          "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
-          "fonte": "Instagram",
-          "data": "03/12/2026 19:35",
-          "timestamp": 1796337346
         },
         {
           "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
@@ -965,18 +1036,11 @@
           "timestamp": 1766390400
         },
         {
-          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
-          "fonte": "Instagram",
-          "data": "08/07/2025 04:00",
-          "timestamp": 1751958000
-        },
-        {
-          "titulo": "O vereador rio-grandino José Antônio da Silva, o Repolhinho, do PSDB, sofreu um AVC/Isquemia, na manhã da última quarta-feira (19). Segundo a equipe do parlamentar, o estado de saúde dele é estável e encontra-se medicado. Repolhinho foi internado n",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UUm9JZEMtMkRPVjlCOG91TmhZcXZ6TXRDeXpydW9yRC0zbUxEamlxUjgtWk4xUjJkUXg4clJUa2psaUhrRTlFNXpGVnJKS1QzR1E?oc=5",
-          "fonte": "Instagram",
-          "data": "20/02/2025 05:00",
-          "timestamp": 1740038400
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
         }
       ]
     },
@@ -1047,77 +1111,6 @@
           "fonte": "GZH",
           "data": "16/08/2026 12:35",
           "timestamp": 1786894521
-        }
-      ]
-    },
-    {
-      "nome": "Nilton Mendes Machado",
-      "nome_urna": "Nilton Machado",
-      "partido": "REPUBLICANOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Junção",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1793257200,
-      "ultima_noticia_data": "29/10/2026",
-      "atividades": [
-        {
-          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "29/10/2026 04:00",
-          "timestamp": 1793257200
-        },
-        {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
-        },
-        {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 12:54",
-          "timestamp": 1786895664
-        },
-        {
-          "titulo": "Uma bandeira nas mãos, um futuro inteiro pela frente. 💙💚🧡 Que a gente nunca perca a esperança de construir um Rio Grande melhor para quem está chegando. Foto @fredyvieira #BetoFantinel #Beto15500 PROPAGANDA ELEITORAL - ELEICAO 2026 RO",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHhqQTJGVjdJb0MtMEg1bGZYSzUxNkpQa1VXNTREcUlPM3pPV2kzYkd4V25tc1pxdzFpYi1ZM0o5T2ZqM29qMXZROG4wTWhYckE?oc=5",
-          "fonte": "Instagram",
-          "data": "16/08/2026 04:00",
-          "timestamp": 1786863600
-        },
-        {
-          "titulo": "André Folhados assume cadeira na Câmara Municipal do Rio Grande\n\nSuplente de Nilton Machado, afastado por motivos de saúde, tomou posse como vereador nesta terça-feira, 17\n\nhttps://www.olitoraneo.com.br/noticia/25788/",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNC1kVFMzeGFVU0RtcmFOc1ZUWW9SbkpYUk52V3ZFZnVZak83YkpndU5Qb2tKLUlEU1dKcWNFLTB0SEQ2elFGZWx4R3BMYVhScmFjcjNJV1E2bjNjaUFSeE50S2swUmxnbzBzTmREUkUxeHJWczhDeDBDbDRvM1BEdkl1Qm1JakQxODE4bEdiVXNRdG5BUlVOZHdVZEVlRXYwVWhTV3pFdENweUR3VmdxOWJTb1UyODhXSk9hR2lzRi1xVndrSFRCQjNrZEQ2d0k5QVo2Y1hzWXFjUm1nYTFQUmRNSlY?oc=5",
-          "fonte": "Facebook",
-          "data": "17/06/2025 04:00",
-          "timestamp": 1750143600
         }
       ]
     },
@@ -1315,17 +1308,17 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
+      "nome": "Nilton Mendes Machado",
+      "nome_urna": "Nilton Machado",
+      "partido": "REPUBLICANOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
+        "Parque Marinha",
         "Junção",
-        "São Miguel",
-        "Castelo Branco"
+        "Vila Militar"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -1342,25 +1335,25 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1791615600,
-      "ultima_noticia_data": "10/10/2026",
+      "ultima_noticia_ts": 1791961200,
+      "ultima_noticia_data": "14/10/2026",
       "atividades": [
         {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
+          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
           "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
+          "data": "14/10/2026 04:00",
+          "timestamp": 1791961200
         },
         {
-          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/08/2026 04:00",
-          "timestamp": 1785740400
+          "titulo": "André Folhados assume cadeira na Câmara Municipal do Rio Grande\n\nSuplente de Nilton Machado, afastado por motivos de saúde, tomou posse como vereador nesta terça-feira, 17\n\nhttps://www.olitoraneo.com.br/noticia/25788/",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNC1kVFMzeGFVU0RtcmFOc1ZUWW9SbkpYUk52V3ZFZnVZak83YkpndU5Qb2tKLUlEU1dKcWNFLTB0SEQ2elFGZWx4R3BMYVhScmFjcjNJV1E2bjNjaUFSeE50S2swUmxnbzBzTmREUkUxeHJWczhDeDBDbDRvM1BEdkl1Qm1JakQxODE4bEdiVXNRdG5BUlVOZHdVZEVlRXYwVWhTV3pFdENweUR3VmdxOWJTb1UyODhXSk9hR2lzRi1xVndrSFRCQjNrZEQ2d0k5QVo2Y1hzWXFjUm1nYTFQUmRNSlY?oc=5",
+          "fonte": "Facebook",
+          "data": "17/06/2025 04:00",
+          "timestamp": 1750143600
         }
       ]
     },
@@ -1475,6 +1468,13 @@
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
+        },
+        {
+          "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/06/2025 04:00",
+          "timestamp": 1750230000
         }
       ]
     },
@@ -1556,6 +1556,14 @@
       "politico": "Filipe Branco"
     },
     {
+      "titulo": "Oito mandatos e experiência política marcam chegada de Zé Domingos à presidência da Câmara",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYaklEMXVsV1I4ZzdrNFA2VmhTUllwMnlfeHFuVmdHbEw4dEt4Ri0xdjc2VzV1b3RXSFpOT093OWpXVjVoUkhrVEVhWHFwbWQta0NNOVFzVDhSVGI2RFNKVk5jWEx2QmE0Zm9vZWZWN3hqQ3djZjRRZ0hxNGg?oc=5",
+      "fonte": "Jornal Atual",
+      "data": "09/12/2026 12:18",
+      "timestamp": 1796829491,
+      "politico": "Fabinho"
+    },
+    {
       "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
       "fonte": "Prefeitura Municipal de Rio Grande",
@@ -1588,35 +1596,27 @@
       "politico": "Renatinho Gomes"
     },
     {
+      "titulo": "Internacional define primeiras saídas para 2027; saiba quais",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlRPVWNPclBWTzdLTmtLdThOLUJsRHlkY1Z1RE5tU1JFVXZTYVh4UzFRQ3MtVkRXN0hzMm52aU9kMEhzR1VkcmtIRlRWdlBIRnNVTWp2QUF6M05vWkhTXzhtWUR6VEJPZ2NyNExnTHlQU3AxbHRqbDdSNDFXRkdBTUZ4cXBaMDRFampJeXhLMnJUb3pXaThYSXBibVpXRHhTc1E?oc=5",
+      "fonte": "CartaCapital",
+      "data": "05/12/2026 00:14",
+      "timestamp": 1796440440,
+      "politico": "Fabinho"
+    },
+    {
+      "titulo": "O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQU3Y0X01kTkNPaWJleTBtVXJPSGluMEcyUmJ2bVlsc1pDcC1EZFN5bUJETUZ6cFZHVndydXNKR3FkUXFFQWRteEZiVlFfUGpBaTBmNE80dkhFekg2enJRU3E4UV9sQkh5Vjhvc3hJb1JkRVFYOU9BVkdkbkxfUkFlTXYzNkxOUHR3eC01OW1FM1AzcTNTejdGeWpaLVp5RVNISXJuQ0ZTQk5uQW1WRXllay1LOVdkTXJQQ25Uak1oNnZ1NF9GS3hJdm1DamFvMkh2U2ZUSXRqZzRPRGJTR3M2WXFlWlg?oc=5",
+      "fonte": "Facebook",
+      "data": "04/12/2026 18:44",
+      "timestamp": 1796420687,
+      "politico": "Rogério Gomes"
+    },
+    {
       "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
       "fonte": "O Litorâneo",
       "data": "04/12/2026 15:53",
       "timestamp": 1796410380,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-      "fonte": "GZH",
-      "data": "04/12/2026 13:27",
-      "timestamp": 1796401666,
-      "politico": "Laurinha"
-    },
-    {
-      "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
-      "fonte": "Instagram",
-      "data": "03/12/2026 19:35",
-      "timestamp": 1796337346,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
-      "fonte": "Instagram",
-      "data": "03/12/2026 14:57",
-      "timestamp": 1796320639,
       "politico": "Rogério Gomes"
     }
   ],
