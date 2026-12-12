@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "11/12/2026 às 20:00",
+  "atualizado_em": "11/12/2026 às 22:20",
   "agenda_camara": [
     {
       "data": "11/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1796944818,
-    "data_hora": "10/12/2026 20:20",
-    "politico": "Professora Denise Marques",
-    "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5"
+    "timestamp": 1796990453,
+    "data_hora": "11/12/2026 09:00",
+    "politico": "Rogério Gomes",
+    "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5"
   },
   "executivo": [
     {
@@ -56,7 +56,7 @@
         {
           "titulo": "Projeto de acessibilidade “Inclui Rio Grande” é apresentado à prefeita Darlene Pereira",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTmxhYnd0NU9NM25xYWRZNGJUSHI1Q1N0NVlNSGEtbFdzazdpR25WVFQ0UGRaa0pyN3BVYjZGanYzSXpVN2MyYnhVb1V1MDRPcWtUZklNR2VzaGRrZ0s4bDVBamJhclVxbXRVbHNLeGtYeFA4bFVRSEQ2RHhxT2QzSkpVYkVLQ3FwUFdRSXBYcW1WVFAtRlRsME4zNDJNV3NadklWckNRUUlXdDU5Z0FaSG1vRTF5WHd3bzlseE5obGdNWW9UOUNFZHc2VWJJZlJUeXg5aHJEMHAzOERnVnIyQ2kxblpjRDIxNExqckJEZklTUFIzZ2stYQ?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande/RS",
+          "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "16/11/2026 05:00",
           "timestamp": 1794816000
         },
@@ -68,16 +68,16 @@
           "timestamp": 1789196400
         },
         {
+          "titulo": "\"Cerca de 900 famílias ficaram em situação de risco\", diz prefeita sobre decreto de emergência em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUUNjZXVuRGN1c2pNUUplcVdzQXBSMjhuNjZoLWw0VmZ4Um5lVTlCUktOamR3b0FZRXJMSzNhN0dfc0dMZC00MVNvcmxGdDBZZjFNbWtUZTl0QlE0ZU5kYmt0NXAyaHBOXzJ3STZ2TWVSNjM1VnJBdTROX000NnNpYnlEWHc4QXp5SFFvLVcwbXlPOFY5M2d4ODBTTWdELWlzUXp0c1Z4UkdWamE0cGNZb0VLZ05HYjVfQVVlWXQ1V3J0M0tUc2tROENTMzNnN2YtcnBQQ0lxU3N4ZEJSdWtkSExPSUFjbXhIQkhjd2VkZmNwX3EtRndKWmMxYkxNR2FXZDdFVFNSMUF4V1lVLXdrdF9vdkRzUUd5TV9sQVhDd25NUzhHQkE?oc=5",
+          "fonte": "GZH",
+          "data": "14/08/2026 04:00",
+          "timestamp": 1786690800
+        },
+        {
           "titulo": "Inundações levam Rio Grande a decretar situação de emergência",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzFKSWZhb25wS3pRQkEtMC1pMExCaGJPTFF0LXdaeWp4dG9Ia25lREtoako2akZoaS1vcHRicGhfR0V5MW1NNFFnZmhuWTZuMnBfbmpXenB3MDY1b1RMaENRV0FOVmpqOHFwemtZcW9mUG0zd3hUNU9FWHJFbGowZ2hBVER0YnpQWFNHd0xJNEMxLXNBdVVRcU52WWlLbFJJWncyZTVxTzZ2OGMxdVFDeg?oc=5",
           "fonte": "A Hora do Sul",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        },
-        {
-          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
-          "fonte": "GZH",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
         },
@@ -135,11 +135,11 @@
           "timestamp": 1796261387
         },
         {
-          "titulo": "Agente Mirim: alunos vivem um dia como agentes de trânsito e conhecem a Prefeitura",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRF9uMjhSZFFEUG5lOVRRSE1YZm1UeWJmWnl0TjRxS0dBLU9JWDgtdXB3WHNGUGd3b1Iyb2pPdXdmVVNSQlFVdWFnd1IzVFk2VWpyZ0dUNkFFX3hwalB3b0xHX0U4UFhaTGx3bE5Rcm0zNTlobFltVXdUWERqRHJfeFVid0lVQTJqQ3NxTEI2ZG9VSHpjMnhsTzVOUHFwVXlHQVhfNzVRY0h2cnc0R3RIQjJISVV5UUZRMWZIbmxSMHhUQ3dmUWFFXzNNSWQ5Y3ZKWU1IYVI0ZC0yZw?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "19/11/2026 15:44",
-          "timestamp": 1795113893
+          "titulo": "Novembro Azul é lançado em Rio Grande com foco na saúde integral do homem e na prevenção",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU1gtUVNmbGM2STVEYzFobmg1SE1LMUEyeWgyMk12Uk9TTXY3bzlpWnhGb185WUE3anM1bElrUFNUZHhUTFFfYXp0MmFSLVR1Yzl2bVlwMzVuaDQ2TUJWaU1zNzVLS3R4enlYWmdkUlFNUk1qOXN0U1YyTmZHdS1hT3JwZk42XzN1UEJobGlxTzlhWnprdHI5dEQ3UWRiakhHcThKNmVDVUNrQzlqUk9IOHp0Zy1rMFZwZHZpaGpzZHd1TVRfY1VBemdLajMzakV2RFBvOTFfbFpmNndFOWhfOVo2eDg3WkJ3M1JtakZPb3FYbVlCWkJsamRR?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande/RS",
+          "data": "04/11/2026 15:41",
+          "timestamp": 1793817691
         },
         {
           "titulo": "Rio Grande terá simulado sobre inundações e chuvas intensas nesta quarta-feira (9)",
@@ -152,6 +152,77 @@
     }
   ],
   "vereadores": [
+    {
+      "nome": "Paulo Rogério Mattos Gomes",
+      "nome_urna": "Rogério Gomes",
+      "partido": "CIDADANIA",
+      "cargo_mesa": "Presidente da Câmara (2026)",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 17112.4,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796990453,
+      "ultima_noticia_data": "11/12/2026",
+      "atividades": [
+        {
+          "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5",
+          "fonte": "Elizeu Pires",
+          "data": "11/12/2026 09:00",
+          "timestamp": 1796990453
+        },
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 19:56",
+          "timestamp": 1796511372
+        },
+        {
+          "titulo": "Coronel Rogério Pitz recebe maior honraria de Francisco Beltrão antes de assumir comando da PM do Paraná",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0VFYlJ4ZVNlUlhCMU11TmNEQV9tV0g2aktEdksxczRqb1FaaVQyMVVHY0xzV1ZwbktMSnF1UHVoN1pQYjlSSmZ3MWE0dC1XdzhBYlRLaWhSY1RFWWk3azdPZWxnbnRLaVRna1I4U3A4ZWU4aGhJN0xqTkw0WHgwV21lZ3lNZVdSSVdDNFY1RXdBZmxqbnNOV2t0UFJMWmRaekdkbjFmX0NyWmhPbkhyczRGOHhCTm02dnpkOEFKZ1VuUQ?oc=5",
+          "fonte": "Grupo RBJ de Comunicação",
+          "data": "05/12/2026 09:39",
+          "timestamp": 1796474369
+        },
+        {
+          "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "04/12/2026 15:53",
+          "timestamp": 1796410380
+        },
+        {
+          "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
+          "fonte": "Instagram",
+          "data": "03/12/2026 19:35",
+          "timestamp": 1796337346
+        }
+      ]
+    },
     {
       "nome": "Denise Rodrigues Marques",
       "nome_urna": "Professora Denise Marques",
@@ -456,11 +527,11 @@
           "timestamp": 1796829491
         },
         {
-          "titulo": "Fabio Costa e Marciley Lessa encaminham à Câmara projeto de estágio remunerado a jovens de Iguaba Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3BfX194aTlBODJwcVF5NTg3eXdLOURaVnVyWVpKTzFpVU5BNE9hVlB4ampRckd4SFNpT2dDUjFvRmJ4X3Y5em9KWFNuQnNYYzFMVE1SQkk3UFpFS2k0Y2JCblNkZ3ZXWWZUVjV1WHpOYWxjTWotaU1DcHUxWml4WjktdGZRb1lJUHJLOWhoeW1PVzhoaUJEWUR4QWlpX3o1aWpfbHlGVld3Q0NiOFVSTERDeTdzSlI2XzRSakFqRU1uSDRKVkpwcVZ6dzVvdGtoQ21hYQ?oc=5",
-          "fonte": "O Diário 24H",
-          "data": "03/12/2026 15:50",
-          "timestamp": 1796323814
+          "titulo": "Internacional define primeiras saídas para 2027; saiba quais",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlRPVWNPclBWTzdLTmtLdThOLUJsRHlkY1Z1RE5tU1JFVXZTYVh4UzFRQ3MtVkRXN0hzMm52aU9kMEhzR1VkcmtIRlRWdlBIRnNVTWp2QUF6M05vWkhTXzhtWUR6VEJPZ2NyNExnTHlQU3AxbHRqbDdSNDFXRkdBTUZ4cXBaMDRFampJeXhLMnJUb3pXaThYSXBibVpXRHhTc1E?oc=5",
+          "fonte": "CartaCapital",
+          "data": "05/12/2026 00:14",
+          "timestamp": 1796440440
         },
         {
           "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
@@ -482,6 +553,77 @@
           "fonte": "www.plural.jor.br",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
+        }
+      ]
+    },
+    {
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
+      "partido": "PSDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 439.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência",
+        "Bolaxa"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796808685,
+      "ultima_noticia_data": "09/12/2026",
+      "atividades": [
+        {
+          "titulo": "Vini e Luka precisam de um lar após resgate em Paredes",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGl5NWFqOTRhN0lDZ2NXU2s3VmdLYld6ektta0FVTTkyMDRzRGNHZnVQQXlaUkZtbHZYS2Y3eHFMbTZhNnNHelFwQk1GakVMbmtvdGlzYUU0ODlpVC1WOXNXRHRCMi15UGl2blhnN0VpSnZLWjNydEY0aG1kN0pxSjlmNUF0SHU0UFNfUUZzSQ?oc=5",
+          "fonte": "Verdadeiro Olhar",
+          "data": "09/12/2026 06:31",
+          "timestamp": 1796808685
+        },
+        {
+          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
+          "fonte": "Instagram",
+          "data": "24/11/2026 05:00",
+          "timestamp": 1795507200
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
+          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
+          "fonte": "G1",
+          "data": "01/09/2026 04:00",
+          "timestamp": 1788246000
         }
       ]
     },
@@ -527,6 +669,13 @@
           "timestamp": 1796658369
         },
         {
+          "titulo": "Vamos dançar rancheira  Laurinha  #fyyy #for #gaucho #foryou",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDR6RlFPc2MxMmhtV1NabmpSSVpCbGh0Wk5Kdy14ckozZ2FnYkc3TU5WNEVVVndta3dwVHlOd0FxNnczellBV0lKdlRIb205a0VYa2hTQ29SQUJOYkxlNkRxakhQZ0N2OTJ6ZlRIcjBOcFNzLVc4SWpnV0JCUkEzOE5fbHEtQ2N1dGl0bllNcUo2NFAyNmxDcHFDbGJCTG44LU14S0VqV016R2NXQmFBLVUxX3c2Q3JlQWhnWmtXVmlGdnc?oc=5",
+          "fonte": "Facebook",
+          "data": "06/12/2026 15:16",
+          "timestamp": 1796580991
+        },
+        {
           "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
           "fonte": "Rio Grande TEM",
@@ -546,28 +695,20 @@
           "fonte": "BBC",
           "data": "18/08/2026 04:00",
           "timestamp": 1787036400
-        },
-        {
-          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
-          "fonte": "Correio Braziliense",
-          "data": "20/07/2026 04:00",
-          "timestamp": 1784530800
         }
       ]
     },
     {
-      "nome": "Paulo Rogério Mattos Gomes",
-      "nome_urna": "Rogério Gomes",
-      "partido": "CIDADANIA",
-      "cargo_mesa": "Presidente da Câmara (2026)",
-      "bens_declarados": "Mistério...",
+      "nome": "Flavio Veleda Maciel",
+      "nome_urna": "Flavio Maciel",
+      "partido": "PL",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 248.500,00",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Vila Militar"
+        "Cassino",
+        "Centro"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -576,7 +717,7 @@
       },
       "financeiro": {
         "meses_exercidos": 24,
-        "salario_mensal_bruto": 17112.4,
+        "salario_mensal_bruto": 15619.0,
         "salario_mensal_liquido": 0.0,
         "diarias_acumuladas": 0.0,
         "gabinete_qtd_assessores": 5,
@@ -584,46 +725,46 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/ce/60002129518.jpg?qs=2024102501",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796511372,
-      "ultima_noticia_data": "05/12/2026",
+      "ultima_noticia_ts": 1796025600,
+      "ultima_noticia_data": "30/11/2026",
       "atividades": [
         {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 19:56",
-          "timestamp": 1796511372
+          "titulo": "Flávio Maciel (@flaviomacielrg) · Rio Grande, RS",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZWkctR3pWTVhFMGlEQ3hDLW1nblZaNGR6MHhTdVJpQ0NlU0dCbnExdjdzSUhPV2N5ZENvMFlmVmNtbjYwVEtHRGtTb1A2TnFlWGNj?oc=5",
+          "fonte": "Instagram",
+          "data": "30/11/2026 05:00",
+          "timestamp": 1796025600
         },
         {
-          "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
+          "titulo": "Povos de Terreiro temem retrocessos com avanço conservador no Congresso",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdU12ejFIdVUyNjRfS3VQVjMxZjVraEJsSmlla2stclJSVmRfbV83eDI4RGU1RlRBWF84ZkdxVnBqajdrZ2w4aU9iVkNYM3FKT0w5N0x4TVlnOTlfZEp3OWdNMDhtR0l4NkdUc0pLZkRHekdjbUFmNFBMY3o1SXZqTGNQVWN2a3NYdThDbUc4RjE5T0dnNE1TdlpRcUlnRTQ?oc=5",
+          "fonte": "Jornal Plural",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
           "fonte": "O Litorâneo",
-          "data": "04/12/2026 15:53",
-          "timestamp": 1796410380
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
         },
         {
-          "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
+          "titulo": "Marciano Perondi (PL) foi eleito deputado federal na noite deste domingo (4). Catarinense, o político passou a residir em Pelotas e já havia disputado a Prefeitura do município nas eleições de 2024. Na eleição municipal, Perondi chegou ao segundo turno, m",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TenpRcVppcU9kNm5VZHFpMms3V0xVR1ZMT0F0Nm4wSHJrdk5ZTkVPNmV4cFBqTk0zN1FfY0htX0ltVjY3T2diZFNna0NIR01qYXc?oc=5",
           "fonte": "Instagram",
-          "data": "03/12/2026 19:35",
-          "timestamp": 1796337346
-        },
-        {
-          "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/12/2026 14:57",
-          "timestamp": 1796320639
-        },
-        {
-          "titulo": "Coronel Rogério Gomes Pitz recebe título de Cidadão Honorário de Francisco Beltrão",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmJMcWI2X0pjRE5pd3BDSTVBTFUzZmFNbWhHTWFqVkZ5SzFibFF3R1RQZlBEMERTSVN4R082MUZlM1VsOFg3UjM0TmM4c0lydi1oaXdoQ3lyaVpwblZIZl9oYVA2bFJHX082Y1ZRcS1kcGMteGIweTBlR19kWUdEN0ZHUkxDSFB5Z1Rmby1xcmtQT081UElKWHJjUHN6ekhySzl5Sg?oc=5",
-          "fonte": "Grupo RBJ de Comunicação",
-          "data": "03/12/2026 11:30",
-          "timestamp": 1796308204
+          "data": "05/10/2026 04:00",
+          "timestamp": 1791183600
         }
       ]
     },
@@ -676,11 +817,11 @@
           "timestamp": 1791183600
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
+          "titulo": "Salomão Moraes 20777 - Candidato a deputado estadual do RS pelo PODE | Eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWJLQkxVSVlwLWRiMGJWclJqQWVQc1JMOG0teHZUMVdNbFV6VVd2UFZMaGhEVnd3UE1jLU85bllUR0FxeHNHVWY4THZqRUNGNUY5NU5ENlpUa09NenlCb3dsN0JubWJ4cmdnYTJocDZ2b0VJYnN3bGEydk9LRmhMODJEQ2JZWl83TEhJMmlDZWJRRlU?oc=5",
+          "fonte": "ND Mais",
+          "data": "28/08/2026 01:03",
+          "timestamp": 1787889814
         },
         {
           "titulo": "Salomão Moraes — dep. estadual RS 2026",
@@ -695,77 +836,6 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "03/11/2025 05:00",
           "timestamp": 1762156800
-        }
-      ]
-    },
-    {
-      "nome": "Luciano da Silva Figueiredo",
-      "nome_urna": "Luka",
-      "partido": "PSDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 439.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Querência",
-        "Bolaxa"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1795507200,
-      "ultima_noticia_data": "24/11/2026",
-      "atividades": [
-        {
-          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
-          "fonte": "Instagram",
-          "data": "24/11/2026 05:00",
-          "timestamp": 1795507200
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
-        },
-        {
-          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
-        },
-        {
-          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
-          "fonte": "G1",
-          "data": "01/09/2026 04:00",
-          "timestamp": 1788246000
-        },
-        {
-          "titulo": "Luka Doncic vai jogar os playoffs entre Lakers e Thunder?",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEpoU211V00tTjR5dEtaTEdtdlhwTkxtUEc1c3N0bXRkbkk0VkhwOFphNGdzLVU2ZGJSVWZwMFRadGpjMzlvLUVxNGpXSlo5eUFfdHBiN1Yzcm1XWEhwUEpORFdJYTRsNnFVUU9xMlg0WEozOTdsUnpyZVhrbzFxY2N4N3NFYnRhWENtSGNYb3hNV3M?oc=5",
-          "fonte": "365Scores",
-          "data": "10/05/2026 04:00",
-          "timestamp": 1778396400
         }
       ]
     },
@@ -810,13 +880,6 @@
           "timestamp": 1794556800
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
           "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
           "fonte": "CNN Brasil",
@@ -829,6 +892,13 @@
           "fonte": "Facebook",
           "data": "23/09/2026 04:00",
           "timestamp": 1790146800
+        },
+        {
+          "titulo": "Júlio Lamim 44100 - Candidato a deputado estadual do RS pelo UNIÃO | Eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2xRVExoSjVPU3lMTm52SnltbXZZMWsyMmF0X19ZWC0wWmR2N1JxSnpUWnpGdkRQWFo3WHV3Q1hzb2dNSFdfTkotT1pSSGoxRThvbWZtUTIzWGFTSVdycHJmSldvbVc4Qno0VG9yWDBXdFhtZ1Y5ZHRteW94cGJtUTlLWXJ4d2F3NktzRnA2bw?oc=5",
+          "fonte": "ND Mais",
+          "data": "11/08/2026 04:32",
+          "timestamp": 1786433575
         },
         {
           "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
@@ -981,6 +1051,77 @@
       ]
     },
     {
+      "nome": "José Antônio da Silva",
+      "nome_urna": "Repolhinho",
+      "partido": "PSDB",
+      "cargo_mesa": "1º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 234.120,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Bolaxa",
+        "Senandes"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002071160_div.jpg?quality=80&auth=b3c58c0633cd5b45485796e47bf19949dc1472c15a6b5bcf321e0294ee0d53ad&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1793692800,
+      "ultima_noticia_data": "03/11/2026",
+      "atividades": [
+        {
+          "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2026 05:00",
+          "timestamp": 1767340800
+        },
+        {
+          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2025 05:00",
+          "timestamp": 1766390400
+        },
+        {
+          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
+          "fonte": "Instagram",
+          "data": "08/07/2025 04:00",
+          "timestamp": 1751958000
+        },
+        {
+          "titulo": "O vereador rio-grandino José Antônio da Silva, o Repolhinho, do PSDB, sofreu um AVC/Isquemia, na manhã da última quarta-feira (19). Segundo a equipe do parlamentar, o estado de saúde dele é estável e encontra-se medicado. Repolhinho foi internado n",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UUm9JZEMtMkRPVjlCOG91TmhZcXZ6TXRDeXpydW9yRC0zbUxEamlxUjgtWk4xUjJkUXg4clJUa2psaUhrRTlFNXpGVnJKS1QzR1E?oc=5",
+          "fonte": "Instagram",
+          "data": "20/02/2025 05:00",
+          "timestamp": 1740038400
+        }
+      ]
+    },
+    {
       "nome": "Nilton Mendes Machado",
       "nome_urna": "Nilton Machado",
       "partido": "REPUBLICANOS",
@@ -1022,11 +1163,18 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
+          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
+          "fonte": "Instagram",
+          "data": "14/10/2026 04:00",
+          "timestamp": 1791961200
+        },
+        {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         },
         {
           "titulo": "candidato nilton machado | eleiçoes 2026",
@@ -1036,81 +1184,11 @@
           "timestamp": 1786895664
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
-        }
-      ]
-    },
-    {
-      "nome": "Flavio Veleda Maciel",
-      "nome_urna": "Flavio Maciel",
-      "partido": "PL",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 248.500,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Centro"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/ce/60002129518.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
-      "atividades": [
-        {
-          "titulo": "Povos de Terreiro temem retrocessos com avanço conservador no Congresso",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdU12ejFIdVUyNjRfS3VQVjMxZjVraEJsSmlla2stclJSVmRfbV83eDI4RGU1RlRBWF84ZkdxVnBqajdrZ2w4aU9iVkNYM3FKT0w5N0x4TVlnOTlfZEp3OWdNMDhtR0l4NkdUc0pLZkRHekdjbUFmNFBMY3o1SXZqTGNQVWN2a3NYdThDbUc4RjE5T0dnNE1TdlpRcUlnRTQ?oc=5",
-          "fonte": "Jornal Plural",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
-        },
-        {
-          "titulo": "Marciano Perondi (PL) foi eleito deputado federal na noite deste domingo (4). Catarinense, o político passou a residir em Pelotas e já havia disputado a Prefeitura do município nas eleições de 2024. Na eleição municipal, Perondi chegou ao segundo turno, m",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TenpRcVppcU9kNm5VZHFpMms3V0xVR1ZMT0F0Nm4wSHJrdk5ZTkVPNmV4cFBqTk0zN1FfY0htX0ltVjY3T2diZFNna0NIR01qYXc?oc=5",
-          "fonte": "Instagram",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
-        },
-        {
-          "titulo": "🏥 UBSF Ver. Ciro Lopes Hoje realizamos uma visita à unidade de saúde, onde ouvimos as reivindicações da comunidade local. 📢 A principal queixa é sobre o atendimento precário e, principalmente, a falta de médicos para atender quem mais precisa. 😔👩‍⚕",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pZV96OGJ6SUprM3lQR0g5LVdydzFfNzVJWmdhZzFrbXJtUksxUUFTRjY3MnlpdXQzbFJkSWc1Q3hjN0p5WlNiMHFGU1Y0czhqYllnWmxB?oc=5",
-          "fonte": "Instagram",
-          "data": "27/06/2025 04:00",
-          "timestamp": 1751007600
+          "titulo": "André Folhados assume cadeira na Câmara Municipal do Rio Grande\n\nSuplente de Nilton Machado, afastado por motivos de saúde, tomou posse como vereador nesta terça-feira, 17\n\nhttps://www.olitoraneo.com.br/noticia/25788/",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNC1kVFMzeGFVU0RtcmFOc1ZUWW9SbkpYUk52V3ZFZnVZak83YkpndU5Qb2tKLUlEU1dKcWNFLTB0SEQ2elFGZWx4R3BMYVhScmFjcjNJV1E2bjNjaUFSeE50S2swUmxnbzBzTmREUkUxeHJWczhDeDBDbDRvM1BEdkl1Qm1JakQxODE4bEdiVXNRdG5BUlVOZHdVZEVlRXYwVWhTV3pFdENweUR3VmdxOWJTb1UyODhXSk9hR2lzRi1xVndrSFRCQjNrZEQ2d0k5QVo2Y1hzWXFjUm1nYTFQUmRNSlY?oc=5",
+          "fonte": "Facebook",
+          "data": "17/06/2025 04:00",
+          "timestamp": 1750143600
         }
       ]
     },
@@ -1163,11 +1241,11 @@
           "timestamp": 1783753200
         },
         {
-          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
-          "fonte": "GZH",
-          "data": "09/07/2026 04:00",
-          "timestamp": 1783580400
+          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
         },
         {
           "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
@@ -1276,6 +1354,13 @@
           "fonte": "O Litorâneo",
           "data": "20/10/2026 04:00",
           "timestamp": 1792479600
+        },
+        {
+          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
         },
         {
           "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
@@ -1411,56 +1496,13 @@
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
-        }
-      ]
-    },
-    {
-      "nome": "José Antônio da Silva",
-      "nome_urna": "Repolhinho",
-      "partido": "PSDB",
-      "cargo_mesa": "1º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 234.120,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Bolaxa",
-        "Senandes"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002071160_div.jpg?quality=80&auth=b3c58c0633cd5b45485796e47bf19949dc1472c15a6b5bcf321e0294ee0d53ad&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1751958000,
-      "ultima_noticia_data": "08/07/2025",
-      "atividades": [
-        {
-          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
-          "fonte": "Instagram",
-          "data": "08/07/2025 04:00",
-          "timestamp": 1751958000
         },
         {
-          "titulo": "O vereador rio-grandino José Antônio da Silva, o Repolhinho, do PSDB, sofreu um AVC/Isquemia, na manhã da última quarta-feira (19). Segundo a equipe do parlamentar, o estado de saúde dele é estável e encontra-se medicado. Repolhinho foi internado n",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UUm9JZEMtMkRPVjlCOG91TmhZcXZ6TXRDeXpydW9yRC0zbUxEamlxUjgtWk4xUjJkUXg4clJUa2psaUhrRTlFNXpGVnJKS1QzR1E?oc=5",
+          "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
           "fonte": "Instagram",
-          "data": "20/02/2025 05:00",
-          "timestamp": 1740038400
+          "data": "18/06/2025 04:00",
+          "timestamp": 1750230000
         }
       ]
     },
@@ -1510,6 +1552,14 @@
   ],
   "ultimas_movimentacoes": [
     {
+      "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5",
+      "fonte": "Elizeu Pires",
+      "data": "11/12/2026 09:00",
+      "timestamp": 1796990453,
+      "politico": "Rogério Gomes"
+    },
+    {
       "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
       "fonte": "Prefeitura Municipal de Rio Grande",
@@ -1550,6 +1600,14 @@
       "politico": "Fabinho"
     },
     {
+      "titulo": "Vini e Luka precisam de um lar após resgate em Paredes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUGl5NWFqOTRhN0lDZ2NXU2s3VmdLYld6ektta0FVTTkyMDRzRGNHZnVQQXlaUkZtbHZYS2Y3eHFMbTZhNnNHelFwQk1GakVMbmtvdGlzYUU0ODlpVC1WOXNXRHRCMi15UGl2blhnN0VpSnZLWjNydEY0aG1kN0pxSjlmNUF0SHU0UFNfUUZzSQ?oc=5",
+      "fonte": "Verdadeiro Olhar",
+      "data": "09/12/2026 06:31",
+      "timestamp": 1796808685,
+      "politico": "Luka"
+    },
+    {
       "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
       "fonte": "Prefeitura Municipal de Rio Grande",
@@ -1563,6 +1621,14 @@
       "fonte": "Facebook",
       "data": "07/12/2026 12:46",
       "timestamp": 1796658369,
+      "politico": "Laurinha"
+    },
+    {
+      "titulo": "Vamos dançar rancheira  Laurinha  #fyyy #for #gaucho #foryou",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDR6RlFPc2MxMmhtV1NabmpSSVpCbGh0Wk5Kdy14ckozZ2FnYkc3TU5WNEVVVndta3dwVHlOd0FxNnczellBV0lKdlRIb205a0VYa2hTQ29SQUJOYkxlNkRxakhQZ0N2OTJ6ZlRIcjBOcFNzLVc4SWpnV0JCUkEzOE5fbHEtQ2N1dGl0bllNcUo2NFAyNmxDcHFDbGJCTG44LU14S0VqV016R2NXQmFBLVUxX3c2Q3JlQWhnWmtXVmlGdnc?oc=5",
+      "fonte": "Facebook",
+      "data": "06/12/2026 15:16",
+      "timestamp": 1796580991,
       "politico": "Laurinha"
     },
     {
@@ -1580,30 +1646,6 @@
       "data": "05/12/2026 18:04",
       "timestamp": 1796504665,
       "politico": "Renatinho Gomes"
-    },
-    {
-      "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "04/12/2026 15:53",
-      "timestamp": 1796410380,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-      "fonte": "GZH",
-      "data": "04/12/2026 13:27",
-      "timestamp": 1796401666,
-      "politico": "Laurinha"
-    },
-    {
-      "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
-      "fonte": "Instagram",
-      "data": "03/12/2026 19:35",
-      "timestamp": 1796337346,
-      "politico": "Rogério Gomes"
     }
   ],
   "mural_bairros": [
