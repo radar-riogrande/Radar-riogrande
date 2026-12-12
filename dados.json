@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "12/12/2026 às 09:07",
+  "atualizado_em": "12/12/2026 às 11:23",
   "agenda_camara": [
     {
       "data": "15/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1796944818,
-    "data_hora": "10/12/2026 20:20",
-    "politico": "Professora Denise Marques",
-    "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5"
+    "timestamp": 1796990453,
+    "data_hora": "11/12/2026 09:00",
+    "politico": "Rogério Gomes",
+    "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5"
   },
   "executivo": [
     {
@@ -152,6 +152,77 @@
     }
   ],
   "vereadores": [
+    {
+      "nome": "Paulo Rogério Mattos Gomes",
+      "nome_urna": "Rogério Gomes",
+      "partido": "CIDADANIA",
+      "cargo_mesa": "Presidente da Câmara (2026)",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "15/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 17112.4,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796990453,
+      "ultima_noticia_data": "11/12/2026",
+      "atividades": [
+        {
+          "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5",
+          "fonte": "Elizeu Pires",
+          "data": "11/12/2026 09:00",
+          "timestamp": 1796990453
+        },
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 19:56",
+          "timestamp": 1796511372
+        },
+        {
+          "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
+          "fonte": "Instagram",
+          "data": "03/12/2026 19:35",
+          "timestamp": 1796337346
+        },
+        {
+          "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/12/2026 14:57",
+          "timestamp": 1796320639
+        },
+        {
+          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
+          "fonte": "Polícia Penal",
+          "data": "22/10/2026 04:00",
+          "timestamp": 1792652400
+        }
+      ]
+    },
     {
       "nome": "Denise Rodrigues Marques",
       "nome_urna": "Professora Denise Marques",
@@ -628,77 +699,6 @@
       ]
     },
     {
-      "nome": "Paulo Rogério Mattos Gomes",
-      "nome_urna": "Rogério Gomes",
-      "partido": "CIDADANIA",
-      "cargo_mesa": "Presidente da Câmara (2026)",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 17112.4,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796511372,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 19:56",
-          "timestamp": 1796511372
-        },
-        {
-          "titulo": "Coronel Rogério Pitz recebe maior honraria de Francisco Beltrão antes de assumir comando da PM do Paraná",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0VFYlJ4ZVNlUlhCMU11TmNEQV9tV0g2aktEdksxczRqb1FaaVQyMVVHY0xzV1ZwbktMSnF1UHVoN1pQYjlSSmZ3MWE0dC1XdzhBYlRLaWhSY1RFWWk3azdPZWxnbnRLaVRna1I4U3A4ZWU4aGhJN0xqTkw0WHgwV21lZ3lNZVdSSVdDNFY1RXdBZmxqbnNOV2t0UFJMWmRaekdkbjFmX0NyWmhPbkhyczRGOHhCTm02dnpkOEFKZ1VuUQ?oc=5",
-          "fonte": "Grupo RBJ de Comunicação",
-          "data": "05/12/2026 09:39",
-          "timestamp": 1796474369
-        },
-        {
-          "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "04/12/2026 15:53",
-          "timestamp": 1796410380
-        },
-        {
-          "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
-          "fonte": "Instagram",
-          "data": "03/12/2026 19:35",
-          "timestamp": 1796337346
-        },
-        {
-          "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/12/2026 14:57",
-          "timestamp": 1796320639
-        }
-      ]
-    },
-    {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PODEMOS",
@@ -810,6 +810,13 @@
           "timestamp": 1794556800
         },
         {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
           "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
           "fonte": "CNN Brasil",
@@ -822,13 +829,6 @@
           "fonte": "Facebook",
           "data": "23/09/2026 04:00",
           "timestamp": 1790146800
-        },
-        {
-          "titulo": "Júlio Lamim 44100 - Candidato a deputado estadual do RS pelo UNIÃO | Eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2xRVExoSjVPU3lMTm52SnltbXZZMWsyMmF0X19ZWC0wWmR2N1JxSnpUWnpGdkRQWFo3WHV3Q1hzb2dNSFdfTkotT1pSSGoxRThvbWZtUTIzWGFTSVdycHJmSldvbVc4Qno0VG9yWDBXdFhtZ1Y5ZHRteW94cGJtUTlLWXJ4d2F3NktzRnA2bw?oc=5",
-          "fonte": "ND Mais",
-          "data": "11/08/2026 04:32",
-          "timestamp": 1786433575
         },
         {
           "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
@@ -1487,16 +1487,9 @@
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042769_div.jpg?quality=80&auth=45ffdcc81c001fb5d3e07fe6e93bae400a8593c036cbc157b15eeabcdc1e1ea5&width=1200&height=675&smart=true",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1779433200,
-      "ultima_noticia_data": "22/05/2026",
+      "ultima_noticia_ts": 1750230000,
+      "ultima_noticia_data": "18/06/2025",
       "atividades": [
-        {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
-          "fonte": "GZH",
-          "data": "22/05/2026 04:00",
-          "timestamp": 1779433200
-        },
         {
           "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
@@ -1551,6 +1544,14 @@
     }
   ],
   "ultimas_movimentacoes": [
+    {
+      "titulo": "Japeri-Brasília: Vereadores fazem várias viagens à capital federal sob a justificativa de “obter emendas”, mas onde estão os resultados destas idas e vindas?",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNN2Fhbk83Rnh1R21YbzZHeEwyeFVyTVZpdEZLekc4LUNoN3VEUmZ2ZWhRQjNiZ0lPUDZKWktYelhybWhTbXpRUktsSVp0bENxUnNudktpdGhWc292Q3lETkF0dmVwaXhjal9ZRWtsNUs4aThZakhjNDYydlpPc1lFMXRYT0NDa0ZKSnFZa2ZPX1hnT3FxUnl1YUxyNzMyWVY2NG4tUWRjYzFXcmV4MmlselAtazRIdVk0VjAxX0dHdDVVLWloLUUyaVFnLWk5N0FvaWR5LTNZdXItU1dDWVo2LXhfZEMtM2d2dllSM2NJM3NiQ3BuLUZ2ZWpha3JuZFRpUzFHdWJTRUFacnJyZU1McnpQeHBpZjVnRnhjU2VmVDdSYXlCcTNTeg?oc=5",
+      "fonte": "Elizeu Pires",
+      "data": "11/12/2026 09:00",
+      "timestamp": 1796990453,
+      "politico": "Rogério Gomes"
+    },
     {
       "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
@@ -1621,7 +1622,7 @@
       "fonte": "Rio Grande TEM",
       "data": "05/12/2026 19:56",
       "timestamp": 1796511372,
-      "politico": "Rogério Gomes"
+      "politico": "Laurinha"
     },
     {
       "titulo": "O Vice-Prefeito de Rio Grande, Renatinho Gomes, esteve presente na FEMDAC representando o executivo municipal. Em entrevista à nossa reportagem, Renatinho falou sobre a importância da iniciativa da Rádio Cultura para a cidade. 📹 @adryelzdradekk",
@@ -1632,20 +1633,12 @@
       "politico": "Renatinho Gomes"
     },
     {
-      "titulo": "Coronel Rogério Pitz recebe maior honraria de Francisco Beltrão antes de assumir comando da PM do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0VFYlJ4ZVNlUlhCMU11TmNEQV9tV0g2aktEdksxczRqb1FaaVQyMVVHY0xzV1ZwbktMSnF1UHVoN1pQYjlSSmZ3MWE0dC1XdzhBYlRLaWhSY1RFWWk3azdPZWxnbnRLaVRna1I4U3A4ZWU4aGhJN0xqTkw0WHgwV21lZ3lNZVdSSVdDNFY1RXdBZmxqbnNOV2t0UFJMWmRaekdkbjFmX0NyWmhPbkhyczRGOHhCTm02dnpkOEFKZ1VuUQ?oc=5",
-      "fonte": "Grupo RBJ de Comunicação",
-      "data": "05/12/2026 09:39",
-      "timestamp": 1796474369,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "04/12/2026 15:53",
-      "timestamp": 1796410380,
-      "politico": "Rogério Gomes"
+      "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
+      "fonte": "GZH",
+      "data": "04/12/2026 13:27",
+      "timestamp": 1796401666,
+      "politico": "Laurinha"
     }
   ],
   "mural_bairros": [
