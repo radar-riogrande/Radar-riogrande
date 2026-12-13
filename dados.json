@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "13/12/2026 às 18:57",
+  "atualizado_em": "13/12/2026 às 20:04",
   "agenda_camara": [
     {
       "data": "15/DEZ/2026",
@@ -68,13 +68,6 @@
           "timestamp": 1786604400
         },
         {
-          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
-          "fonte": "GZH",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        },
-        {
           "titulo": "🎙️ Diálogo sobre o futuro da nossa região.\n\nA prefeita do Rio Grande, Darlene Pereira, participou ao lado dos prefeitos de Pelotas e de São Lourenço do Sul, do Painel Liderança em Foco, promovido pela Rádio Cultura Zona Sul, com o tema \"As oportunidades da Bacia Pelotas: compreendendo o impacto nos municípios da Região Sul\".\n\nO encontro reuniu lideranças para debater o potencial da Bacia Pelotas e as oportunidades que a sua exploração poderá trazer para o desenvolvimento regional, com geração de empregos, fortalecimento da economia do mar, qualificação da mão de obra e compromisso com a sustentabilidade.\n\n🤝 Um diálogo importante para construir, desde agora, o futuro da nossa região.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra a participação da prefeita Darlene Pereira no Painel Liderança em Foco. Também aparecem os prefeitos de Pelotas e de São Lourenço do Sul, além de imagens do debate, do público presente e dos participantes no palco, discutindo",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORjlNVmFOWHk3azN4T0VhLWlpNXowWUtTc253QU9MekhNZTl6Vk5vQ1hSZXJXU0dqdUlrZDZTWGZ1elJ3RDVpbGNWT2t4d19wQUI0OGZMTldON180aDhzVEhnWFkwd3VsQVRVMVlPblV2QUt0cTBsSWVqbngzbDBGeTQ2V1BSMFk4T2drQllmV1dSSGJZa1E4bEhScWtzdzN0MFZNcnNZdWVIWll2X1FKc1p2WTl6NHFwb0hlakZWZXR5LTB6YzJ2Z3laeU5WWHVxR05ra0lrWHZicFcxQkVnNjNkX1V4b3VEb1ZTbElVZUREX2c?oc=5",
           "fonte": "Facebook",
@@ -87,6 +80,13 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
+        },
+        {
+          "titulo": "Rio Grande faz história: Darlene Pereira, primeira prefeita da cidade, assume a Prefeitura em transmissão de cargo no Paço Municipal",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeG1LRE9FR1RNMk1IUGw2aXBxMVliQ3NPek9jS0wxTk43c0ViSFBkU21aUlJCWjJsLXE4X09NbjhucTJZQ0dwSmltUUtvZkZXamVZbnJSWjR4cTBmY3Q0UVVEbGtHcUREOEZManBCLVk5SDRldlBaRThRelhWbXBqd1AxcS0tdWszeHJDWW9tYlhaZ2RBXzJZNEdvNFdkY1VRNjVWdGtkLVctY1ZIUTR1cmI1bnRKRHpiVk1wNUdKU0VkX0JZSjJDVURHbzBPWEs5WENkcVJ3cUdGOUNMLVkwbkh2aTh6UHhLYXQtTldIUmZHTFNCV19fOEpRX3FJdjVlcmFvdlhuakFaOUtiaDdWUjJFa2wySGRpTU5RRVJjTnBSQll0T3NFeGJxY2FScDQ?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "01/01/2025 05:00",
+          "timestamp": 1735718400
         }
       ]
     },
@@ -485,18 +485,18 @@
           "timestamp": 1795593600
         },
         {
+          "titulo": "Eleições em Rio Grande (RS): veja a apuração do 1º turno",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUkyUVJ6eDRwQTdob1gyQVRPUmEwM2JJcXdNVWJTMlhOSW15dTRDLXlOZnhfd0FpNFRRWDRmM05XdjZaNlA2XzBvUWtodmtvT0FiSVplMUE5aDg1T2hWVWNGVW1zbXBpaW9vMTVnLWpfSm5WN2tQWHBNbzlQMWVFejFrWGhJRGdFR1VIc1RwMGtsb0hISE1Ja0JlUG1XbjVGOHE2Z05LbmhCU1pCSUlyU0xmM20wQkZpSUFLc0I4b0hZR0XSAdIBQVVfeXFMUFJZbjhqYWhjWTNzakZ1aXQwcGtuNFBrYTBYLVBPMEFzdFluemZXYm5yVy1xdjJDQ2lsSlkzcDNNSTJlSFE5UFA1dnlSZ2tqZTM3MFZ2QmJJZUprWkZqaFNGT3NHNC04a3huN3hhZFFUeUFsRWh0bFB2ZFlTd3VYRF9uenJ5UUpJbDRNUVloY21rMkVFNExTSnNVQ2p3MUllQWl1UF9MWGtnMnNfc3VCVkY4T0FLSmRzdmtMSHJhMTAxOVVPd2Zra25RaXNjaUx2RkN3?oc=5",
+          "fonte": "O GLOBO",
+          "data": "05/10/2026 04:00",
+          "timestamp": 1791183600
+        },
+        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
-        },
-        {
-          "titulo": "Salomão Moraes 20777 - Candidato a deputado estadual do RS pelo PODE | Eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTWJLQkxVSVlwLWRiMGJWclJqQWVQc1JMOG0teHZUMVdNbFV6VVd2UFZMaGhEVnd3UE1jLU85bllUR0FxeHNHVWY4THZqRUNGNUY5NU5ENlpUa09NenlCb3dsN0JubWJ4cmdnYTJocDZ2b0VJYnN3bGEydk9LRmhMODJEQ2JZWl83TEhJMmlDZWJRRlU?oc=5",
-          "fonte": "ND Mais",
-          "data": "28/08/2026 01:03",
-          "timestamp": 1787889814
         },
         {
           "titulo": "Salomão Moraes — dep. estadual RS 2026",
@@ -556,6 +556,13 @@
           "timestamp": 1793692800
         },
         {
+          "titulo": "Em novembro, Emicida faz show gratuito no Museu do Hip Hop em Porto Alegre",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1plYjdLWG1OQ3pFTVk4OFA5enhHZERpYnp3Y1RacVRITTQxRW5qQXdGLTRzNmJJeTdfeHg4T0VmbUNQRzlMQ1J1Ymd2RVg2OUdKYVE5bXhCZ2lKeS1CWkpqWjBQOEk0dU1icEJfOUxkQ0Z4VXhRWlZZdElxc2JVNWsxY2JUeGJhMXFudjM5TXdTVnZzaUVuNXZhb240RmRoZHVTTWtZZVBUYUtRRnRJ0gG-AUFVX3lxTE0waXFJQUY3LTlLREVmQmNDSWhJaEJnNGQ1aVFIRksxZXA4ak5VaXBxaVZ1bm9oT2o3ZXJ6QUtsV2hfMGl3dWluTVBTaGJXN2VfUUZhOFJwVWxpNHBHYzBCY0RMNnlPRFBsNnk5OTVuX3RqdE5BTm5tZTBIZXQ1TkVqblVpSDNReUJfRlJTdF9QZDQwSlNWMmFZSE9yOVlUdTlQY2pFNDRQdk9tOXllUFo1dWxuSFFGVEUxU1R1cnc?oc=5",
+          "fonte": "G1",
+          "data": "01/11/2026 04:00",
+          "timestamp": 1793516400
+        },
+        {
           "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
           "fonte": "www.abcmais.com",
@@ -568,13 +575,6 @@
           "fonte": "G1",
           "data": "01/09/2026 04:00",
           "timestamp": 1788246000
-        },
-        {
-          "titulo": "Luka Doncic vai jogar os playoffs entre Lakers e Thunder?",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEpoU211V00tTjR5dEtaTEdtdlhwTkxtUEc1c3N0bXRkbkk0VkhwOFphNGdzLVU2ZGJSVWZwMFRadGpjMzlvLUVxNGpXSlo5eUFfdHBiN1Yzcm1XWEhwUEpORFdJYTRsNnFVUU9xMlg0WEozOTdsUnpyZVhrbzFxY2N4N3NFYnRhWENtSGNYb3hNV3M?oc=5",
-          "fonte": "365Scores",
-          "data": "10/05/2026 04:00",
-          "timestamp": 1778396400
         }
       ]
     },
@@ -895,6 +895,13 @@
           "timestamp": 1790665200
         },
         {
+          "titulo": "🗳️ 𝗘𝗟𝗘𝗜𝗖̧𝗢̃𝗘𝗦 𝟮𝟬𝟮𝟲: 𝗣𝗦𝗗𝗕 𝗔𝗣𝗥𝗘𝗦𝗘𝗡𝗧𝗔 𝗖𝗔𝗡𝗗𝗜𝗗𝗔𝗧𝗨𝗥𝗔𝗦 𝗔 𝗗𝗘𝗣𝗨𝗧𝗔𝗗𝗢 𝗙𝗘𝗗𝗘𝗥𝗔𝗟 𝗡𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗗𝗢 𝗦𝗨𝗟 A Folha do Nordeste apresenta informações sobre as candidaturas do Partido da Social Democracia Brasileira (PSDB) à Câmara",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mdkJTb0h4TnZkdUt6WTBDNGhFRHA1MGlDSkp2aXAya2VNS1RFRFdOaU1hN1BWako5LTdsMFpRYXFXczlPVnBkZk1tNHBYWlJuSGc?oc=5",
+          "fonte": "Instagram",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
           "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
           "fonte": "Rio Grande TEM",
@@ -907,13 +914,6 @@
           "fonte": "GZH",
           "data": "22/12/2025 05:00",
           "timestamp": 1766390400
-        },
-        {
-          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
-          "fonte": "Instagram",
-          "data": "08/07/2025 04:00",
-          "timestamp": 1751958000
         }
       ]
     },
@@ -959,6 +959,13 @@
           "timestamp": 1793257200
         },
         {
+          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
+          "fonte": "Instagram",
+          "data": "14/10/2026 04:00",
+          "timestamp": 1791961200
+        },
+        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
@@ -971,13 +978,6 @@
           "fonte": "GZH",
           "data": "16/08/2026 12:54",
           "timestamp": 1786895664
-        },
-        {
-          "titulo": "Trabalhando pelo Rio Grande do Sul. A força de uma região nasce da dedicação de quem conhece a sua realidade de perto. 🤝 Você sabia que o nosso pré-candidato ao Senado, Renato Jaguarão, tem uma história profunda de trabalho pelas nossas divisas",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85ODhBeG9lajN3RjY2blV4Nk9BTDFtTWoxYWVWR0NpSHR6Vkx6bkNOZ3YwUUd6bHNGZ3lZTkFrc2F0N3NjU0R4XzhHbU1JcnJEYlE?oc=5",
-          "fonte": "Instagram",
-          "data": "19/06/2026 04:00",
-          "timestamp": 1781852400
         },
         {
           "titulo": "André Folhados assume cadeira na Câmara Municipal do Rio Grande\n\nSuplente de Nilton Machado, afastado por motivos de saúde, tomou posse como vereador nesta terça-feira, 17\n\nhttps://www.olitoraneo.com.br/noticia/25788/",
@@ -1279,11 +1279,11 @@
           "timestamp": 1792479600
         },
         {
-          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/10/2026 04:00",
-          "timestamp": 1791010800
+          "titulo": "📣 Patrocinadores - Baixos Rio Grande ✨",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTBLVmU3cWJiQmlzN2JHNW1ObXc4Um9OMzQ4d2xhMTRPLWFJdFZPaTBLWVZvRDZ6bUJ2ekJZTnN2aGF2Yng5X0J4enh3dVZUdlNIN085SGl3QW9SRXVRa0NWX2xIajNJVE9iWklRTk92aUdsQWhoY2FZR3lyMHBfdTczQlBwZ2ZjYXpheHB6bEdsdEFCa2gtLVJhRUZ2QQ?oc=5",
+          "fonte": "Facebook",
+          "data": "06/04/2026 04:00",
+          "timestamp": 1775458800
         },
         {
           "titulo": "CPI do Caso Joca convoca profissionais de saúde, secretária de saúde e os pais do menino",
