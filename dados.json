@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "13/12/2026 às 08:13",
+  "atualizado_em": "13/12/2026 às 10:07",
   "agenda_camara": [
     {
       "data": "15/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1796944818,
-    "data_hora": "10/12/2026 20:20",
+    "timestamp": 1796946615,
+    "data_hora": "10/12/2026 20:50",
     "politico": "Professora Denise Marques",
-    "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5"
+    "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5"
   },
   "executivo": [
     {
@@ -183,9 +183,16 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796944818,
+      "ultima_noticia_ts": 1796946615,
       "ultima_noticia_data": "10/12/2026",
       "atividades": [
+        {
+          "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/12/2026 20:50",
+          "timestamp": 1796946615
+        },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
@@ -199,13 +206,6 @@
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "16/11/2026 05:00",
           "timestamp": 1794816000
-        },
-        {
-          "titulo": "⚠️ ATENÇÃO ASSOCIADOS(AS) ⚠️",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGY3aWZETTI4VTh6N2E5WjVTckUydHIzMVlzQzF5eEc3VmdyeFdzS09kV0d1Q0ZlSHdPTTBxdnE3LXNwemlZbXZoR3NtbUlMRURnWTdydEVKYUhvcDYwZHc2SmVJVXl3RE9nLWlKZEM5Y1JLVDljOTB6V3F5M25qNjluX19ITXhLS2VYN3IxN1IydzlrMEpPM3BwU3E2dw?oc=5",
-          "fonte": "Facebook",
-          "data": "26/08/2026 04:00",
-          "timestamp": 1787727600
         },
         {
           "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
@@ -295,77 +295,6 @@
       ]
     },
     {
-      "nome": "Laura Tais Machado Fagundes",
-      "nome_urna": "Laurinha",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796658369,
-      "ultima_noticia_data": "07/12/2026",
-      "atividades": [
-        {
-          "titulo": "Estampa do rio grande . BANDA DOCE ENCANTO · Valsa dos Namorados. Valsa de formatura com a Laurinha te amo #fyyyy #for #gaucho #valsa #formatura",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzJpTmdEWXhmSGtqeFAtRmlDSUh3MjZ4VThjbTZmenBxVWx0MVJtdW9uZFQwUHQ0Y05KWUtxNjd0RDBieGFFbExGdGxaVGdJQW9fWU84SFYtRHdlazNmcGplS2g0Rjk1MDYxQ0pzRUZzcGFBbVVNVHdkWFhLRVJ1ZGt5LWo0YWpMR1F5dG14ZWtNOUNqckJpclFUTVR0RTBkbGdGV1VqODJGXzI2NnRGZ2NMZWN4LTVycXFmQmZ0LV9jTkxxeTRUaG5tWXlkVWFsRVBqOA?oc=5",
-          "fonte": "Facebook",
-          "data": "07/12/2026 12:46",
-          "timestamp": 1796658369
-        },
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 19:56",
-          "timestamp": 1796511372
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 13:27",
-          "timestamp": 1796401666
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
-        },
-        {
-          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
-          "fonte": "Correio Braziliense",
-          "data": "20/07/2026 04:00",
-          "timestamp": 1784530800
-        }
-      ]
-    },
-    {
       "nome": "Paulo Rogério Mattos Gomes",
       "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
@@ -407,13 +336,6 @@
           "timestamp": 1796511372
         },
         {
-          "titulo": "Coronel Rogério Pitz recebe maior honraria de Francisco Beltrão antes de assumir comando da PM do Paraná",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0VFYlJ4ZVNlUlhCMU11TmNEQV9tV0g2aktEdksxczRqb1FaaVQyMVVHY0xzV1ZwbktMSnF1UHVoN1pQYjlSSmZ3MWE0dC1XdzhBYlRLaWhSY1RFWWk3azdPZWxnbnRLaVRna1I4U3A4ZWU4aGhJN0xqTkw0WHgwV21lZ3lNZVdSSVdDNFY1RXdBZmxqbnNOV2t0UFJMWmRaekdkbjFmX0NyWmhPbkhyczRGOHhCTm02dnpkOEFKZ1VuUQ?oc=5",
-          "fonte": "Grupo RBJ de Comunicação",
-          "data": "05/12/2026 09:39",
-          "timestamp": 1796474369
-        },
-        {
           "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
           "fonte": "O Litorâneo",
@@ -421,18 +343,96 @@
           "timestamp": 1796410380
         },
         {
-          "titulo": "🚸🏫 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗕𝗨𝗦𝗖𝗔 𝗚𝗔𝗥𝗔𝗡𝗧𝗜𝗥 𝗔𝗣𝗢𝗜𝗢 𝗣𝗘𝗥𝗠𝗔𝗡𝗘𝗡𝗧𝗘 𝗔𝗢 𝗣𝗥𝗢𝗘𝗥𝗗! 👮‍♂️🤝 A Prefeitura do Rio Grande trabalha para assegurar a continuidade das ações do Programa Educacional de Resistência às Drogas e à Violência (Proerd), desenvolvi",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yckhXQnU0dzBEMmo4cks5c3MtYmN4WllDTmRVREhCZDVlY3ZOTVFoblJxWkdnZmY2cG5OSy13OEhLODYzbnc0azlTVUpDWG9VWmc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/12/2026 19:54",
-          "timestamp": 1796338492
-        },
-        {
           "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
           "fonte": "Instagram",
           "data": "03/12/2026 19:35",
           "timestamp": 1796337346
+        },
+        {
+          "titulo": "A técnica de enfermagem Paula Piva, que há 20 anos dedica sua trajetória ao cuidado dos pacientes da Santa Casa do Rio Grande, recebeu um Voto de Louvor na Câmara Municipal do Rio Grande, concedido pelo vereador Rogério Gomes. A história do Si",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VRE41ZDI1S1NhZU9sQnN2QVNoOGl5UVVFemlIWXdURlI3X3VuNVdtV0Utc0syVGxyU1pNWFB3b0VVaWZPX0NMdi1TbVd5eVVoZHc?oc=5",
+          "fonte": "Instagram",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
+          "fonte": "Polícia Penal",
+          "data": "22/10/2026 04:00",
+          "timestamp": 1792652400
+        }
+      ]
+    },
+    {
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Profilurb",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "15/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796511372,
+      "ultima_noticia_data": "05/12/2026",
+      "atividades": [
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 19:56",
+          "timestamp": 1796511372
+        },
+        {
+          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
+          "fonte": "GZH",
+          "data": "04/12/2026 13:27",
+          "timestamp": 1796401666
+        },
+        {
+          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
+          "fonte": "BBC",
+          "data": "18/08/2026 04:00",
+          "timestamp": 1787036400
+        },
+        {
+          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
+          "fonte": "Correio Braziliense",
+          "data": "20/07/2026 04:00",
+          "timestamp": 1784530800
+        },
+        {
+          "titulo": "A influenciadora digital Laurinha Fernandes, residente em Caicó, no Seridó potiguar, alcançou o primeiro lugar no ranking das 20 personalidades brasileiras com maior média de engajamento no Instagram durante a semana de 30 de abril a 7 de maio. De ac",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTlBobThCUDRrMWFLa0NQSTllSmtVdFhtbk9tSE1qZ0RhVmllaHA1S3hXaWMtd21weFFFSWJSakVpVUNFODdvb19MalBVLXVlUUE?oc=5",
+          "fonte": "Instagram",
+          "data": "12/05/2026 04:00",
+          "timestamp": 1778569200
         }
       ]
     },
@@ -478,6 +478,13 @@
           "timestamp": 1795626858
         },
         {
+          "titulo": "Com a proximidade das festas de final de ano e com o aumento da movimentação no Calçadão e nas demais ruas do centro da cidade, o 6º Batalhão de Polícia Militar (BPM) lançou, na manhã desta quarta-feira (25), mais uma edição da Operação Papai No",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdlJSWlhZVkdveXZ6YjVvM09FZm5vSS1KdmRCc3E2VXJXUzFlblpPOUl1Tlc0Rkt3TkNuSFliUTFPV3d2Qzh2MFVMWFE2ajhVd0E?oc=5",
+          "fonte": "Instagram",
+          "data": "25/11/2026 05:00",
+          "timestamp": 1795593600
+        },
+        {
           "titulo": "Eleições em Rio Grande (RS): veja a apuração do 1º turno",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUkyUVJ6eDRwQTdob1gyQVRPUmEwM2JJcXdNVWJTMlhOSW15dTRDLXlOZnhfd0FpNFRRWDRmM05XdjZaNlA2XzBvUWtodmtvT0FiSVplMUE5aDg1T2hWVWNGVW1zbXBpaW9vMTVnLWpfSm5WN2tQWHBNbzlQMWVFejFrWGhJRGdFR1VIc1RwMGtsb0hISE1Ja0JlUG1XbjVGOHE2Z05LbmhCU1pCSUlyU0xmM20wQkZpSUFLc0I4b0hZR0XSAdIBQVVfeXFMUFJZbjhqYWhjWTNzakZ1aXQwcGtuNFBrYTBYLVBPMEFzdFluemZXYm5yVy1xdjJDQ2lsSlkzcDNNSTJlSFE5UFA1dnlSZ2tqZTM3MFZ2QmJJZUprWkZqaFNGT3NHNC04a3huN3hhZFFUeUFsRWh0bFB2ZFlTd3VYRF9uenJ5UUpJbDRNUVloY21rMkVFNExTSnNVQ2p3MUllQWl1UF9MWGtnMnNfc3VCVkY4T0FLSmRzdmtMSHJhMTAxOVVPd2Zra25RaXNjaUx2RkN3?oc=5",
           "fonte": "O GLOBO",
@@ -497,13 +504,6 @@
           "fonte": "www.plural.jor.br",
           "data": "04/08/2026 04:00",
           "timestamp": 1785826800
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
         }
       ]
     },
@@ -1221,11 +1221,11 @@
           "timestamp": 1783753200
         },
         {
-          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
+          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
+          "fonte": "GZH",
+          "data": "09/07/2026 04:00",
+          "timestamp": 1783580400
         },
         {
           "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
@@ -1545,6 +1545,14 @@
   ],
   "ultimas_movimentacoes": [
     {
+      "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+      "fonte": "Instagram",
+      "data": "10/12/2026 20:50",
+      "timestamp": 1796946615,
+      "politico": "Professora Denise Marques"
+    },
+    {
       "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
       "fonte": "Prefeitura Municipal de Rio Grande",
@@ -1569,14 +1577,6 @@
       "politico": "Renatinho Gomes"
     },
     {
-      "titulo": "Estampa do rio grande . BANDA DOCE ENCANTO · Valsa dos Namorados. Valsa de formatura com a Laurinha te amo #fyyyy #for #gaucho #valsa #formatura",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNXzJpTmdEWXhmSGtqeFAtRmlDSUh3MjZ4VThjbTZmenBxVWx0MVJtdW9uZFQwUHQ0Y05KWUtxNjd0RDBieGFFbExGdGxaVGdJQW9fWU84SFYtRHdlazNmcGplS2g0Rjk1MDYxQ0pzRUZzcGFBbVVNVHdkWFhLRVJ1ZGt5LWo0YWpMR1F5dG14ZWtNOUNqckJpclFUTVR0RTBkbGdGV1VqODJGXzI2NnRGZ2NMZWN4LTVycXFmQmZ0LV9jTkxxeTRUaG5tWXlkVWFsRVBqOA?oc=5",
-      "fonte": "Facebook",
-      "data": "07/12/2026 12:46",
-      "timestamp": 1796658369,
-      "politico": "Laurinha"
-    },
-    {
       "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
       "fonte": "Rio Grande TEM",
@@ -1591,14 +1591,6 @@
       "data": "05/12/2026 18:04",
       "timestamp": 1796504665,
       "politico": "Renatinho Gomes"
-    },
-    {
-      "titulo": "Coronel Rogério Pitz recebe maior honraria de Francisco Beltrão antes de assumir comando da PM do Paraná",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0VFYlJ4ZVNlUlhCMU11TmNEQV9tV0g2aktEdksxczRqb1FaaVQyMVVHY0xzV1ZwbktMSnF1UHVoN1pQYjlSSmZ3MWE0dC1XdzhBYlRLaWhSY1RFWWk3azdPZWxnbnRLaVRna1I4U3A4ZWU4aGhJN0xqTkw0WHgwV21lZ3lNZVdSSVdDNFY1RXdBZmxqbnNOV2t0UFJMWmRaekdkbjFmX0NyWmhPbkhyczRGOHhCTm02dnpkOEFKZ1VuUQ?oc=5",
-      "fonte": "Grupo RBJ de Comunicação",
-      "data": "05/12/2026 09:39",
-      "timestamp": 1796474369,
-      "politico": "Rogério Gomes"
     },
     {
       "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
@@ -1617,14 +1609,6 @@
       "politico": "Laurinha"
     },
     {
-      "titulo": "🚸🏫 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗕𝗨𝗦𝗖𝗔 𝗚𝗔𝗥𝗔𝗡𝗧𝗜𝗥 𝗔𝗣𝗢𝗜𝗢 𝗣𝗘𝗥𝗠𝗔𝗡𝗘𝗡𝗧𝗘 𝗔𝗢 𝗣𝗥𝗢𝗘𝗥𝗗! 👮‍♂️🤝 A Prefeitura do Rio Grande trabalha para assegurar a continuidade das ações do Programa Educacional de Resistência às Drogas e à Violência (Proerd), desenvolvi",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yckhXQnU0dzBEMmo4cks5c3MtYmN4WllDTmRVREhCZDVlY3ZOTVFoblJxWkdnZmY2cG5OSy13OEhLODYzbnc0azlTVUpDWG9VWmc?oc=5",
-      "fonte": "Instagram",
-      "data": "03/12/2026 19:54",
-      "timestamp": 1796338492,
-      "politico": "Rogério Gomes"
-    },
-    {
       "titulo": "🏛️ 𝗗𝗘𝗦𝗖𝗢𝗡𝗚𝗘𝗟𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟: 𝗣𝗔𝗚𝗔𝗠𝗘𝗡𝗧𝗢 𝗗𝗘 𝗥𝗘𝗧𝗥𝗢𝗔𝗧𝗜𝗩𝗢𝗦 𝗘́ 𝗗𝗘𝗕𝗔𝗧𝗜𝗗𝗢 𝗖𝗢𝗠 𝗦𝗜𝗡𝗗𝗜𝗖𝗔𝗧𝗢𝗦 𝗘𝗠 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 O prefeito em exercício de Rio Grande, vereador Rogério Gomes (Cidadania), reuniu-se com representantes dos sindicatos",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14MmVId0xvbDZSR2QtRzFoTXg3d0lreXl2RHVZelYzRW1zcjI5WDlmQVMzY19NRTJ0RjdxWi1MMlNhUmttdElTSHlyNFBCN09lMlE?oc=5",
       "fonte": "Instagram",
@@ -1639,6 +1623,22 @@
       "data": "03/12/2026 15:50",
       "timestamp": 1796323814,
       "politico": "Fabinho"
+    },
+    {
+      "titulo": "🎓 Educação e prevenção: Proerd forma 1.450 estudantes em Rio Grande!\n\nO prefeito do Rio Grande em exercício, Renatinho Gomes, participou da cerimônia de formatura do Programa Educacional de Resistência às Drogas e à Violência (Proerd), realizada na segunda-feira (30) no Cidec-Sul da FURG. A edição do segundo semestre de 2026 reuniu 1.450 estudantes de 34 escolas das redes municipal, estadual e particular.\n\nDesenvolvido pela Brigada Militar, o programa leva às escolas orientações sobre prevenção às drogas e à violência, incentivando crianças e adolescentes a fazerem escolhas responsáveis e a desenvolverem valores como respeito e cidadania. O Proerd também recebe o apoio da Secretaria de Município da Educação (SMEd).\n\nA participação da Prefeitura em momentos como esse reconhece a importância do trabalho conjunto entre as instituições de ensino, as famílias e as forças de segurança na formação das novas gerações.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo m",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYVp0a3ZXUkxvVUpDdUstVURaNHZyR2dINGtSeFN1bnJzcFNOOEhkMERFdTJhd1hSMkRQcl80T3UwZjJIdkdnUUVrelNqby1UUkJwbzFiS1ZxcnBmdXpuVUdkeWpNTGg5aVdNNGxOaE5JMzBkSnBBNUNWSUZSOTRqR3dRWVh5X0l5R0c1UEQydzBhTVlMNnBIYVF6aTlYVHJ2UGVrb0hOV2xNam1FTVlNR19iOTF0T2NzdVpUTDJpNnMwRkVVdTBJRmEyVDFCQjVtdkFtS2M5QWpyQUZTYktkMkxvT0prVmVZUHFNQzBKRE1pcFItdUNzR0NacXB5T1FS?oc=5",
+      "fonte": "Facebook",
+      "data": "02/12/2026 22:29",
+      "timestamp": 1796261387,
+      "politico": "Renatinho Gomes"
+    },
+    {
+      "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
+      "fonte": "Instagram",
+      "data": "25/11/2026 14:14",
+      "timestamp": 1795626858,
+      "politico": "Salomão Moraes"
     }
   ],
   "mural_bairros": [
