@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "14/12/2026 às 00:32",
+  "atualizado_em": "14/12/2026 às 02:43",
   "agenda_camara": [
     {
       "data": "15/DEZ/2026",
@@ -68,6 +68,13 @@
           "timestamp": 1786604400
         },
         {
+          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
+          "fonte": "GZH",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
+        },
+        {
           "titulo": "🎙️ Diálogo sobre o futuro da nossa região.\n\nA prefeita do Rio Grande, Darlene Pereira, participou ao lado dos prefeitos de Pelotas e de São Lourenço do Sul, do Painel Liderança em Foco, promovido pela Rádio Cultura Zona Sul, com o tema \"As oportunidades da Bacia Pelotas: compreendendo o impacto nos municípios da Região Sul\".\n\nO encontro reuniu lideranças para debater o potencial da Bacia Pelotas e as oportunidades que a sua exploração poderá trazer para o desenvolvimento regional, com geração de empregos, fortalecimento da economia do mar, qualificação da mão de obra e compromisso com a sustentabilidade.\n\n🤝 Um diálogo importante para construir, desde agora, o futuro da nossa região.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra a participação da prefeita Darlene Pereira no Painel Liderança em Foco. Também aparecem os prefeitos de Pelotas e de São Lourenço do Sul, além de imagens do debate, do público presente e dos participantes no palco, discutindo",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORjlNVmFOWHk3azN4T0VhLWlpNXowWUtTc253QU9MekhNZTl6Vk5vQ1hSZXJXU0dqdUlrZDZTWGZ1elJ3RDVpbGNWT2t4d19wQUI0OGZMTldON180aDhzVEhnWFkwd3VsQVRVMVlPblV2QUt0cTBsSWVqbngzbDBGeTQ2V1BSMFk4T2drQllmV1dSSGJZa1E4bEhScWtzdzN0MFZNcnNZdWVIWll2X1FKc1p2WTl6NHFwb0hlakZWZXR5LTB6YzJ2Z3laeU5WWHVxR05ra0lrWHZicFcxQkVnNjNkX1V4b3VEb1ZTbElVZUREX2c?oc=5",
           "fonte": "Facebook",
@@ -80,13 +87,6 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
-        },
-        {
-          "titulo": "Rio Grande faz história: Darlene Pereira, primeira prefeita da cidade, assume a Prefeitura em transmissão de cargo no Paço Municipal",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeG1LRE9FR1RNMk1IUGw2aXBxMVliQ3NPek9jS0wxTk43c0ViSFBkU21aUlJCWjJsLXE4X09NbjhucTJZQ0dwSmltUUtvZkZXamVZbnJSWjR4cTBmY3Q0UVVEbGtHcUREOEZManBCLVk5SDRldlBaRThRelhWbXBqd1AxcS0tdWszeHJDWW9tYlhaZ2RBXzJZNEdvNFdkY1VRNjVWdGtkLVctY1ZIUTR1cmI1bnRKRHpiVk1wNUdKU0VkX0JZSjJDVURHbzBPWEs5WENkcVJ3cUdGOUNMLVkwbkh2aTh6UHhLYXQtTldIUmZHTFNCV19fOEpRX3FJdjVlcmFvdlhuakFaOUtiaDdWUjJFa2wySGRpTU5RRVJjTnBSQll0T3NFeGJxY2FScDQ?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "01/01/2025 05:00",
-          "timestamp": 1735718400
         }
       ]
     },
@@ -194,32 +194,11 @@
           "timestamp": 1796946615
         },
         {
-          "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "10/12/2026 20:20",
-          "timestamp": 1796944818
-        },
-        {
-          "titulo": "Semana dos Estomizados começa com anúncio de mutirão de exames",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2h1NVZ2d1Q2OHprTEtfd0thbHl5bmEtWnFRQzNWZThpdU5BNGlYTFhkd2ZNTktsRWJLX29WRE9YS1BTNnJadVo0Vm8zX2hQUEZQYzNLRksxeVlGb3RRbTE0ajEwbC16d0VXeHByaW5KYkZVbGNIaEFBSWNVQ3RHamZHem1zdlljUUhtRnlKdzA4b3Zwa2did3pIV05WanZBc1BFTHNRcldhYmpyU2Uwdm8tZUtzUFFVTXpuZm1SeGlWZXNNYkwyTEVB?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "23/11/2026 05:00",
-          "timestamp": 1795420800
-        },
-        {
           "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm53dkQ5clRhalVjUUdHNXpCYll0dGxuSFRXenVZdzJabTJWRWF2R3lSOGVmU096RGFVZV9ycl9oWWtKSXB0UjY0TGktOUJkdHdSbXJuNkFDQnM5dmI0TUZ2RnQxLVlqQ0VMY2loUGNvSDRsNlM1QnFmSmxBMW54Q0xKRk42b0gwZFRFS0Q3M2tvcU5jNGh3UXEtTTJrN29DX1lCZ1pqZUFkVk5UaWNuUml3SnF3bjh6Q3NhN3Zma2xLbnNseUlVMk9XR0xTc3d2RWRVWjRCTEstVGRhT2pnRzFGaWM?oc=5",
           "fonte": "Facebook",
           "data": "24/10/2025 04:00",
           "timestamp": 1761289200
-        },
-        {
-          "titulo": "Vereadora Professora Denise é nomeada líder do governo na Câmara Municipal de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSUZ0b25tZVNwT3N2Rkh1NFE2S3NONG92MU1VakNRWEo4TTNUM1BsZVdDNGV3bWhzTVEwWXZ5TEI4TVRqUmN4WHhMcThlUGxldXJQVGQ5Ni1FZEdxWmJMbU9XS3NxTnZUc3JoZFg0V0xlM2NrSERSMDdqcHBjYy1idnB0NWVYc3hmMHZDU1RzdTNHdkJyamQ3bktRaVBYaXBvRkZYc1h4RlktUzl5aVh4cWtzUjBOOVRmMTd1V0RVdGdLUW9TaVJkZTJWbnJjMEY0Sno0eG1Vdw?oc=5",
-          "fonte": "Jornal Tradição Regional",
-          "data": "25/06/2025 04:00",
-          "timestamp": 1750834800
         }
       ]
     },
@@ -350,11 +329,11 @@
           "timestamp": 1796337346
         },
         {
-          "titulo": "A técnica de enfermagem Paula Piva, que há 20 anos dedica sua trajetória ao cuidado dos pacientes da Santa Casa do Rio Grande, recebeu um Voto de Louvor na Câmara Municipal do Rio Grande, concedido pelo vereador Rogério Gomes. A história do Si",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VRE41ZDI1S1NhZU9sQnN2QVNoOGl5UVVFemlIWXdURlI3X3VuNVdtV0Utc0syVGxyU1pNWFB3b0VVaWZPX0NMdi1TbVd5eVVoZHc?oc=5",
+          "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
           "fonte": "Instagram",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
+          "data": "03/12/2026 14:57",
+          "timestamp": 1796320639
         },
         {
           "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
@@ -831,11 +810,11 @@
           "timestamp": 1792306800
         },
         {
-          "titulo": "Quem é Juquinha, candidato a deputado federal do RS pelo PSB",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdWJxaERhdlBJQ0ozU0xZblRYRzA1UjBoRUNSRF9sOVY3WVJmSlJ4YUxud1BLMXhwMEVYRTh5XzYtdDFnYmdHODhKZVlzRjEtNF9heWlsekVTVVZjSUg5bzdEY2xqUEdxS0hIYU53NkJBVlFBU3pwYTdkVjdYczU1Y2JVSUpFTFBuME5yOThlMTBFRHVOSW15Mjd1QzNhWFhiZ3hDcDNvaWQwX0xpQ2ZZSmw4Nno0SzAwVlVyRTdxMURocjB0U3lmSlBUUHBjazgtTGhBNUtDY09XZU1wQ3JFcTFkdFZ5eUNuNXdOdDFtNWlZQlgyMm5iUEFYY2FpaHJG?oc=5",
-          "fonte": "força do vale",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
+          "titulo": "Dentre os mais votados em Rio Grande, apenas um foi eleito",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNFNEOWlkcTJHMDRRV0x4SWZXWjgwWVhUNlJUcFNRY2EzbHQ4bzZtc2lhWmo0N2pJMHg3TzdiTklGaGVBenZrUXJwLXJfWU95VnVYeXBRZVdNZGZxdjlnRDVjN3M4TkVWZHlXT29rUXdkUFF0aGFQSWVuekRvVlhHMWVGWThBNEotTE5hNTlSbk9LX2s4RmVINm1iRlVtYnBZOXRlT2FITXNkdUdibVk3Um41WEVnTG5sV3ZJTm1tSkNEVzdfNXJfaHllcw?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "05/10/2026 04:00",
+          "timestamp": 1791183600
         },
         {
           "titulo": "Quem é Juquinha, candidato a deputado federal pelo Rio Grande do Sul nas eleições de 2026",
@@ -1214,11 +1193,11 @@
           "timestamp": 1783753200
         },
         {
-          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
+          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
+          "fonte": "GZH",
+          "data": "09/07/2026 04:00",
+          "timestamp": 1783580400
         },
         {
           "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
@@ -1279,18 +1258,18 @@
           "timestamp": 1792479600
         },
         {
+          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
+        },
+        {
           "titulo": "CPI do Caso Joca convoca profissionais de saúde, secretária de saúde e os pais do menino",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdjBSS0M2bTdibGx0R29XVkhsWTAzLW4tMVJRSjBjZWtHbzVhN1NvZFh1NGV5RjZCT1BTZHFhYTVtb0tQaXlnYzUyWnJEU01UWmlKbUNwSE1wZU1FU2Z4cFpUSDlvQm9nZ1ZEdW1lZ1puOVBPLUxUaS1nZEQ2MUIzYjhLZF9obXlIeUoyUVc1LUthbnNram0xMFRGeFRSZ0N4MWczR21KX2hJQjZ3UmhwcUZrMGVWZmY4QmtVVUNaTjRObUljejN2OWRIUUthLUpCNXZnWXJrbWV0bXpwdEFPdVhYekNrckFFSkdZYm9LWQ?oc=5",
           "fonte": "O Litorâneo",
           "data": "26/02/2026 05:00",
           "timestamp": 1772092800
-        },
-        {
-          "titulo": "Gaúcho dos Bairros. . 📍 Visita à ATAPIRG\n\nVisitamos a ATAPIRG, conversamos com o presidente da entidade, Sr. Gilberto Neves, e conhecemos de perto como funciona o trabalho realizado pela instituição. Seguimos ouvindo e fortalecendo parcerias.\n\nContém com o Gaúcho!\n\n#TamoAgarrado",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMUNCQlZIcXdGWmdoNDdUdTJ1R1liYWs2b2dFVmpPNVhkQWRGWGRzVjZaQlY3cVd6SGI2NW85SGJsakg5LUVRaEloY2pUY3k1dEdxbDQxUnJCaEhmbVA0MWpZUEhEX29VaEJkYkRiN0NaQ1RFUG9uX3FyVmJLYTFyY3hnbHF1SHdFdW0ya3VqRDJJdy03WktZblRZalVPMjMzSk1ydkNmNmVSSE1QNklEMnpOcUhrM0NJUzhVekhVX3NIWm1WS0xJUndfOTE1TUd1MVZuZEpsbFpXdzJrc1k4cFVidw?oc=5",
-          "fonte": "Facebook",
-          "data": "27/01/2026 05:00",
-          "timestamp": 1769500800
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1546,14 +1525,6 @@
       "politico": "Professora Denise Marques"
     },
     {
-      "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "10/12/2026 20:20",
-      "timestamp": 1796944818,
-      "politico": "Professora Denise Marques"
-    },
-    {
       "titulo": "Oito mandatos e experiência política marcam chegada de Zé Domingos à presidência da Câmara",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYaklEMXVsV1I4ZzdrNFA2VmhTUllwMnlfeHFuVmdHbEw4dEt4Ri0xdjc2VzV1b3RXSFpOT093OWpXVjVoUkhrVEVhWHFwbWQta0NNOVFzVDhSVGI2RFNKVk5jWEx2QmE0Zm9vZWZWN3hqQ3djZjRRZ0hxNGg?oc=5",
       "fonte": "Jornal Atual",
@@ -1607,6 +1578,14 @@
       "fonte": "Instagram",
       "data": "03/12/2026 19:35",
       "timestamp": 1796337346,
+      "politico": "Rogério Gomes"
+    },
+    {
+      "titulo": "O presidente da Câmara Municipal, vereador Rogério Gomes, assumiu na manhã desta quinta-feira, 03, o cargo de prefeito em exercício do Rio Grande. A transmissão temporária da chefia do Executivo ocorre em razão do afastamento simultâneo da prefeita",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OeF9taEU2eDkyXzhFcEc3Nk9YVGItN28xVFAwTTh5c3R3MklVTmlKTW4zQjZGdk14TWJ3V2VpOXhXU3VJdlprOFllLTBKZGJtNXc?oc=5",
+      "fonte": "Instagram",
+      "data": "03/12/2026 14:57",
+      "timestamp": 1796320639,
       "politico": "Rogério Gomes"
     },
     {
