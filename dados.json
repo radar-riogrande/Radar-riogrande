@@ -4,8 +4,13 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "14/12/2026 às 13:33",
+  "atualizado_em": "14/12/2026 às 15:14",
   "agenda_camara": [
+    {
+      "data": "14/DEZ/2026",
+      "hora": "18h00",
+      "evento": "Voto de Louvor aos atletas “Jonathan Saraiva Pasolini” e “Rafael Silva Her..."
+    },
     {
       "data": "15/DEZ/2026",
       "hora": "18h30",
@@ -15,11 +20,6 @@
       "data": "16/DEZ/2026",
       "hora": "18h30",
       "evento": "Sessão Especial alusiva aos “80 Anos da EEEF Nossa Senhora Medianeira, 85 Ano..."
-    },
-    {
-      "data": "16/DEZ/2026",
-      "hora": "14h00",
-      "evento": "Outorga de Voto de Louvor ao “Projeto Carmen da Silva”"
     }
   ],
   "ultima_atividade_imprensa": {
@@ -68,13 +68,6 @@
           "timestamp": 1784876400
         },
         {
-          "titulo": "Nova estação de bombeamento vai ampliar capacidade de coleta e tratamento de esgoto em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDBsUEZXcjlILVZMNlBqbTRoN2M3bXhlc3NaWWx2U3V2aXRqV19YS3NwQU5lOTVsLUpwRmlkM0Y1RVNyR2J4LWQ5NlRkQ1FRWnd3b2Q5MkNCUms2MERRMXpQQmFXY0JJTVcwRFZWcXl4bGRLQXVUSVV1SUpVc0pOZVdxd2Z5VU1pY3VwTV9xWUkwZGZBTjF0NThVZHpxUEhvVzkyc1ZZQ3ZFTW9EQ2JRYWs5VkY2Mkp3SHhnbDBuV0lhQQ?oc=5",
-          "fonte": "CORSAN",
-          "data": "08/07/2026 04:00",
-          "timestamp": 1783494000
-        },
-        {
           "titulo": "“Rio Grande tem potencial para novos investimentos”, afirma prefeita Darlene Pereira sobre possível instalação de fábrica chinesa na cidade",
           "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdmI3eDhBdVpOSzA3THIweVUySXRRWWI5SDRYODMyOUJWMFV5aDVWMzdYbTlvWl9Ha2NKMnlneWh4RDB4QXo4ekJOWnBPQ3RVX2VEUkZNWjBNa2lnVjhTbmZ2T0tkSEVHdHRoZHZNUzdFNS14MUlVTmYzRGprd285WUE3dXMwZlNSdTAwMmV2V3FqMXo5dWc5c0JfWE9Ja214cHR6SW1DWEpScHZmUHBYbENZNExGcmk0Y280T1JMa3l6b3R2RHh2VGZJM1djTERRV0xZeGtJX21UN09kTDdvakl5VjhZbGdCYjlBM0NDSVpaQjNaZG15M2N6bXh3S1JEbWNRQkZkSVJHZGwyWUVfTWRPY3pCekV5NkhJMjV6YWx4YlpnRWl3UV83bXA4SmJ0WVlaTldNUkZtaUxKSkd5a2g0d3RGdUE?oc=5",
           "fonte": "GZH",
@@ -87,6 +80,13 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
+        },
+        {
+          "titulo": "Rio Grande faz história: Darlene Pereira, primeira prefeita da cidade, assume a Prefeitura em transmissão de cargo no Paço Municipal",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeG1LRE9FR1RNMk1IUGw2aXBxMVliQ3NPek9jS0wxTk43c0ViSFBkU21aUlJCWjJsLXE4X09NbjhucTJZQ0dwSmltUUtvZkZXamVZbnJSWjR4cTBmY3Q0UVVEbGtHcUREOEZManBCLVk5SDRldlBaRThRelhWbXBqd1AxcS0tdWszeHJDWW9tYlhaZ2RBXzJZNEdvNFdkY1VRNjVWdGtkLVctY1ZIUTR1cmI1bnRKRHpiVk1wNUdKU0VkX0JZSjJDVURHbzBPWEs5WENkcVJ3cUdGOUNMLVkwbkh2aTh6UHhLYXQtTldIUmZHTFNCV19fOEpRX3FJdjVlcmFvdlhuakFaOUtiaDdWUjJFa2wySGRpTU5RRVJjTnBSQll0T3NFeGJxY2FScDQ?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "01/01/2025 05:00",
+          "timestamp": 1735718400
         }
       ]
     },
@@ -697,11 +697,11 @@
           "timestamp": 1793865600
         },
         {
-          "titulo": "Novembro Azul é lançado em Rio Grande com foco na saúde integral do homem e na prevenção",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU1gtUVNmbGM2STVEYzFobmg1SE1LMUEyeWgyMk12Uk9TTXY3bzlpWnhGb185WUE3anM1bElrUFNUZHhUTFFfYXp0MmFSLVR1Yzl2bVlwMzVuaDQ2TUJWaU1zNzVLS3R4enlYWmdkUlFNUk1qOXN0U1YyTmZHdS1hT3JwZk42XzN1UEJobGlxTzlhWnprdHI5dEQ3UWRiakhHcThKNmVDVUNrQzlqUk9IOHp0Zy1rMFZwZHZpaGpzZHd1TVRfY1VBemdLajMzakV2RFBvOTFfbFpmNndFOWhfOVo2eDg3WkJ3M1JtakZPb3FYbVlCWkJsamRR?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande/RS",
-          "data": "04/11/2026 15:41",
-          "timestamp": 1793817691
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
         },
         {
           "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
@@ -895,6 +895,13 @@
           "timestamp": 1790665200
         },
         {
+          "titulo": "🗳️ 𝗘𝗟𝗘𝗜𝗖̧𝗢̃𝗘𝗦 𝟮𝟬𝟮𝟲: 𝗣𝗦𝗗𝗕 𝗔𝗣𝗥𝗘𝗦𝗘𝗡𝗧𝗔 𝗖𝗔𝗡𝗗𝗜𝗗𝗔𝗧𝗨𝗥𝗔𝗦 𝗔 𝗗𝗘𝗣𝗨𝗧𝗔𝗗𝗢 𝗙𝗘𝗗𝗘𝗥𝗔𝗟 𝗡𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗗𝗢 𝗦𝗨𝗟 A Folha do Nordeste apresenta informações sobre as candidaturas do Partido da Social Democracia Brasileira (PSDB) à Câmara",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mdkJTb0h4TnZkdUt6WTBDNGhFRHA1MGlDSkp2aXAya2VNS1RFRFdOaU1hN1BWako5LTdsMFpRYXFXczlPVnBkZk1tNHBYWlJuSGc?oc=5",
+          "fonte": "Instagram",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
           "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
           "fonte": "Rio Grande TEM",
@@ -907,13 +914,6 @@
           "fonte": "GZH",
           "data": "22/12/2025 05:00",
           "timestamp": 1766390400
-        },
-        {
-          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
-          "fonte": "Instagram",
-          "data": "08/07/2025 04:00",
-          "timestamp": 1751958000
         }
       ]
     },
@@ -959,13 +959,6 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
-        },
-        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
@@ -973,11 +966,18 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Uma bandeira nas mãos, um futuro inteiro pela frente. 💙💚🧡 Que a gente nunca perca a esperança de construir um Rio Grande melhor para quem está chegando. Foto @fredyvieira #BetoFantinel #Beto15500 PROPAGANDA ELEITORAL - ELEICAO 2026 RO",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHhqQTJGVjdJb0MtMEg1bGZYSzUxNkpQa1VXNTREcUlPM3pPV2kzYkd4V25tc1pxdzFpYi1ZM0o5T2ZqM29qMXZROG4wTWhYckE?oc=5",
+          "titulo": "candidato nilton machado | eleiçoes 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 12:54",
+          "timestamp": 1786895664
+        },
+        {
+          "titulo": "Trabalhando pelo Rio Grande do Sul. A força de uma região nasce da dedicação de quem conhece a sua realidade de perto. 🤝 Você sabia que o nosso pré-candidato ao Senado, Renato Jaguarão, tem uma história profunda de trabalho pelas nossas divisas",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85ODhBeG9lajN3RjY2blV4Nk9BTDFtTWoxYWVWR0NpSHR6Vkx6bkNOZ3YwUUd6bHNGZ3lZTkFrc2F0N3NjU0R4XzhHbU1JcnJEYlE?oc=5",
           "fonte": "Instagram",
-          "data": "16/08/2026 04:00",
-          "timestamp": 1786863600
+          "data": "19/06/2026 04:00",
+          "timestamp": 1781852400
         },
         {
           "titulo": "André Folhados assume cadeira na Câmara Municipal do Rio Grande\n\nSuplente de Nilton Machado, afastado por motivos de saúde, tomou posse como vereador nesta terça-feira, 17\n\nhttps://www.olitoraneo.com.br/noticia/25788/",
@@ -1214,11 +1214,11 @@
           "timestamp": 1783753200
         },
         {
-          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
+          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
+          "fonte": "GZH",
+          "data": "09/07/2026 04:00",
+          "timestamp": 1783580400
         },
         {
           "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
@@ -1279,18 +1279,18 @@
           "timestamp": 1792479600
         },
         {
-          "titulo": "Rigotto e Frederico, juntos pelo Rio Grande! Dois homens que conhecem o nosso estado de perto, que já provaram que sabem trabalhar e que vão levar a voz dos gaúchos pra Brasília com a mesma força. No domingo, a urna vai pedir dois votos pro Senado",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1iTVY1WEkyRmFXanNJdHVpXzhMN0pVYkUteEs4cmFuRnZySzFxQzdrSmtwUzBuZy1EbTVjTGdTcXlqLWs0N2M3anpQRGZoU2syWXc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/10/2026 04:00",
-          "timestamp": 1791010800
+          "titulo": "CPI do Caso Joca convoca profissionais de saúde, secretária de saúde e os pais do menino",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdjBSS0M2bTdibGx0R29XVkhsWTAzLW4tMVJRSjBjZWtHbzVhN1NvZFh1NGV5RjZCT1BTZHFhYTVtb0tQaXlnYzUyWnJEU01UWmlKbUNwSE1wZU1FU2Z4cFpUSDlvQm9nZ1ZEdW1lZ1puOVBPLUxUaS1nZEQ2MUIzYjhLZF9obXlIeUoyUVc1LUthbnNram0xMFRGeFRSZ0N4MWczR21KX2hJQjZ3UmhwcUZrMGVWZmY4QmtVVUNaTjRObUljejN2OWRIUUthLUpCNXZnWXJrbWV0bXpwdEFPdVhYekNrckFFSkdZYm9LWQ?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "26/02/2026 05:00",
+          "timestamp": 1772092800
         },
         {
-          "titulo": "Caso Joca: CPI aprova relatório e aponta falhas graves no atendimento que terminou na morte de menino na UPA Cassino",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNTBUUDJYdVg3ZE1MbWtFYmMzUzR1MjdPNlBuYkNHbmtiRE0xUHdYUnI2UTRCWjVlNXRJZnRyWm9CRDhwVW1KUE82WjUzV3Z3eVZkMU56bVp2WVhPZWpERmg0Q2FUWU9fd2QxQl9XVDF2dUpVazF0VVBFZU5aZThLVzNLN3ZUSmJtNXdPYWstejRVTHN0b2k1cy00SWxQN1JUX1NoTmZfSjNXYm5SXzJ6T2czWXRIVm04RVh6cVk3YlVpcVZTQnVnR2Zkc01GenEwdklxdWlkOWs0dmVCRGo2UzNVSWF4Q2VqSC1QZWd1alU3ajk4d0d3MTBDaU0yRkxlU1pnSVVueEVaQklCemNzRHdaLWQ?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "22/05/2026 04:00",
-          "timestamp": 1779433200
+          "titulo": "Gaúcho dos Bairros. . 📍 Visita à ATAPIRG\n\nVisitamos a ATAPIRG, conversamos com o presidente da entidade, Sr. Gilberto Neves, e conhecemos de perto como funciona o trabalho realizado pela instituição. Seguimos ouvindo e fortalecendo parcerias.\n\nContém com o Gaúcho!\n\n#TamoAgarrado",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMUNCQlZIcXdGWmdoNDdUdTJ1R1liYWs2b2dFVmpPNVhkQWRGWGRzVjZaQlY3cVd6SGI2NW85SGJsakg5LUVRaEloY2pUY3k1dEdxbDQxUnJCaEhmbVA0MWpZUEhEX29VaEJkYkRiN0NaQ1RFUG9uX3FyVmJLYTFyY3hnbHF1SHdFdW0ya3VqRDJJdy03WktZblRZalVPMjMzSk1ydkNmNmVSSE1QNklEMnpOcUhrM0NJUzhVekhVX3NIWm1WS0xJUndfOTE1TUd1MVZuZEpsbFpXdzJrc1k4cFVidw?oc=5",
+          "fonte": "Facebook",
+          "data": "27/01/2026 05:00",
+          "timestamp": 1769500800
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1409,16 +1409,9 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1768982400,
-      "ultima_noticia_data": "21/01/2026",
+      "ultima_noticia_ts": 1767340800,
+      "ultima_noticia_data": "02/01/2026",
       "atividades": [
-        {
-          "titulo": "Registros da visita do Presidente Lula ao Empreendimento Junção 📸 Imagens - @zevitorsilva_",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lb1FoZXViaXUxczlod0RmdGpIVUo0UHNieEpYVDBEdEJSVnJYdTZ1RXNZMWIyZTRHazN3OGhKSFV5QkZ0NjFLejRTaW04dlBlTmc?oc=5",
-          "fonte": "Instagram",
-          "data": "21/01/2026 05:00",
-          "timestamp": 1768982400
-        },
         {
           "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
@@ -1446,6 +1439,13 @@
           "fonte": "Facebook",
           "data": "08/12/2025 05:00",
           "timestamp": 1765180800
+        },
+        {
+          "titulo": "Começaram as obras na rua 122, que liga o Bolaxa ao Cassino 🚀 Essa é uma conquista e tanto para os moradores da região e pra cidade num todo, já que o trecho liga dois importantes bairros! 👉🏻Fica aqui o meu agradecimento ao Deputado @alexandre.li",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FXzh3SXkwT1VLTlViaG1fVzdEd3lUby02dTcwMUwyc29xWmZZR2IxOWRyZGdYQVZGOHRMV2J1WmZzbjRNU3ZHeDhKSEg5clVkdE04azJB?oc=5",
+          "fonte": "Instagram",
+          "data": "24/09/2025 04:00",
+          "timestamp": 1758697200
         }
       ]
     },
