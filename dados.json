@@ -4,13 +4,8 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "15/12/2026 às 00:33",
+  "atualizado_em": "15/12/2026 às 02:36",
   "agenda_camara": [
-    {
-      "data": "14/DEZ/2026",
-      "hora": "18h00",
-      "evento": "Voto de Louvor aos atletas “Jonathan Saraiva Pasolini” e “Rafael Silva Her..."
-    },
     {
       "data": "15/DEZ/2026",
       "hora": "18h30",
@@ -20,6 +15,11 @@
       "data": "16/DEZ/2026",
       "hora": "18h30",
       "evento": "Sessão Especial alusiva aos “80 Anos da EEEF Nossa Senhora Medianeira, 85 Ano..."
+    },
+    {
+      "data": "16/DEZ/2026",
+      "hora": "14h00",
+      "evento": "Outorga de Voto de Louvor ao “Projeto Carmen da Silva”"
     }
   ],
   "ultima_atividade_imprensa": {
@@ -75,11 +75,11 @@
           "timestamp": 1783494000
         },
         {
-          "titulo": "Trensurb contribui para revitalizar passeio de vagonetas nos molhes de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR3JnbzAwbzNsTktsZG1FYVBMaXdZem9PUDJvblpKaWl1ZnQ1NGZubFpEMmJqRnFWbmdwaExJRDF5QnVBTUN6X3FESm1aTmNDZ1RtUzRzVVNXTGN5TU5FTWpCY0ZUcWNPblV0eWRYMDZndXJ6VlNLVUlzc1Y4SFNwNVpFWXJNR2dIcnRNOFJweWF6M3RtUUtGWkxIVk1iY1ZWakE4Y0xTMnp0bVctQVphR3oyaVJJd3ZzVXJBSmVlZGVQbE1md25pSjJmaURkQQ?oc=5",
-          "fonte": "GOV.BR",
-          "data": "20/01/2026 05:00",
-          "timestamp": 1768896000
+          "titulo": "“Rio Grande tem potencial para novos investimentos”, afirma prefeita Darlene Pereira sobre possível instalação de fábrica chinesa na cidade",
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNdmI3eDhBdVpOSzA3THIweVUySXRRWWI5SDRYODMyOUJWMFV5aDVWMzdYbTlvWl9Ha2NKMnlneWh4RDB4QXo4ekJOWnBPQ3RVX2VEUkZNWjBNa2lnVjhTbmZ2T0tkSEVHdHRoZHZNUzdFNS14MUlVTmYzRGprd285WUE3dXMwZlNSdTAwMmV2V3FqMXo5dWc5c0JfWE9Ja214cHR6SW1DWEpScHZmUHBYbENZNExGcmk0Y280T1JMa3l6b3R2RHh2VGZJM1djTERRV0xZeGtJX21UN09kTDdvakl5VjhZbGdCYjlBM0NDSVpaQjNaZG15M2N6bXh3S1JEbWNRQkZkSVJHZGwyWUVfTWRPY3pCekV5NkhJMjV6YWx4YlpnRWl3UV83bXA4SmJ0WVlaTldNUkZtaUxKSkd5a2g0d3RGdUE?oc=5",
+          "fonte": "GZH",
+          "data": "02/09/2025 04:00",
+          "timestamp": 1756796400
         },
         {
           "titulo": "No Salão Nobre da Prefeitura, Rio Grande oficializa primeira mulher eleita prefeita na sua história - Universidade Federal do Rio Grande",
@@ -192,27 +192,6 @@
           "fonte": "Instagram",
           "data": "10/12/2026 20:50",
           "timestamp": 1796946615
-        },
-        {
-          "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "10/12/2026 20:20",
-          "timestamp": 1796944818
-        },
-        {
-          "titulo": "Semana dos Estomizados começa com anúncio de mutirão de exames",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2h1NVZ2d1Q2OHprTEtfd0thbHl5bmEtWnFRQzNWZThpdU5BNGlYTFhkd2ZNTktsRWJLX29WRE9YS1BTNnJadVo0Vm8zX2hQUEZQYzNLRksxeVlGb3RRbTE0ajEwbC16d0VXeHByaW5KYkZVbGNIaEFBSWNVQ3RHamZHem1zdlljUUhtRnlKdzA4b3Zwa2did3pIV05WanZBc1BFTHNRcldhYmpyU2Uwdm8tZUtzUFFVTXpuZm1SeGlWZXNNYkwyTEVB?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "23/11/2026 05:00",
-          "timestamp": 1795420800
-        },
-        {
-          "titulo": "Rio Grande abre oficialmente a 4ª Semana Municipal de Conscientização e Luta pelo Parto Humanizado",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0RNZ2dmUjU5RXlZUU1wcHlhNDNESFR6VWxpODh0VGJXdmhKVXBtSjNyYU1FT2FTcmppYW9WYmg3cEV4ZkNnalp4YXNjbmwxLTVNczRDaXBaaWxzeVVnZURFSDFNdmUtY01HcHZiak5vZU1OZ3FEQ2RFRmVOZVliT2pCeEpfaXozVkxrdHhLWlVKNEZkUTE3dURiakdzeW9oSFR1eU9rTWtMbktENWZNMGx1a3ZGbEQ5RlQxdXM2YzAtSkFOY3pMNTJ2UFNIdkxVZ1Ywb3FsajkwV1VjM0FNQ2dmUEk2ZFJSSm5WTENTZVNheFJONFJHLTdn?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "16/11/2026 05:00",
-          "timestamp": 1794816000
         },
         {
           "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
@@ -428,11 +407,11 @@
           "timestamp": 1784530800
         },
         {
-          "titulo": "A influenciadora digital Laurinha Fernandes, residente em Caicó, no Seridó potiguar, alcançou o primeiro lugar no ranking das 20 personalidades brasileiras com maior média de engajamento no Instagram durante a semana de 30 de abril a 7 de maio. De ac",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaTlBobThCUDRrMWFLa0NQSTllSmtVdFhtbk9tSE1qZ0RhVmllaHA1S3hXaWMtd21weFFFSWJSakVpVUNFODdvb19MalBVLXVlUUE?oc=5",
+          "titulo": "Os influenciadores Waguinho e Laurinha fazem o maior sucesso nas redes sociais. Naturais do Rio Grande do Norte, os papais do pequeno Nicolas Levi conquistaram, juntos, quase 8 milhões de seguidores ao compartilhar a rotina divertida da família. O pe",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqSzlpcjgwbC1kUEdoNTBMWkR0TE5BLWs5Z3RkQVZDWnRGaVJjSVJQZmFfVk1yYUpmUm81eTU1bmJEaXF0RDh6REtHOTBuc0sydklXM1Nn?oc=5",
           "fonte": "Instagram",
-          "data": "12/05/2026 04:00",
-          "timestamp": 1778569200
+          "data": "26/05/2026 04:00",
+          "timestamp": 1779778800
         }
       ]
     },
@@ -471,15 +450,15 @@
       "ultima_noticia_data": "25/11/2026",
       "atividades": [
         {
-          "titulo": "Com a proximidade das festas de final de ano e com o aumento da movimentação no Calçadão e nas demais ruas do centro da cidade, o 6º Batalhão de Polícia Militar (BPM) lançou, na manhã desta quarta-feira (25), mais uma edição da Operação Papai No",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdlJSWlhZVkdveXZ6YjVvM09FZm5vSS1KdmRCc3E2VXJXUzFlblpPOUl1Tlc0Rkt3TkNuSFliUTFPV3d2Qzh2MFVMWFE2ajhVd0E?oc=5",
+          "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
           "fonte": "Instagram",
           "data": "25/11/2026 05:00",
           "timestamp": 1795593600
         },
         {
-          "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
+          "titulo": "Com a proximidade das festas de final de ano e com o aumento da movimentação no Calçadão e nas demais ruas do centro da cidade, o 6º Batalhão de Polícia Militar (BPM) lançou, na manhã desta quarta-feira (25), mais uma edição da Operação Papai No",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdlJSWlhZVkdveXZ6YjVvM09FZm5vSS1KdmRCc3E2VXJXUzFlblpPOUl1Tlc0Rkt3TkNuSFliUTFPV3d2Qzh2MFVMWFE2ajhVd0E?oc=5",
           "fonte": "Instagram",
           "data": "25/11/2026 05:00",
           "timestamp": 1795593600
@@ -570,11 +549,11 @@
           "timestamp": 1788246000
         },
         {
-          "titulo": "Saiba quem são os candidatos do PSDB à Assembleia e à Câmara dos Deputados no RS",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOVlnWG9weDIyeFFCMVlScVUxQ3puTnRvTW1XWUxqNXZzTldPdzU4UGhmaHJRS2hhLWdIMVM5OG05ZTd0SnBHX0dhQ3k2NnZDYWctOEV2czJIdUxMSFRoc0lXWUwzRFQ2cHF0c1FUQm9wMjBwWHdLY2w4cGlRdTVRZTRJUjdJbHpHMVlRSGhWMUlPYXFvbjNYZkVobzJ3cHk5bzFfcXlxSS1Nb1A2UU1pYTl0N1lhblQ0Y1JIQ3cxSDVRdzVPLTJ6aFV3ZFdMWDR4WlV6NHpiMXZKVGZfeUNQc0xPVFBRZExrbXRnVm13a3FnLVV1SEZvSzQ2MGxjelU?oc=5",
-          "fonte": "Correio do Povo",
-          "data": "01/08/2026 04:00",
-          "timestamp": 1785567600
+          "titulo": "Luka Doncic vai jogar os playoffs entre Lakers e Thunder?",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeEpoU211V00tTjR5dEtaTEdtdlhwTkxtUEc1c3N0bXRkbkk0VkhwOFphNGdzLVU2ZGJSVWZwMFRadGpjMzlvLUVxNGpXSlo5eUFfdHBiN1Yzcm1XWEhwUEpORFdJYTRsNnFVUU9xMlg0WEozOTdsUnpyZVhrbzFxY2N4N3NFYnRhWENtSGNYb3hNV3M?oc=5",
+          "fonte": "365Scores",
+          "data": "10/05/2026 04:00",
+          "timestamp": 1778396400
         }
       ]
     },
@@ -959,11 +938,11 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
         },
         {
           "titulo": "candidato nilton machado | eleiçoes 2026",
@@ -1093,13 +1072,6 @@
           "timestamp": 1792566000
         },
         {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
           "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
           "fonte": "O Litorâneo",
@@ -1119,6 +1091,13 @@
           "fonte": "Facebook",
           "data": "03/10/2026 04:00",
           "timestamp": 1791010800
+        },
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
         }
       ]
     },
@@ -1162,77 +1141,6 @@
           "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
-        }
-      ]
-    },
-    {
-      "nome": "Luiz Francisco Spotorno",
-      "nome_urna": "Luiz Francisco Spotorno",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 1.369.682,10",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Barra"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
-      "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Pompeo de Mattos. . O alerta para um possível Super El Niño preocupa todo o Brasil, especialmente o Rio Grande do Sul, que ainda enfrenta as consequências das enchentes de 2023 e 2024.\n\nComo relator da Comissão Externa das Enchentes do RS, acompanho de perto a situação em diversas cidades, cobrando providências e a execução das obras de prevenção e contenção. Dois anos se passaram e muitas intervenções seguem apenas no papel.\n\nNão podemos esperar uma nova tragédia para agir. Estamos atentos, fiscalizando e cobrando ações concretas para proteger a população gaúcha.",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ2Mwc3dRZXRRT1hncWVOX3RURTJlTjhoV0JsTzloWXVpMFRaMWNoYVVBVFBjNWpnTU0tMTF5U3F2eHFnM3JzLXN1emNuVEZfM2pmcHdZMEtjWGppMnJ4ZURNYmlRWnY4ME4ydW9OY3NMby0zWmhCbzZYM3lCbnhTTTBVX0hhSF9mamlOSVlZSGlMM2dwVmpaSHpfVTltUU9sWXJjVHZtWC1uQVpXMU12eDI5TE1pbGh2NWNHT0dWQ0NHMThCVjlzcjMyaWlCSjlaN1pCdWdzeGtGeWVuMXNQb21CZFdfRUh3bDB6ZXBZTQ?oc=5",
-          "fonte": "Facebook",
-          "data": "11/07/2026 04:00",
-          "timestamp": 1783753200
-        },
-        {
-          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
-        },
-        {
-          "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2RGIyR1h4TkNXRjFhQkpucjNOUS1ES0F6UTd1NEtCdmdQRjh4eEh0RkNRd3MzeEN3Z2thVFduY3RycE5wNFYxY3lvb2xtTEJXTGhQRjhn?oc=5",
-          "fonte": "Instagram",
-          "data": "18/04/2025 04:00",
-          "timestamp": 1744959600
-        },
-        {
-          "titulo": "Prefeita de Rio Grande, Darlene Pereira (PT), dá posse a titulares de três secretarias",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRi1TYi1tMjlidUJZN1ZUek9qYU1EeEZ6SGEyUmJpZWlNd00yUTVnaG5pWW8zUUlWNmQwU1JtdnNNY2dfMUNmY0VVRjU0QlpiclRKclFETWRHUTU2QklwRnRmTHpoMkRWcWR3bk1nbDRNRk5KZENybTM3SVlOcjJKV3VPNVVpdHRuV2tRWWNaUTdUZ1EwVW9OU3k1d3R6LXZVZXVfU3JWVExpLWUwRWVseHU5d3R4OFRXYVdsbEJXS1V6dUhXNklsLVBCTmc5bHM?oc=5",
-          "fonte": "Jornal Tradição Regional",
-          "data": "11/03/2025 04:00",
-          "timestamp": 1741676400
         }
       ]
     },
@@ -1286,11 +1194,11 @@
           "timestamp": 1785654000
         },
         {
-          "titulo": "Caso Joca: CPI aprova relatório e aponta falhas graves no atendimento que terminou na morte de menino na UPA Cassino",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNTBUUDJYdVg3ZE1MbWtFYmMzUzR1MjdPNlBuYkNHbmtiRE0xUHdYUnI2UTRCWjVlNXRJZnRyWm9CRDhwVW1KUE82WjUzV3Z3eVZkMU56bVp2WVhPZWpERmg0Q2FUWU9fd2QxQl9XVDF2dUpVazF0VVBFZU5aZThLVzNLN3ZUSmJtNXdPYWstejRVTHN0b2k1cy00SWxQN1JUX1NoTmZfSjNXYm5SXzJ6T2czWXRIVm04RVh6cVk3YlVpcVZTQnVnR2Zkc01GenEwdklxdWlkOWs0dmVCRGo2UzNVSWF4Q2VqSC1QZWd1alU3ajk4d0d3MTBDaU0yRkxlU1pnSVVueEVaQklCemNzRHdaLWQ?oc=5",
+          "titulo": "CPI do Caso Joca convoca profissionais de saúde, secretária de saúde e os pais do menino",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdjBSS0M2bTdibGx0R29XVkhsWTAzLW4tMVJRSjBjZWtHbzVhN1NvZFh1NGV5RjZCT1BTZHFhYTVtb0tQaXlnYzUyWnJEU01UWmlKbUNwSE1wZU1FU2Z4cFpUSDlvQm9nZ1ZEdW1lZ1puOVBPLUxUaS1nZEQ2MUIzYjhLZF9obXlIeUoyUVc1LUthbnNram0xMFRGeFRSZ0N4MWczR21KX2hJQjZ3UmhwcUZrMGVWZmY4QmtVVUNaTjRObUljejN2OWRIUUthLUpCNXZnWXJrbWV0bXpwdEFPdVhYekNrckFFSkdZYm9LWQ?oc=5",
           "fonte": "O Litorâneo",
-          "data": "22/05/2026 04:00",
-          "timestamp": 1779433200
+          "data": "26/02/2026 05:00",
+          "timestamp": 1772092800
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1379,6 +1287,77 @@
       ]
     },
     {
+      "nome": "Luiz Francisco Spotorno",
+      "nome_urna": "Luiz Francisco Spotorno",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 1.369.682,10",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Barra"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "15/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1783753200,
+      "ultima_noticia_data": "11/07/2026",
+      "atividades": [
+        {
+          "titulo": "Pompeo de Mattos. . O alerta para um possível Super El Niño preocupa todo o Brasil, especialmente o Rio Grande do Sul, que ainda enfrenta as consequências das enchentes de 2023 e 2024.\n\nComo relator da Comissão Externa das Enchentes do RS, acompanho de perto a situação em diversas cidades, cobrando providências e a execução das obras de prevenção e contenção. Dois anos se passaram e muitas intervenções seguem apenas no papel.\n\nNão podemos esperar uma nova tragédia para agir. Estamos atentos, fiscalizando e cobrando ações concretas para proteger a população gaúcha.",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ2Mwc3dRZXRRT1hncWVOX3RURTJlTjhoV0JsTzloWXVpMFRaMWNoYVVBVFBjNWpnTU0tMTF5U3F2eHFnM3JzLXN1emNuVEZfM2pmcHdZMEtjWGppMnJ4ZURNYmlRWnY4ME4ydW9OY3NMby0zWmhCbzZYM3lCbnhTTTBVX0hhSF9mamlOSVlZSGlMM2dwVmpaSHpfVTltUU9sWXJjVHZtWC1uQVpXMU12eDI5TE1pbGh2NWNHT0dWQ0NHMThCVjlzcjMyaWlCSjlaN1pCdWdzeGtGeWVuMXNQb21CZFdfRUh3bDB6ZXBZTQ?oc=5",
+          "fonte": "Facebook",
+          "data": "11/07/2026 04:00",
+          "timestamp": 1783753200
+        },
+        {
+          "titulo": "Transporte coletivo de Rio Grande avança para concessões de 15 anos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSFNaSng5Skl0UXc3R2hISklyZmVtakotX2hxXy11clRQOGxUTlRtNUR3Ti1iZVpjNHpjVzFtM1RFaHRfU19SQTNJbVRGWmlwTFJzRmlGTWt2Z1lUdzVWaTBfcEtObGNaUWRTU3dJVUtvLWh6S2pwbnp1TlFPdDRhanpNaGdtQ2pVVlE0TDJwU25hSTVYSGU2UW9iNkY5cnJTTTN3aGFKV2hSeFN0UTlUSUpQWEduQnUyX05PUllEU1dZbFU3d255VUlXWG9LSGtmNEtqMEhyWGc5Q0h2WjhpOWJRVXNBTk5EOXVwbFBISE5FR1k?oc=5",
+          "fonte": "GZH",
+          "data": "09/07/2026 04:00",
+          "timestamp": 1783580400
+        },
+        {
+          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
+        },
+        {
+          "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2RGIyR1h4TkNXRjFhQkpucjNOUS1ES0F6UTd1NEtCdmdQRjh4eEh0RkNRd3MzeEN3Z2thVFduY3RycE5wNFYxY3lvb2xtTEJXTGhQRjhn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/04/2025 04:00",
+          "timestamp": 1744959600
+        },
+        {
+          "titulo": "Prefeita de Rio Grande, Darlene Pereira (PT), dá posse a titulares de três secretarias",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRi1TYi1tMjlidUJZN1ZUek9qYU1EeEZ6SGEyUmJpZWlNd00yUTVnaG5pWW8zUUlWNmQwU1JtdnNNY2dfMUNmY0VVRjU0QlpiclRKclFETWRHUTU2QklwRnRmTHpoMkRWcWR3bk1nbDRNRk5KZENybTM3SVlOcjJKV3VPNVVpdHRuV2tRWWNaUTdUZ1EwVW9OU3k1d3R6LXZVZXVfU3JWVExpLWUwRWVseHU5d3R4OFRXYVdsbEJXS1V6dUhXNklsLVBCTmc5bHM?oc=5",
+          "fonte": "Jornal Tradição Regional",
+          "data": "11/03/2025 04:00",
+          "timestamp": 1741676400
+        }
+      ]
+    },
+    {
       "nome": "Rovam Simões Gonçalves de Castro",
       "nome_urna": "Rovam Castro",
       "partido": "PT",
@@ -1409,9 +1388,16 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1767340800,
-      "ultima_noticia_data": "02/01/2026",
+      "ultima_noticia_ts": 1768982400,
+      "ultima_noticia_data": "21/01/2026",
       "atividades": [
+        {
+          "titulo": "Registros da visita do Presidente Lula ao Empreendimento Junção 📸 Imagens - @zevitorsilva_",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lb1FoZXViaXUxczlod0RmdGpIVUo0UHNieEpYVDBEdEJSVnJYdTZ1RXNZMWIyZTRHazN3OGhKSFV5QkZ0NjFLejRTaW04dlBlTmc?oc=5",
+          "fonte": "Instagram",
+          "data": "21/01/2026 05:00",
+          "timestamp": 1768982400
+        },
         {
           "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
@@ -1439,13 +1425,6 @@
           "fonte": "Facebook",
           "data": "08/12/2025 05:00",
           "timestamp": 1765180800
-        },
-        {
-          "titulo": "» TCE-RS realiza o 15º Encontro de Controle e Orientação em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmljNS1LZTh3bk42cE16NjV0amdIOUMwVHNIMmxfN3BlOGdWeHVEMl9sTTN3TjdDUnNXaUF5NS1MdDJQODNvUFlSdkJLVmZ3blA2clVZWGtJTm1UOUtYekxEZDhCMTVWb3MxSTBISnVySXQyZGtXeXdrNVM0S3ZGUWpsWkZPMHQwcWdPQ1MzXzZ2RkV2S19RSlQ2cTZuQQ?oc=5",
-          "fonte": "TCE-RS",
-          "data": "09/10/2025 04:00",
-          "timestamp": 1759993200
         }
       ]
     },
@@ -1546,14 +1525,6 @@
       "politico": "Professora Denise Marques"
     },
     {
-      "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "10/12/2026 20:20",
-      "timestamp": 1796944818,
-      "politico": "Professora Denise Marques"
-    },
-    {
       "titulo": "Oito mandatos e experiência política marcam chegada de Zé Domingos à presidência da Câmara",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYaklEMXVsV1I4ZzdrNFA2VmhTUllwMnlfeHFuVmdHbEw4dEt4Ri0xdjc2VzV1b3RXSFpOT093OWpXVjVoUkhrVEVhWHFwbWQta0NNOVFzVDhSVGI2RFNKVk5jWEx2QmE0Zm9vZWZWN3hqQ3djZjRRZ0hxNGg?oc=5",
       "fonte": "Jornal Atual",
@@ -1618,6 +1589,14 @@
       "politico": "Renatinho Gomes"
     },
     {
+      "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
+      "fonte": "Instagram",
+      "data": "25/11/2026 05:00",
+      "timestamp": 1795593600,
+      "politico": "Salomão Moraes"
+    },
+    {
       "titulo": "Com a proximidade das festas de final de ano e com o aumento da movimentação no Calçadão e nas demais ruas do centro da cidade, o 6º Batalhão de Polícia Militar (BPM) lançou, na manhã desta quarta-feira (25), mais uma edição da Operação Papai No",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zdlJSWlhZVkdveXZ6YjVvM09FZm5vSS1KdmRCc3E2VXJXUzFlblpPOUl1Tlc0Rkt3TkNuSFliUTFPV3d2Qzh2MFVMWFE2ajhVd0E?oc=5",
       "fonte": "Instagram",
@@ -1626,12 +1605,12 @@
       "politico": "Salomão Moraes"
     },
     {
-      "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
+      "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
       "fonte": "Instagram",
-      "data": "25/11/2026 05:00",
-      "timestamp": 1795593600,
-      "politico": "Salomão Moraes"
+      "data": "24/11/2026 05:00",
+      "timestamp": 1795507200,
+      "politico": "Luka"
     }
   ],
   "mural_bairros": [
