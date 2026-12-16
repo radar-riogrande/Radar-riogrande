@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "15/12/2026 às 22:00",
+  "atualizado_em": "15/12/2026 às 23:39",
   "agenda_camara": [
     {
       "data": "15/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1797369057,
-    "data_hora": "15/12/2026 18:10",
-    "politico": "Renatinho Gomes",
-    "titulo": "Ciclovia do Bolaxa recebe o nome de Luciano Veiga Macedo",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWxZYzNHYUJ6TnlLYXF1LVpVdEphWFlrNV9zcjZvWWx5blRZYUViU210TEt5dDljYlRkLUt3WDNCUEpXOHVkUk1adGJpVnBZb2gxV2JFdXVPMVVpUXJET25lMVprLVJ2M093N1JJbzVWWTk4MGFPZ2NMN0thb3NreHNQendpSHJtZlQ4Y3RNS3NLUGM?oc=5"
+    "timestamp": 1797377666,
+    "data_hora": "15/12/2026 20:34",
+    "politico": "Eninho",
+    "titulo": "Nossa posição contra a Zona Azul!",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTTNYNkFtWThJTHhLUWFENlJEMmlNMFRsenI5Q25GRThhYlk1c25VcjlKZFA0V0ROTW1jNklrRVZOOVBPUE5TanpkRDNfaW5PMFY0ekJB?oc=5"
   },
   "executivo": [
     {
@@ -110,48 +110,84 @@
       "foto": "http://psbrs.com.br/arquivos/postagens/7e144299-44c5-488c-b8a3-3ccb007c30f5.jpeg",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/renatinhogomesrg/",
-      "ultima_noticia_ts": 1797369057,
-      "ultima_noticia_data": "15/12/2026",
+      "ultima_noticia_ts": 1775890800,
+      "ultima_noticia_data": "11/04/2026",
       "atividades": [
-        {
-          "titulo": "Ciclovia do Bolaxa recebe o nome de Luciano Veiga Macedo",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWxZYzNHYUJ6TnlLYXF1LVpVdEphWFlrNV9zcjZvWWx5blRZYUViU210TEt5dDljYlRkLUt3WDNCUEpXOHVkUk1adGJpVnBZb2gxV2JFdXVPMVVpUXJET25lMVprLVJ2M093N1JJbzVWWTk4MGFPZ2NMN0thb3NreHNQendpSHJtZlQ4Y3RNS3NLUGM?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "15/12/2026 18:10",
-          "timestamp": 1797369057
-        },
-        {
-          "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "08/12/2026 17:29",
-          "timestamp": 1796761754
-        },
-        {
-          "titulo": "Agente Mirim: alunos vivem um dia como agentes de trânsito e conhecem a Prefeitura",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRF9uMjhSZFFEUG5lOVRRSE1YZm1UeWJmWnl0TjRxS0dBLU9JWDgtdXB3WHNGUGd3b1Iyb2pPdXdmVVNSQlFVdWFnd1IzVFk2VWpyZ0dUNkFFX3hwalB3b0xHX0U4UFhaTGx3bE5Rcm0zNTlobFltVXdUWERqRHJfeFVid0lVQTJqQ3NxTEI2ZG9VSHpjMnhsTzVOUHFwVXlHQVhfNzVRY0h2cnc0R3RIQjJISVV5UUZRMWZIbmxSMHhUQ3dmUWFFXzNNSWQ5Y3ZKWU1IYVI0ZC0yZw?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "19/11/2026 05:00",
-          "timestamp": 1795075200
-        },
-        {
-          "titulo": "Rio Grande terá simulado sobre inundações e chuvas intensas nesta quarta-feira (9)",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHV0UUFURXhMajI3UndlbzZpX3Rzd2cybmU5OTdDc3ViS1hna0VQenY4R0tybU9kcm56QVJ0cE9Vd05UWTdGdkJoY3NFeXAwUjIxb3RncHk3akFLeVZBNnBQS2drWUM3c1NWY3JFeDJKdGFyUlNaUnBtbFlNbkxLV1RRMzk3S3RuWnQtbWgwZXYwMnV5eEdTSHdiQlk1d2FJYUoyMWgyenRkeDZRSm8wU2czZw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "08/09/2026 04:00",
-          "timestamp": 1788850800
-        },
         {
           "titulo": "Hoje é dia de celebrar a vida do vice-prefeito do Rio Grande, Renatinho Gomes. Uma liderança comprometida com a nossa cidade, que tem trabalhado com dedicação pelo desenvolvimento e pelo bem-estar da nossa gente. Desejo muita saúde, felicidade e",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pM2NlbmUzNEp2MlRORjBqUV9YSzNCeXV1cTFIclJJMXJ4ZjlHQnAtSU94QmFQcmV2OERmd09mQ2ZMOHdpendSN1ZfRkpUT0Nrdnc?oc=5",
           "fonte": "Instagram",
           "data": "11/04/2026 04:00",
           "timestamp": 1775890800
+        },
+        {
+          "titulo": "O prefeito em exercício Renatinho Gomes, recebeu, na manhã desta quarta-feira (7), a visita do presidente da Câmara Municipal do Rio Grande, Rogério Gomes. \n\nNa oportunidade, eles debateram ações conjuntas entre os poderes Executivo e Legislativo para o ano de 2026 e indicações de projetos de Lei para o Rio Grande.\n\nUma das pautas foi enviada ainda no ano passado e trata da manutenção, alinhamento, substituição e retirada de fios e cabos avariados, inutilizados ou em desuso que se acumulam nos postes em Rio Grande. \n\n▶️ Assista! \n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: vídeo legendado, mostra registros da visita e fala sobre os projetos encaminhados. Fim da descrição.",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSDRRRWpLcTEtUXg2M2hwTUpnOTRRWUp0QnJRRHRrUkw0U0cteDVXYUhoOEZvdllXQ2JFLUtYVG1ENGNxQWpTWHRnMWh4WVpsYVBDT0FNOTR1VjBlcExodGpRRzlaejRaVjE5QjJZOVJWTGdWNW5YSFlLYnk0WDBXdk4wOXE2MzloazFIdnVxVjdHUHJwaFktWWRrRE9CMlpua1M1WVJIcUY0UkVyOHc4ZUlLVGZpQzc2eThyXy10X3JnaFpfeFZfYU5XRW9zNE1JZHJpdWVRV2FRYzZfNF8yNmxRZzNoVVJWRWlqVnVkWnpLUQ?oc=5",
+          "fonte": "Facebook",
+          "data": "08/01/2026 05:00",
+          "timestamp": 1767859200
         }
       ]
     }
   ],
   "vereadores": [
+    {
+      "nome": "Ênio Duarte Fernandez Júnior",
+      "nome_urna": "Eninho",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 1.947.194,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Buchholz",
+        "Jardim do Sol"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "15/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797377666,
+      "ultima_noticia_data": "15/12/2026",
+      "atividades": [
+        {
+          "titulo": "Nossa posição contra a Zona Azul!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTTNYNkFtWThJTHhLUWFENlJEMmlNMFRsenI5Q25GRThhYlk1c25VcjlKZFA0V0ROTW1jNklrRVZOOVBPUE5TanpkRDNfaW5PMFY0ekJB?oc=5",
+          "fonte": "Instagram",
+          "data": "15/12/2026 20:34",
+          "timestamp": 1797377666
+        },
+        {
+          "titulo": "Book Rave: balada em Tóquio troca a pista de dança pela leitura",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMmJQWk9IMHlaWWtIeDR5MmNoRWRidjRsdlNEOVRla1FwTk13U3ktM1BlbFZKQk9YMF9oTnpkQWc2ZFFqdFF3ZXAzb3ozcVZIRjJWT05NQUlkM0VRRVJjaGp3YjlYdEtnaXg0OG5BTQ?oc=5",
+          "fonte": "Agora RN",
+          "data": "12/11/2026 01:04",
+          "timestamp": 1794456247
+        },
+        {
+          "titulo": "A transferência do controle societário da Usina Termelétrica Rio Grande (UTE) foi garantida, na manhã desta terça-feira (24), após o parecer favorável dos dois desembargadores federais da 3ª Turma do Tribunal Regional Federal da 4ª Região (TRF4). Luís",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R25keExWaksxNkl4bVZoZkNKUmRXUnF0cjdqcDJTUXFZMl8yTGExd1o2a3d1ODhrUXFjeHNZdVZ6YTFlaFhyV2lwMlN0WHlDNUE?oc=5",
+          "fonte": "Instagram",
+          "data": "24/03/2026 04:00",
+          "timestamp": 1774335600
+        }
+      ]
+    },
     {
       "nome": "Jefferson Bonilha Mendes",
       "nome_urna": "Lary",
@@ -219,77 +255,6 @@
           "fonte": "Instagram",
           "data": "17/05/2026 04:00",
           "timestamp": 1779001200
-        }
-      ]
-    },
-    {
-      "nome": "Ângelo Fernando Silva Ribeiro",
-      "nome_urna": "Nando Ribeiro",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 4,53",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque São Pedro",
-        "Vila Maria",
-        "Getúlio Vargas"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797151606,
-      "ultima_noticia_data": "13/12/2026",
-      "atividades": [
-        {
-          "titulo": "Último Mutirão da Cidadania do ano apresenta serviços para o veraneio e renovação da frota de veículos",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTTZvejRSNTNUTmhRNUdEWjZmeVFiR1NXbDRWcWl6NXFBYjE2cE1jSnhLSERueWZnLXVHa0RUeTdKVS1zVnY5SWdKTHVLclZidlgwcEtJSlRmMlEzWjh5VXpkTHM4aTJiNXV0SjhFUEIxLVlNcUhnb2t6VWRGWV9DeUduT2NBbXBtcFF2MC0zUW1VUlRBOExJMFUyLUtYWE81bmlLS1pXbTRaVVNKbWVEMi1IUU1OTDdPVk1DRlNBc3FJQ1RfZFFPbGM5UFpWQU5tWUtNcjFPQW00YjBfVl9ERmZ2LS1mRko4VkRpT1VpVkZ6dm5Kd3R1N0FGQkgzNmYtNWJFWWRrb3RKNVp2UkFoUVhsWWFiNTNfckRN?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "13/12/2026 05:46",
-          "timestamp": 1797151606
-        },
-        {
-          "titulo": "Rio Grande será cidade-piloto de acordo inédito no Brasil entre Prefeitura e Fiocruz para fortalecer a saúde das mulheres pescadoras",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVTdKbTFmdXNmampCTmZsRTc2d0NwaXVQTUdmMjUzaFg4QkdaRlpzMllFRnZzcVc4aE1SRFNCdmV2bTJqc1N5TnJaSnFnNVE4ZzNkOFNFU2h2anJ6aGs2QllWSkh1eTJFMVAwam42eWlZODMxZXlrNU5wQzdmb3NuS29rSFJnTVhsTndfZW1rbUQzbkNUTFdBQS1TanZtWUs2MHBSby1YVmFMbFNvdWladnhpS2N2b1JXNkpmUzcwNUQ2ZnJXRmVDcWQ2QTJXMXgwUWwxVk5XbEJZTEhsYjNnRzRHRFdjaW12UWp4WFVLVUNQUUFzbTZXNTlFRFBUVUtKZHlPYTNXZEE0aHVYdUVkR2lPUUxJUDZENm05RHlkbkZXenNRdkNN?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "12/11/2026 05:00",
-          "timestamp": 1794470400
-        },
-        {
-          "titulo": "Zé Nunes. . RIO GRANDE: Parceria pelo Cassino\n\nRecebemos a visita do vereador Nando Ribeiro, de Rio Grande, para uma conversa sobre as demandas da região. Nossa parceria já rendeu também na emenda de R$ 100 mil para o posto médico do Cassino, que vai ajudar em projetos laboratoriais.\n\nVamos seguir juntos, caminhando lado a lado e trabalhando para cuidar das pessoas. 🤝\n\n#mãosàobra #riogrande",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTEx2Xzh0VEpDdkVxT05QU2M4eDZ5ZHNGQWt2YldRSWpYcTFkTXp5N2JHSURqMGhncmhlUHVfV0pZbGhQa2NMZHBQQjYyWmd6eGFEY2RDek1IZk5wR2tXYS1Mb3NCRnRrbG9WeVhoaS1tcnF3WFgzODZMOTZyT3ZwOU5UZTRDQXJWaE9GS0w4VExqaTFlUEFpbWxoejZ0eEpVNGVNZFVNLURZVWdtMWdwUG1nSG1reTNEdzV2NDJoSnBxOUc1S2stWV9NeEIyYmIwbHpRaS1FMTBSYnFsZEtB?oc=5",
-          "fonte": "Facebook",
-          "data": "05/11/2026 05:00",
-          "timestamp": 1793865600
-        },
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT0hSTktaRU53aDNTUGJOUDlOZWhuVXhuWGdpYkVWM0NDdk54UXI1SGZITDdkSGdhMnM2SWFSVWJiRGhucTh0VV9fM3hYX2tzNDR2TFFtcTR4bEpvUjA2S3dHbDlRWUNCY1FaTWZ5Vjd6cFhjOFlkWTROSDBJcWE2dk9SMUE3ZkZzdTQta0hoUnczeTV6a0Uwdjl3bmh5NlhDTU1ucmJPajNLV3JtWllUcVZCSEktNWNWTXllNi1NSGxCeGxKbjlXdUprdV9MMGVPb3Y5TG9QVzA0RGt4aEtrR3JOellkb3dfajlRcEtyUUZUQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "22/09/2026 04:00",
-          "timestamp": 1790060400
         }
       ]
     },
@@ -413,18 +378,18 @@
           "timestamp": 1793257200
         },
         {
+          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
+          "fonte": "Instagram",
+          "data": "14/10/2026 04:00",
+          "timestamp": 1791961200
+        },
+        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
-        },
-        {
-          "titulo": "Duas forças. Um compromisso com o Rio Grande do Sul. Ronize, para Deputada Estadual. Covatti Filho, para Deputado Federal. Uma parceria que une a força do nosso interior, a defesa de quem produz e a busca por mais oportunidades para o nosso estad",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBENG5mZDRuYTB4dlRER1pfSTJmdEhWdk1hQl9lM1NseDdJREUyZkYwVTEzRHBWQW5vQS1GZl9IN0Y2cXVpaHBHYktvekNPdFZ1Y0E?oc=5",
-          "fonte": "Instagram",
-          "data": "30/08/2026 04:00",
-          "timestamp": 1788073200
         },
         {
           "titulo": "candidato nilton machado | eleiçoes 2026",
@@ -608,9 +573,16 @@
       "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796284800,
+      "ultima_noticia_ts": 1796323814,
       "ultima_noticia_data": "03/12/2026",
       "atividades": [
+        {
+          "titulo": "Fabio Costa e Marciley Lessa encaminham à Câmara projeto de estágio remunerado a jovens de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3BfX194aTlBODJwcVF5NTg3eXdLOURaVnVyWVpKTzFpVU5BNE9hVlB4ampRckd4SFNpT2dDUjFvRmJ4X3Y5em9KWFNuQnNYYzFMVE1SQkk3UFpFS2k0Y2JCblNkZ3ZXWWZUVjV1WHpOYWxjTWotaU1DcHUxWml4WjktdGZRb1lJUHJLOWhoeW1PVzhoaUJEWUR4QWlpX3o1aWpfbHlGVld3Q0NiOFVSTERDeTdzSlI2XzRSakFqRU1uSDRKVkpwcVZ6dzVvdGtoQ21hYQ?oc=5",
+          "fonte": "O Diário 24H",
+          "data": "03/12/2026 15:50",
+          "timestamp": 1796323814
+        },
         {
           "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
@@ -624,13 +596,6 @@
           "fonte": "Jornal Atual",
           "data": "25/11/2026 17:05",
           "timestamp": 1795637114
-        },
-        {
-          "titulo": "Eleições 2026: Fabinho Ramalho (PL) é eleito deputado federal por Minas Gerais",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWG9PX0RhcmM2cXFySW51YnpRalI4N2ktQXZMM0Q3T1F3Rk5QSm9aTGdtZ25vMVQ0ak5kYUJINFRFZFEwZXZLZlVESWxMcDJUQlRLelNPb2hCUWJSV3ZyV2VqaDU4eGxISVF2d0JnMHo0TGg4QjFieG1NVXNyNVktUWp4Vk15T3NtSHhDUVIzXy1LT0huLUlNTVN4T3cwRkFmTWE5Qlp1cmxzM3dCYlU5bDJPYUhNQk9IWEJ2VkxzdFBwUUVPMkQ0RWIwMkRsMDV6bThiRXFHOWFWSlFYNTQxWk4tY2s3Z9IB9AFBVV95cUxPSkdNd0FkbFB3VGVJWnVuM2lhWGpHSllJWlljNGJBN2pBdmRYX3U2TVRseFl3UmlYanFjSlJEY29RbktxZFdDNU5VNGM1TVJlUmVGaUVMNkFGenVRRU1lWXJMRE5RaGgxQmJFNFpCOThuRmEwUkROTHhlX1lrblFvMUxyRW9ocVdtZ3UzNllIeGR0al9oLUFrNm1xSldJcU8xSGtrbHFlZ3dNUWtqU2NnRTB4V0RwalRGMFFKSW1pQnJVaE1jdlNoRWxLN2VZZkIzOGMyM1RwTE9vQzhvTzdWaWNuUkFtal9rTVZRd05lNDJvQnUw?oc=5",
-          "fonte": "G1",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
         },
         {
           "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
@@ -711,11 +676,11 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Salomão Moraes — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "04/08/2026 04:00",
-          "timestamp": 1785826800
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
         }
       ]
     },
@@ -861,17 +826,17 @@
       ]
     },
     {
-      "nome": "Ênio Duarte Fernandez Júnior",
-      "nome_urna": "Eninho",
-      "partido": "MDB",
+      "nome": "Ângelo Fernando Silva Ribeiro",
+      "nome_urna": "Nando Ribeiro",
+      "partido": "PT",
       "cargo_mesa": "",
-      "bens_declarados": "R$ 1.947.194,00",
+      "bens_declarados": "R$ 4,53",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Centro",
-        "Buchholz",
-        "Jardim do Sol"
+        "Parque São Pedro",
+        "Vila Maria",
+        "Getúlio Vargas"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -891,29 +856,43 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1794456247,
+      "ultima_noticia_ts": 1794470400,
       "ultima_noticia_data": "12/11/2026",
       "atividades": [
         {
-          "titulo": "Book Rave: balada em Tóquio troca a pista de dança pela leitura",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KMmJQWk9IMHlaWWtIeDR5MmNoRWRidjRsdlNEOVRla1FwTk13U3ktM1BlbFZKQk9YMF9oTnpkQWc2ZFFqdFF3ZXAzb3ozcVZIRjJWT05NQUlkM0VRRVJjaGp3YjlYdEtnaXg0OG5BTQ?oc=5",
-          "fonte": "Agora RN",
-          "data": "12/11/2026 01:04",
-          "timestamp": 1794456247
+          "titulo": "Rio Grande será cidade-piloto de acordo inédito no Brasil entre Prefeitura e Fiocruz para fortalecer a saúde das mulheres pescadoras",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVTdKbTFmdXNmampCTmZsRTc2d0NwaXVQTUdmMjUzaFg4QkdaRlpzMllFRnZzcVc4aE1SRFNCdmV2bTJqc1N5TnJaSnFnNVE4ZzNkOFNFU2h2anJ6aGs2QllWSkh1eTJFMVAwam42eWlZODMxZXlrNU5wQzdmb3NuS29rSFJnTVhsTndfZW1rbUQzbkNUTFdBQS1TanZtWUs2MHBSby1YVmFMbFNvdWladnhpS2N2b1JXNkpmUzcwNUQ2ZnJXRmVDcWQ2QTJXMXgwUWwxVk5XbEJZTEhsYjNnRzRHRFdjaW12UWp4WFVLVUNQUUFzbTZXNTlFRFBUVUtKZHlPYTNXZEE0aHVYdUVkR2lPUUxJUDZENm05RHlkbkZXenNRdkNN?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "12/11/2026 05:00",
+          "timestamp": 1794470400
         },
         {
-          "titulo": "❤️ Intenções do Apostolado da Oração – Setembro \n\nNeste mês de setembro, somos convidados a nos unir em oração 🙏 às intenções do Papa Leão XIV e do nosso Bispo Diocesano, Dom Jorge Pierozan. \n\n🌎 Intenção do Papa Leão XIV\n “Rezemos por uma gestão justa e sustentável da água, recurso vital, para que todos tenham igual acesso a ela.” \n\n✨ Intenção de Dom Jorge Pierozan\n “Rezemos para que os fiéis sempre reconheçam na Sagrada Comunhão a presença viva do Ressuscitado: força, alimento e remédio para os nossos dias.” \n\n Que neste mês nossas comunidades permaneçam unidas em oração, fortalecidas pela Eucaristia  e comprometidas com o cuidado da vida e da criação. \n\n❤️‍🔥 Apostolado da Oração\n⛪ Diocese de Rio\n Grande – RS",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbjdFbXlQUkZnMmlhZzkxWFRaajFLZEprMlhLZC1ndGpFWGI1Y2FVV0cxekdXMlpSWFBrQTVxeWJrNllUcWZGVklaRXhJM1VsNVVQQ0tGdWZUcHVKLVV4aWh0SW9XYnYwU2hCS0kzQ1l4TUp0Rm9rcTYxaUVIb084b2JwQUR4TDdLT2Zyb2NkR3JxX1FLWDBOVlp4MlZ5dFc5LWJjMmloa0U1R0RyWjB0VlQwZGYzRFJGWHR2SGdKUHZiRG5NSTkwMk5KczBXQ3ZpQWlDeFdrbEpsUnlLaVBkTHZnRER5OTk0aF9md0Y4TnFaVU1sdThZSg?oc=5",
+          "titulo": "Zé Nunes. . RIO GRANDE: Parceria pelo Cassino\n\nRecebemos a visita do vereador Nando Ribeiro, de Rio Grande, para uma conversa sobre as demandas da região. Nossa parceria já rendeu também na emenda de R$ 100 mil para o posto médico do Cassino, que vai ajudar em projetos laboratoriais.\n\nVamos seguir juntos, caminhando lado a lado e trabalhando para cuidar das pessoas. 🤝\n\n#mãosàobra #riogrande",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTEx2Xzh0VEpDdkVxT05QU2M4eDZ5ZHNGQWt2YldRSWpYcTFkTXp5N2JHSURqMGhncmhlUHVfV0pZbGhQa2NMZHBQQjYyWmd6eGFEY2RDek1IZk5wR2tXYS1Mb3NCRnRrbG9WeVhoaS1tcnF3WFgzODZMOTZyT3ZwOU5UZTRDQXJWaE9GS0w4VExqaTFlUEFpbWxoejZ0eEpVNGVNZFVNLURZVWdtMWdwUG1nSG1reTNEdzV2NDJoSnBxOUc1S2stWV9NeEIyYmIwbHpRaS1FMTBSYnFsZEtB?oc=5",
           "fonte": "Facebook",
-          "data": "01/09/2026 04:00",
-          "timestamp": 1788246000
+          "data": "05/11/2026 05:00",
+          "timestamp": 1793865600
         },
         {
-          "titulo": "A transferência do controle societário da Usina Termelétrica Rio Grande (UTE) foi garantida, na manhã desta terça-feira (24), após o parecer favorável dos dois desembargadores federais da 3ª Turma do Tribunal Regional Federal da 4ª Região (TRF4). Luís",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R25keExWaksxNkl4bVZoZkNKUmRXUnF0cjdqcDJTUXFZMl8yTGExd1o2a3d1ODhrUXFjeHNZdVZ6YTFlaFhyV2lwMlN0WHlDNUE?oc=5",
-          "fonte": "Instagram",
-          "data": "24/03/2026 04:00",
-          "timestamp": 1774335600
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
+          "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT0hSTktaRU53aDNTUGJOUDlOZWhuVXhuWGdpYkVWM0NDdk54UXI1SGZITDdkSGdhMnM2SWFSVWJiRGhucTh0VV9fM3hYX2tzNDR2TFFtcTR4bEpvUjA2S3dHbDlRWUNCY1FaTWZ5Vjd6cFhjOFlkWTROSDBJcWE2dk9SMUE3ZkZzdTQta0hoUnczeTV6a0Uwdjl3bmh5NlhDTU1ucmJPajNLV3JtWllUcVZCSEktNWNWTXllNi1NSGxCeGxKbjlXdUprdV9MMGVPb3Y5TG9QVzA0RGt4aEtrR3JOellkb3dfajlRcEtyUUZUQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "22/09/2026 04:00",
+          "timestamp": 1790060400
+        },
+        {
+          "titulo": "Corsan entrega obra histórica e leva água tratada ao Corredor do Mel, em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3g1VGMxSUV1X3FlWEdOOVZ4WWgzdEhGYVBpb2hPQ0thSDRyUEFaeHBNNXp1WXUxS1ZselQ4MHJyRkxMcVZESXNQSkJqVG5adm8tY0ZvNTVXR1ptSHlHZXJEQy1xTlFidXV0bkVQZVp2NzFRVzc5ZmJRdk1wb2cyb1Zsc3hSeU44c1UzWEU5OTBVTEZwUEZJNzY5amstb0xFR0xfYWkzajZMdzNTX1E?oc=5",
+          "fonte": "CORSAN",
+          "data": "15/06/2026 04:00",
+          "timestamp": 1781506800
         }
       ]
     },
@@ -1029,13 +1008,6 @@
           "timestamp": 1793692800
         },
         {
-          "titulo": "Qual o número de Maurício Repolhinho, que concorre a deputado federal no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWpISVJUUV8ta094NVhnaGhFS1FVNTBiWmJDOTVLZ0ZhX3VtVkhybVEyMG82Wk0zQnhYUFlFVElVMTgteGx6TE5hcC1TUzZuaXBzbEtsbTgxUUFIV1A2WEdSelVfY1VRS0VUTDk4UnNBNnRFckRzN0lZRVRQa2MtZnNaOFZsR01ydEZCbnhrc2haTGl3d0pDZlp6V3R2RExMMFNwVzg1d2VsMmI3U2ZEVWhhQ3Y5S1JLZ0R1WVJrb3N5clZUVlE?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
-        },
-        {
           "titulo": "🗳️ 𝗘𝗟𝗘𝗜𝗖̧𝗢̃𝗘𝗦 𝟮𝟬𝟮𝟲: 𝗣𝗦𝗗𝗕 𝗔𝗣𝗥𝗘𝗦𝗘𝗡𝗧𝗔 𝗖𝗔𝗡𝗗𝗜𝗗𝗔𝗧𝗨𝗥𝗔𝗦 𝗔 𝗗𝗘𝗣𝗨𝗧𝗔𝗗𝗢 𝗙𝗘𝗗𝗘𝗥𝗔𝗟 𝗡𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗗𝗢 𝗦𝗨𝗟 A Folha do Nordeste apresenta informações sobre as candidaturas do Partido da Social Democracia Brasileira (PSDB) à Câmara",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mdkJTb0h4TnZkdUt6WTBDNGhFRHA1MGlDSkp2aXAya2VNS1RFRFdOaU1hN1BWako5LTdsMFpRYXFXczlPVnBkZk1tNHBYWlJuSGc?oc=5",
           "fonte": "Instagram",
@@ -1055,6 +1027,13 @@
           "fonte": "GZH",
           "data": "22/12/2025 05:00",
           "timestamp": 1766390400
+        },
+        {
+          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
+          "fonte": "Instagram",
+          "data": "08/07/2025 04:00",
+          "timestamp": 1751958000
         }
       ]
     },
@@ -1545,12 +1524,12 @@
   ],
   "ultimas_movimentacoes": [
     {
-      "titulo": "Ciclovia do Bolaxa recebe o nome de Luciano Veiga Macedo",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQWxZYzNHYUJ6TnlLYXF1LVpVdEphWFlrNV9zcjZvWWx5blRZYUViU210TEt5dDljYlRkLUt3WDNCUEpXOHVkUk1adGJpVnBZb2gxV2JFdXVPMVVpUXJET25lMVprLVJ2M093N1JJbzVWWTk4MGFPZ2NMN0thb3NreHNQendpSHJtZlQ4Y3RNS3NLUGM?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "15/12/2026 18:10",
-      "timestamp": 1797369057,
-      "politico": "Renatinho Gomes"
+      "titulo": "Nossa posição contra a Zona Azul!",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTTNYNkFtWThJTHhLUWFENlJEMmlNMFRsenI5Q25GRThhYlk1c25VcjlKZFA0V0ROTW1jNklrRVZOOVBPUE5TanpkRDNfaW5PMFY0ekJB?oc=5",
+      "fonte": "Instagram",
+      "data": "15/12/2026 20:34",
+      "timestamp": 1797377666,
+      "politico": "Eninho"
     },
     {
       "titulo": "Marília Tavares integra EP002 do projeto Cabbana, já disponível no YouTube",
@@ -1559,14 +1538,6 @@
       "data": "14/12/2026 16:42",
       "timestamp": 1797277330,
       "politico": "Lary"
-    },
-    {
-      "titulo": "Último Mutirão da Cidadania do ano apresenta serviços para o veraneio e renovação da frota de veículos",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTTZvejRSNTNUTmhRNUdEWjZmeVFiR1NXbDRWcWl6NXFBYjE2cE1jSnhLSERueWZnLXVHa0RUeTdKVS1zVnY5SWdKTHVLclZidlgwcEtJSlRmMlEzWjh5VXpkTHM4aTJiNXV0SjhFUEIxLVlNcUhnb2t6VWRGWV9DeUduT2NBbXBtcFF2MC0zUW1VUlRBOExJMFUyLUtYWE81bmlLS1pXbTRaVVNKbWVEMi1IUU1OTDdPVk1DRlNBc3FJQ1RfZFFPbGM5UFpWQU5tWUtNcjFPQW00YjBfVl9ERmZ2LS1mRko4VkRpT1VpVkZ6dm5Kd3R1N0FGQkgzNmYtNWJFWWRrb3RKNVp2UkFoUVhsWWFiNTNfckRN?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "13/12/2026 05:46",
-      "timestamp": 1797151606,
-      "politico": "Nando Ribeiro"
     },
     {
       "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
@@ -1583,14 +1554,6 @@
       "data": "10/12/2026 20:20",
       "timestamp": 1796944818,
       "politico": "Professora Denise Marques"
-    },
-    {
-      "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "08/12/2026 17:29",
-      "timestamp": 1796761754,
-      "politico": "Renatinho Gomes"
     },
     {
       "titulo": "E eu que agora sou cidadã Rio-Grandina, gente?! ❤️ Que alegria encontrar vocês hoje nessa cidade que eu amo e receber esse título ao lado do meu amigo e companheiro @henriquefontana13! Obrigada ao vereador Glauber Nunes Pedroso pela iniciativ",
@@ -1633,12 +1596,28 @@
       "politico": "Laurinha"
     },
     {
+      "titulo": "Fabio Costa e Marciley Lessa encaminham à Câmara projeto de estágio remunerado a jovens de Iguaba Grande",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3BfX194aTlBODJwcVF5NTg3eXdLOURaVnVyWVpKTzFpVU5BNE9hVlB4ampRckd4SFNpT2dDUjFvRmJ4X3Y5em9KWFNuQnNYYzFMVE1SQkk3UFpFS2k0Y2JCblNkZ3ZXWWZUVjV1WHpOYWxjTWotaU1DcHUxWml4WjktdGZRb1lJUHJLOWhoeW1PVzhoaUJEWUR4QWlpX3o1aWpfbHlGVld3Q0NiOFVSTERDeTdzSlI2XzRSakFqRU1uSDRKVkpwcVZ6dzVvdGtoQ21hYQ?oc=5",
+      "fonte": "O Diário 24H",
+      "data": "03/12/2026 15:50",
+      "timestamp": 1796323814,
+      "politico": "Fabinho"
+    },
+    {
       "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
       "fonte": "Folha de S.Paulo",
       "data": "03/12/2026 05:00",
       "timestamp": 1796284800,
       "politico": "Fabinho"
+    },
+    {
+      "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
+      "fonte": "Instagram",
+      "data": "26/11/2026 05:00",
+      "timestamp": 1795680000,
+      "politico": "Lary"
     }
   ],
   "mural_bairros": [
