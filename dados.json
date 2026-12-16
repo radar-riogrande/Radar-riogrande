@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "16/12/2026 às 16:32",
+  "atualizado_em": "16/12/2026 às 17:34",
   "agenda_camara": [
     {
       "data": "16/DEZ/2026",
@@ -1434,13 +1434,6 @@
           "timestamp": 1768982400
         },
         {
-          "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2026 05:00",
-          "timestamp": 1767340800
-        },
-        {
           "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
           "fonte": "GZH",
@@ -1460,6 +1453,13 @@
           "fonte": "Facebook",
           "data": "08/12/2025 05:00",
           "timestamp": 1765180800
+        },
+        {
+          "titulo": "» TCE-RS realiza o 15º Encontro de Controle e Orientação em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmljNS1LZTh3bk42cE16NjV0amdIOUMwVHNIMmxfN3BlOGdWeHVEMl9sTTN3TjdDUnNXaUF5NS1MdDJQODNvUFlSdkJLVmZ3blA2clVZWGtJTm1UOUtYekxEZDhCMTVWb3MxSTBISnVySXQyZGtXeXdrNVM0S3ZGUWpsWkZPMHQwcWdPQ1MzXzZ2RkV2S19RSlQ2cTZuQQ?oc=5",
+          "fonte": "TCE-RS",
+          "data": "09/10/2025 04:00",
+          "timestamp": 1759993200
         }
       ]
     },
