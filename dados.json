@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "16/12/2026 às 15:37",
+  "atualizado_em": "16/12/2026 às 16:32",
   "agenda_camara": [
     {
       "data": "16/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1797419280,
-    "data_hora": "16/12/2026 08:08",
-    "politico": "Nando Ribeiro",
-    "titulo": "Rio Grande inaugura primeiro CRAS do Balneário Cassino",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHhrSEZ5V0drOHoxdUNXdUd0ZmlWNi1TU05nTUVhMV9RdS0wal85bkZidFl2TDg5bER5bXd5dXF5YmU0bFlOTVhnQTh4UGxLdV9RcmNrdlo3X3BPazVvZkRoX2pveTdIWE8wSEl4eUVWTkdEbVljbzBzdGJlUmZEZTktXzhxNGpRMGs1NXQyV1lkb2h4YXdESEhOLWtYc245Y2MtQ0JCeWoxYWM5S3B1ZXNhQXpIZktIdjd6X3hIeVVDNzA?oc=5"
+    "timestamp": 1797449490,
+    "data_hora": "16/12/2026 16:31",
+    "politico": "Juquinha",
+    "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5"
   },
   "executivo": [
     {
@@ -50,9 +50,16 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1789196400,
-      "ultima_noticia_data": "12/09/2026",
+      "ultima_noticia_ts": 1792566000,
+      "ultima_noticia_data": "21/10/2026",
       "atividades": [
+        {
+          "titulo": "Prefeita sanciona leis que autorizam mais de R$ 167 milhões em investimentos no Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb3d2em84YTdxaFdES1pXTjM2bFpiLVhTR2VSLVd5cU0weXpYQ2tVNWtBZVNvd1pQU0hRM004WHc1U05SQmJjVkhYbm1oWTZ2MkM4dnlkMXBTRm9IY1J0QWpGZGlHWk9FUEx0cmV4QzNWRjJFbzZYbS1SZ2EzOFJRZkhRZ1BYbmZ1ZFNqVF9BWjZ4bHF2a24yYWlSd3BRSWhjdE9FSjNFMHk5TjJtRVpKNTU5bEVOMkdEWUd4RkdpWmVydGNBYUFoM2tkaGtJZVV6QTZrbGdCRjlkMms4eWo4eVZvaWIzS1djZ0k1Nw?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
         {
           "titulo": "🏭 Mais desenvolvimento e novos investimentos para Rio Grande\n\nA prefeita Darlene Pereira participou nesta sexta-feira (11), da cerimônia de assinatura do contrato de cessão de uma área no Porto do Rio Grande para a CMPC Celulose, destinada à implantação de um terminal portuário para movimentação e exportação de celulose.\n\nO ato ocorreu no Instituto Federal do Rio Grande do Sul (IFRS) – Campus Viamão, com a presença da ministra da Gestão e da Inovação em Serviços Públicos, Esther Dweck, e demais autoridades.\n\nO empreendimento prevê um investimento de mais de R$ 1,5 bilhão no Rio Grande e a geração de mais de 1.200 empregos, fortalecendo a economia e abrindo novas oportunidades para o Município e para a região.\n\n▶️ Assista!\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra o local onde foi realizada a assinatura do contrato, com a presença da prefeita Darlene Pereira e de autoridades federais. São exibidos momentos da cerimônia e da assinatura do documento",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbklRMDlJaDJSU2tKT21IMklDTG1fUEZ1WUpabWRUUWNrVURwUVRZYU1SNGhDbjZ1dl9CQWFaU2RKV2JtM3VlaHlzLVJMVmc0aHEweEUwekZMV0xLUjJRekpOOVdfaU4xUVlGMnFaRHpQLUQ1OUp2OTM0ZE15bkhxdjMwUXQwMkhHS2xDQW9QUzI4eElfSmYtY2l6b0JweDNvTlVZQm5wZVZjY0ZLektCdjNZYVBZUmFOMTA2TFBhNWtHY04waGFZVUpQNkVTRUp6WlZtUFdlMThYV3V6U1ZudVdkbkYyVlE?oc=5",
@@ -80,13 +87,6 @@
           "fonte": "CORSAN",
           "data": "08/07/2026 04:00",
           "timestamp": 1783494000
-        },
-        {
-          "titulo": "No Salão Nobre da Prefeitura, Rio Grande oficializa primeira mulher eleita prefeita na sua história - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcmxkV25uV1dMOGNnQmxzY00ydjQ1Y0tyNnh0a0piUHBDNDlpS0JGd0duMDF3ZkhaWFdUeDdUWXB5THlaV1dxdkxSWF9hOFlOVm80cG5ER2F3X0YxaDJ0N2ltQTJlZG13YV95VUhKWUE0X05ZSWxqVndMTkRJRWpGdkNpX2Y2UkFWNjd1WEtPamFLRVI1UUVUSmFFRFZRZElkMTBQdFRRdFhDc1EzSVZrRTZXbnFWaVpRUkJSemwzT2d4aGdVaUE4VjJ3ZG9YY0pHRkpyTmxTX0Vzd1FxN3Etd2Y5UVQ?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -152,6 +152,76 @@
     }
   ],
   "vereadores": [
+    {
+      "nome": "Rubilar Borges Tavares Junior",
+      "nome_urna": "Juquinha",
+      "partido": "PSB",
+      "cargo_mesa": "2º Secretário (2026)",
+      "bens_declarados": "R$ 181.834,50",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "16/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://vereadorjuquinha.com.br/wp-content/uploads/2023/07/about1.png",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797449490,
+      "ultima_noticia_data": "16/12/2026",
+      "atividades": [
+        {
+          "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
+          "fonte": "Clube Notícia",
+          "data": "16/12/2026 16:31",
+          "timestamp": 1797449490
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Juquinha (PSB)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC05VFc0Tkt0a09qY3NNZU5hdS1YU3pITmJzWE1kYzMwRHlFNmYyWVVlNWN0Q0h3bG1ERzBYR1o1Y0UtQmFvb21FV01jT2FHZWY0TWw1bTJBX0UtQmdyY1Vub3N0VUJLYTNpby1rLXE5RE9zYWxnekRhdVc5R2xwQWFKMlB5WjV6ZDVxREdYeFB3djVRYUhkeUR2QUdlZlN4M2FlVXJyNGY0NkYw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Incêndio atinge Monte do Galo, em Carnaúba dos Dantas",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFhOQTNyaFl2SlN4VEtEUk5YMXc0WFQydmIzYmZWRU9vc2lpMFlQbHQtUkdQaXNKNlJ4Qi10a0xsR1NKU011dkUxR2l4Y0VUV0ZoQWNWenY2aXZkUDE2blJBVmFiazdBc0xuVGZrOXd6bTZGbmtkQ1J4X1ZCS0tDaml5N0hoQWFKTzZyYnZsOFZCZV8yM1F5cDllblZnNVZuQ2FydzFJcWNVM3BFNVdDQUhPRXhBTmhfMGd6Y2Rn0gHMAUFVX3lxTFBMNUpuZnV0Y3M0RmNHcTg0d2R2alpERkFRVWRkaFhteXhVNktMRUZLc185VUt5c3hYX1EzdnNZUUxUcUNmcTNOT0dYYTZadzdyUnJ3Q09lWFZyTEtTM3A3Z0ZLYWlIUTh0b3VGQU8yRWF0ZFVWSVFfTXlMQ1RfMGt3VUJKd2JjRUxhcF9ENTBTb0hjaG5BWEhuTFRYcFlQVnJxdjl0TTRHY2NibS04ZGNNVkV6ODk1SVhzNkVBaU0xMmJDbHhHOENSQnRTdg?oc=5",
+          "fonte": "G1",
+          "data": "18/10/2026 04:00",
+          "timestamp": 1792306800
+        },
+        {
+          "titulo": "Juquinha Psb. . Uma tarde que vai ficar para sempre na memória!\n\nNo nosso amado Cassino, vivemos um bandeiraço cheio de energia, alegria e, acima de tudo, muito carinho da nossa gente.\n\nCada sorriso, cada abraço e cada palavra de apoio mostram que estamos no caminho certo. É nas ruas, olho no olho, que sentimos a força da nossa comunidade! 🙌\n\nA caminhada continua, com o coração cheio de gratidão e ainda mais vontade de lutar pela nossa gente.\n\nSeguimos juntos! JUQUINHA É DAQUI! 4️⃣0️⃣8️⃣0️⃣\n\n#vereadorjuquinha #deputado #bandeiraço",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGYxSHotVWNlX2VXWFE0cEsyazhXZXBITDVCUkxYS09lZTNFZHdnb1l0a1M4emhRcHdWRFhhR2RCZXpVWExROTFIRU9XVVNVNDJtclI4R0pYNXhtNmNqZ0hQTmcyX215QkZUSXA3TWJxSk5QMW4zeUV4cGtuOG4yRVk0dkVab2dkMU1wV2ptN29QaDZUSE9yUzdMYzZZNmVGYWF3dm5fQ1VsVnFaYVRSZ3V1dFZsZkNQQk5ibE9YSFpOMjdjYXMyMkR0Yl8zcmdmU3ExVU1wWFlWd1V1RFMwYTVIcw?oc=5",
+          "fonte": "Facebook",
+          "data": "06/09/2026 04:00",
+          "timestamp": 1788678000
+        },
+        {
+          "titulo": "Quem é Juquinha, candidato a deputado federal pelo Rio Grande do Sul nas eleições de 2026",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNy1CVFF4Uk5fQjhTa2lSUWpvamhPdTlGR21ZV2FNOGdMZ0J1bUQ4M2xLSnVUZVFpaWxxMnhydGF6Wnkyc3pac3dla0d3Q3hDQkY2eUQzN1JkN0c4enpkbjE2amNJTmtVVDhuQkhkaGh6SjBpZ1NIS2phaVRBM2k5ejJ3YlRyNzk1SnIzTElBSVpydjc2N2xMSlkxQXg3SE5kbDNMWlFiaHFOblZZQ3Q5TlFwVl9ORmg1cDh2dktmVURQbzZDc1pWNEVYLUFWcU90VmVGRGR2RUxhTkVCNGc0RnpyOFJfdEx1Nnc2UldwRWRacDV6UWVlTWtkMTlMWXVYWXYzVzV0UzN6VF9ER3ltT01BQQ?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 12:35",
+          "timestamp": 1786894521
+        }
+      ]
+    },
     {
       "nome": "Ângelo Fernando Silva Ribeiro",
       "nome_urna": "Nando Ribeiro",
@@ -548,11 +618,11 @@
           "timestamp": 1796410380
         },
         {
-          "titulo": "A técnica de enfermagem Paula Piva, que há 20 anos dedica sua trajetória ao cuidado dos pacientes da Santa Casa do Rio Grande, recebeu um Voto de Louvor na Câmara Municipal do Rio Grande, concedido pelo vereador Rogério Gomes. A história do Si",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VRE41ZDI1S1NhZU9sQnN2QVNoOGl5UVVFemlIWXdURlI3X3VuNVdtV0Utc0syVGxyU1pNWFB3b0VVaWZPX0NMdi1TbVd5eVVoZHc?oc=5",
-          "fonte": "Instagram",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
+          "titulo": "🏛️ Prefeito em exercício debate pagamento de retroativos do Descongela Municipal com sindicatos\n\nO prefeito em exercício, Rogério Gomes, reuniu-se com representantes do Sismurg e do Sinterg, por solicitação da prefeita Darlene Pereira e do vice-prefeito Renatinho Gomes, para dar continuidade às tratativas sobre o pagamento dos valores retroativos previstos na lei do Descongela Municipal, aprovada em 31 de março deste ano.\n\nConforme informado pela Secretaria de Município de Gestão Administrativa, a empresa responsável pelos cálculos deverá apresentar um retorno até o dia 11 de dezembro. Após a análise da Administração Municipal, a previsão é de que o resultado seja encaminhado à comissão instituída por lei até o dia 29 deste mês.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição do vídeo: O vídeo mostra a reunião realizada na sala de reuniões da Prefeitura Municipal, com a presença do prefeito em exercício, Rogério Gomes, representantes dos sindicatos dos servidores públicos munic",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanZJeUEza3phbVNaOGl3T3IyV2ZJUi1XekNkUmxKZVpTUmVKbEJaZ0NEa09ORllMalRGclZqNEZKbWlmOVR2eGpxV0xiTmxFdVRpVjZ6SGJvZUpfNWVnMVlwNkNUbG1PYlRidmQ4YlVHMk9lRVBfUzJGUFg4cjVFN0dKTEIwdzc0SDBlQlkzWlFwV21MOVQyeTBtMmgyYjJKTnZMMnZMRGtqSjVIMGdVZUxwbUljNzBYcUtsbEprQW96UkEwekN4bWpya3E3UGZOQUtnR0RiWlNWODk4Mld2N3gtRWlaa3M0OG9Wb0xR?oc=5",
+          "fonte": "Facebook",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
         },
         {
           "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
@@ -683,11 +753,11 @@
           "timestamp": 1795680000
         },
         {
-          "titulo": "Eleições 2026: Fabinho Ramalho (PL) é eleito deputado federal por Minas Gerais",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWG9PX0RhcmM2cXFySW51YnpRalI4N2ktQXZMM0Q3T1F3Rk5QSm9aTGdtZ25vMVQ0ak5kYUJINFRFZFEwZXZLZlVESWxMcDJUQlRLelNPb2hCUWJSV3ZyV2VqaDU4eGxISVF2d0JnMHo0TGg4QjFieG1NVXNyNVktUWp4Vk15T3NtSHhDUVIzXy1LT0huLUlNTVN4T3cwRkFmTWE5Qlp1cmxzM3dCYlU5bDJPYUhNQk9IWEJ2VkxzdFBwUUVPMkQ0RWIwMkRsMDV6bThiRXFHOWFWSlFYNTQxWk4tY2s3Z9IB9AFBVV95cUxPSkdNd0FkbFB3VGVJWnVuM2lhWGpHSllJWlljNGJBN2pBdmRYX3U2TVRseFl3UmlYanFjSlJEY29RbktxZFdDNU5VNGM1TVJlUmVGaUVMNkFGenVRRU1lWXJMRE5RaGgxQmJFNFpCOThuRmEwUkROTHhlX1lrblFvMUxyRW9ocVdtZ3UzNllIeGR0al9oLUFrNm1xSldJcU8xSGtrbHFlZ3dNUWtqU2NnRTB4V0RwalRGMFFKSW1pQnJVaE1jdlNoRWxLN2VZZkIzOGMyM1RwTE9vQzhvTzdWaWNuUkFtal9rTVZRd05lNDJvQnUw?oc=5",
-          "fonte": "G1",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
+          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
+          "fonte": "Prefeitura de Iguaba Grande",
+          "data": "28/10/2026 04:00",
+          "timestamp": 1793170800
         },
         {
           "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
@@ -966,13 +1036,6 @@
           "timestamp": 1790665200
         },
         {
-          "titulo": "Rogério Gomes é empossado Presidente da Câmara Municipal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFRzQW1vMGRqWXg0Y0NxTGE3WkNpam1OQWNxYWRMTi1vWFJyZVotdTVDZEtoSVBMTUF1UjFfNFdwdmJJMkozbmhNdUFiZ1lpemx6dHczNWJQRUFSSmV5X1RhajUtRUdpZmw5bG93MU9vMnBRNXRIMUZWM2U2UG9rZzRZTnJZVzd1RkpHQUw1eUNXeW5ORHRIZTFHVkVQYTYxYjhoWjhR?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2026 05:00",
-          "timestamp": 1767340800
-        },
-        {
           "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
           "fonte": "GZH",
@@ -985,6 +1048,13 @@
           "fonte": "Instagram",
           "data": "08/07/2025 04:00",
           "timestamp": 1751958000
+        },
+        {
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
         }
       ]
     },
@@ -1323,55 +1393,6 @@
       ]
     },
     {
-      "nome": "Rubilar Borges Tavares Junior",
-      "nome_urna": "Juquinha",
-      "partido": "PSB",
-      "cargo_mesa": "2º Secretário (2026)",
-      "bens_declarados": "R$ 181.834,50",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Querência"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "16/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://vereadorjuquinha.com.br/wp-content/uploads/2023/07/about1.png",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1788678000,
-      "ultima_noticia_data": "06/09/2026",
-      "atividades": [
-        {
-          "titulo": "Juquinha Psb. . Uma tarde que vai ficar para sempre na memória!\n\nNo nosso amado Cassino, vivemos um bandeiraço cheio de energia, alegria e, acima de tudo, muito carinho da nossa gente.\n\nCada sorriso, cada abraço e cada palavra de apoio mostram que estamos no caminho certo. É nas ruas, olho no olho, que sentimos a força da nossa comunidade! 🙌\n\nA caminhada continua, com o coração cheio de gratidão e ainda mais vontade de lutar pela nossa gente.\n\nSeguimos juntos! JUQUINHA É DAQUI! 4️⃣0️⃣8️⃣0️⃣\n\n#vereadorjuquinha #deputado #bandeiraço",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGYxSHotVWNlX2VXWFE0cEsyazhXZXBITDVCUkxYS09lZTNFZHdnb1l0a1M4emhRcHdWRFhhR2RCZXpVWExROTFIRU9XVVNVNDJtclI4R0pYNXhtNmNqZ0hQTmcyX215QkZUSXA3TWJxSk5QMW4zeUV4cGtuOG4yRVk0dkVab2dkMU1wV2ptN29QaDZUSE9yUzdMYzZZNmVGYWF3dm5fQ1VsVnFaYVRSZ3V1dFZsZkNQQk5ibE9YSFpOMjdjYXMyMkR0Yl8zcmdmU3ExVU1wWFlWd1V1RFMwYTVIcw?oc=5",
-          "fonte": "Facebook",
-          "data": "06/09/2026 04:00",
-          "timestamp": 1788678000
-        },
-        {
-          "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NDItUFZGY1psNTZZRlhyMlNFUkRpQndvRDhfS0R5b0RFNGNGc3d5S2k3dld1cEEtUmFCQS1RaXo4MWgtQ0RzWWN0NTQ0cG9xXzlpWXFn?oc=5",
-          "fonte": "Instagram",
-          "data": "15/08/2026 04:00",
-          "timestamp": 1786777200
-        }
-      ]
-    },
-    {
       "nome": "Rovam Simões Gonçalves de Castro",
       "nome_urna": "Rovam Castro",
       "partido": "PT",
@@ -1531,6 +1552,14 @@
   ],
   "ultimas_movimentacoes": [
     {
+      "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
+      "fonte": "Clube Notícia",
+      "data": "16/12/2026 16:31",
+      "timestamp": 1797449490,
+      "politico": "Juquinha"
+    },
+    {
       "titulo": "Rio Grande inaugura primeiro CRAS do Balneário Cassino",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHhrSEZ5V0drOHoxdUNXdUd0ZmlWNi1TU05nTUVhMV9RdS0wal85bkZidFl2TDg5bER5bXd5dXF5YmU0bFlOTVhnQTh4UGxLdV9RcmNrdlo3X3BPazVvZkRoX2pveTdIWE8wSEl4eUVWTkdEbVljbzBzdGJlUmZEZTktXzhxNGpRMGs1NXQyV1lkb2h4YXdESEhOLWtYc245Y2MtQ0JCeWoxYWM5S3B1ZXNhQXpIZktIdjd6X3hIeVVDNzA?oc=5",
       "fonte": "O Litorâneo",
@@ -1616,14 +1645,6 @@
       "fonte": "Grupo RBJ de Comunicação",
       "data": "05/12/2026 09:39",
       "timestamp": 1796474369,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "04/12/2026 15:53",
-      "timestamp": 1796410380,
       "politico": "Rogério Gomes"
     }
   ],
