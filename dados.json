@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "16/12/2026 às 05:50",
+  "atualizado_em": "16/12/2026 às 06:46",
   "agenda_camara": [
     {
       "data": "16/DEZ/2026",
@@ -50,9 +50,16 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1789196400,
-      "ultima_noticia_data": "12/09/2026",
+      "ultima_noticia_ts": 1794816000,
+      "ultima_noticia_data": "16/11/2026",
       "atividades": [
+        {
+          "titulo": "Projeto de acessibilidade “Inclui Rio Grande” é apresentado à prefeita Darlene Pereira",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTmxhYnd0NU9NM25xYWRZNGJUSHI1Q1N0NVlNSGEtbFdzazdpR25WVFQ0UGRaa0pyN3BVYjZGanYzSXpVN2MyYnhVb1V1MDRPcWtUZklNR2VzaGRrZ0s4bDVBamJhclVxbXRVbHNLeGtYeFA4bFVRSEQ2RHhxT2QzSkpVYkVLQ3FwUFdRSXBYcW1WVFAtRlRsME4zNDJNV3NadklWckNRUUlXdDU5Z0FaSG1vRTF5WHd3bzlseE5obGdNWW9UOUNFZHc2VWJJZlJUeXg5aHJEMHAzOERnVnIyQ2kxblpjRDIxNExqckJEZklTUFIzZ2stYQ?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "16/11/2026 05:00",
+          "timestamp": 1794816000
+        },
         {
           "titulo": "🏭 Mais desenvolvimento e novos investimentos para Rio Grande\n\nA prefeita Darlene Pereira participou nesta sexta-feira (11), da cerimônia de assinatura do contrato de cessão de uma área no Porto do Rio Grande para a CMPC Celulose, destinada à implantação de um terminal portuário para movimentação e exportação de celulose.\n\nO ato ocorreu no Instituto Federal do Rio Grande do Sul (IFRS) – Campus Viamão, com a presença da ministra da Gestão e da Inovação em Serviços Públicos, Esther Dweck, e demais autoridades.\n\nO empreendimento prevê um investimento de mais de R$ 1,5 bilhão no Rio Grande e a geração de mais de 1.200 empregos, fortalecendo a economia e abrindo novas oportunidades para o Município e para a região.\n\n▶️ Assista!\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra o local onde foi realizada a assinatura do contrato, com a presença da prefeita Darlene Pereira e de autoridades federais. São exibidos momentos da cerimônia e da assinatura do documento",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbklRMDlJaDJSU2tKT21IMklDTG1fUEZ1WUpabWRUUWNrVURwUVRZYU1SNGhDbjZ1dl9CQWFaU2RKV2JtM3VlaHlzLVJMVmc0aHEweEUwekZMV0xLUjJRekpOOVdfaU4xUVlGMnFaRHpQLUQ1OUp2OTM0ZE15bkhxdjMwUXQwMkhHS2xDQW9QUzI4eElfSmYtY2l6b0JweDNvTlVZQm5wZVZjY0ZLektCdjNZYVBZUmFOMTA2TFBhNWtHY04waGFZVUpQNkVTRUp6WlZtUFdlMThYV3V6U1ZudVdkbkYyVlE?oc=5",
@@ -80,13 +87,6 @@
           "fonte": "CORSAN",
           "data": "08/07/2026 04:00",
           "timestamp": 1783494000
-        },
-        {
-          "titulo": "No Salão Nobre da Prefeitura, Rio Grande oficializa primeira mulher eleita prefeita na sua história - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcmxkV25uV1dMOGNnQmxzY00ydjQ1Y0tyNnh0a0piUHBDNDlpS0JGd0duMDF3ZkhaWFdUeDdUWXB5THlaV1dxdkxSWF9hOFlOVm80cG5ER2F3X0YxaDJ0N2ltQTJlZG13YV95VUhKWUE0X05ZSWxqVndMTkRJRWpGdkNpX2Y2UkFWNjd1WEtPamFLRVI1UUVUSmFFRFZRZElkMTBQdFRRdFhDc1EzSVZrRTZXbnFWaVpRUkJSemwzT2d4aGdVaUE4VjJ3ZG9YY0pHRkpyTmxTX0Vzd1FxN3Etd2Y5UVQ?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -272,11 +272,11 @@
           "timestamp": 1794816000
         },
         {
-          "titulo": "O 6º Núcleo do CPERS/Sindicato esteve na sexta-feira (28.11) na Praça da Alfândega em Porto Alegre, participando da Etapa Estadual da 6ª Mostra Pedagógica do CPERS, um verdadeiro pulsar de emoções do que proporciona a educação pública. \n\nO projeto \"Presente Ausente – O Silêncio Do Bullying: uma proposta de instalação artística do 8º ano de tempo integral\", da Escola Alfredo Ferreira Rodriguês, de Rio Grande, foi o destaque dos anos finais do ensino fundamental. Coordenado pela professora Sara Pinkoski Luzzardi, e executado pelos estudantes Murillo Carvalho Vergara e Lucas Rodrigues da Silva, o resultado emocionou a todos, não só pela temática necessária, mas por mostrar o poder da educação pública e de qualidade na vida dos jovens. \n\nSete projetos do 6° Núcleo foram selecionados para participarem entre os 150 apresentados em todo o Estado, o que muito nos orgulha e faz de todos/as vencedores! \n\n#6Nucleo #CPERS #EducaçaoPublica \n\nLeia e veja mais fotos deste momento emocionante em https",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdG1mRXUwbElDRHQ1YWFLd0NqVGo1QXB4amNmdU0zX0h1VGhPUXpFZjV1U3JBemc4Qk96RFFpcUlfaWoxQnBpcnZPRkFHMkJXT2hyR3NieWYxUTNiM2RiZmtEcVJvS25xMFRVYS0yNzlnX0JvN0hvQ09RMHlGa0xnaVkzTHBjbGxnaENDTmhVQnNQTU9nb3Z5VHRhSi1hM0lCUV92ZFROdGFKQnc2RGdNQTI1emVleDhTQ1hSc3R5V0o5QWYxWWZyZFdWTkJ4Y2xuOWlrcXA3bjhjaksyQm1JUkhlWUppQlZLLWNjUDRYUlA0QQ?oc=5",
+          "titulo": "Galeria I\n\nAs aposentadas do 6° Núcleo do CPERS, realizaram durante os dias 21, 22 e 23.10, na sede do Núcleo em Rio Grande, a  Mostra Artística e Cultural, reunindo verdadeiras preciosidades produzidas por inúmeras colegas. \n\nA coordenadora do Departamento de Aposentadas(os) do CPERS, Sandra Regio, esteve presente, prestigiando os belíssimos trabalhos que iam da pintura ao crochê, artesanato e muito mais. Assim como a Diretora Geral Denise Correa Teixeira  e a diretora Vera Regina Costa Corrêa. \n\nForam dias de muita alegria, confraternização, diálogo sobre as lutas que cada uma enfrenta de forma individual ou conjunta, mas fundamentalmente de unidade e muita felicidade pelos encontros e reencontros.\n\nAgradecemos todas as aposentadas do 6° Núcleo, pelo empenho, dedicação e comprometimento para que tudo saísse perfeitamente lindo; e também a vereadora Professora Denise, que prestigiou o evento.\n\nO álbum completo está na página do Facebook do 6° Núcleo. \n\n#CPERS #6Nucleo",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTm53dkQ5clRhalVjUUdHNXpCYll0dGxuSFRXenVZdzJabTJWRWF2R3lSOGVmU096RGFVZV9ycl9oWWtKSXB0UjY0TGktOUJkdHdSbXJuNkFDQnM5dmI0TUZ2RnQxLVlqQ0VMY2loUGNvSDRsNlM1QnFmSmxBMW54Q0xKRk42b0gwZFRFS0Q3M2tvcU5jNGh3UXEtTTJrN29DX1lCZ1pqZUFkVk5UaWNuUml3SnF3bjh6Q3NhN3Zma2xLbnNseUlVMk9XR0xTc3d2RWRVWjRCTEstVGRhT2pnRzFGaWM?oc=5",
           "fonte": "Facebook",
-          "data": "01/12/2025 05:00",
-          "timestamp": 1764576000
+          "data": "24/10/2025 04:00",
+          "timestamp": 1761289200
         }
       ]
     },
@@ -329,13 +329,6 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
-          "fonte": "Instagram",
-          "data": "14/10/2026 04:00",
-          "timestamp": 1791961200
-        },
-        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
@@ -348,6 +341,13 @@
           "fonte": "GZH",
           "data": "16/08/2026 12:54",
           "timestamp": 1786895664
+        },
+        {
+          "titulo": "Uma bandeira nas mãos, um futuro inteiro pela frente. 💙💚🧡 Que a gente nunca perca a esperança de construir um Rio Grande melhor para quem está chegando. Foto @fredyvieira #BetoFantinel #Beto15500 PROPAGANDA ELEITORAL - ELEICAO 2026 RO",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHhqQTJGVjdJb0MtMEg1bGZYSzUxNkpQa1VXNTREcUlPM3pPV2kzYkd4V25tc1pxdzFpYi1ZM0o5T2ZqM29qMXZROG4wTWhYckE?oc=5",
+          "fonte": "Instagram",
+          "data": "16/08/2026 04:00",
+          "timestamp": 1786863600
         }
       ]
     },
@@ -471,6 +471,13 @@
           "timestamp": 1796401666
         },
         {
+          "titulo": "Laura, Laurinha. ❤️ Eu conheço essa mulher há muito tempo (não tanto assim, porque ela ainda é jovem kkkk), mas tempo suficiente para ter acompanhado uma caminhada que me emociona profundamente. Eu estava lá quando a Laura se apresentou pel",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VazE3bmVmUGszTE8wVWc2a2lBRExlNWZtLXZSRFpwUUZucWZoZ2lNZEZtZV9BSERBTFNPcmVTMkRMZE16YktVMWRqdDJrOGVIZmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
+        },
+        {
           "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
           "fonte": "Gama Revista",
@@ -483,13 +490,6 @@
           "fonte": "Correio Braziliense",
           "data": "20/07/2026 04:00",
           "timestamp": 1784530800
-        },
-        {
-          "titulo": "Os influenciadores Waguinho e Laurinha fazem o maior sucesso nas redes sociais. Naturais do Rio Grande do Norte, os papais do pequeno Nicolas Levi conquistaram, juntos, quase 8 milhões de seguidores ao compartilhar a rotina divertida da família. O pe",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqSzlpcjgwbC1kUEdoNTBMWkR0TE5BLWs5Z3RkQVZDWnRGaVJjSVJQZmFfVk1yYUpmUm81eTU1bmJEaXF0RDh6REtHOTBuc0sydklXM1Nn?oc=5",
-          "fonte": "Instagram",
-          "data": "26/05/2026 04:00",
-          "timestamp": 1779778800
         }
       ]
     },
@@ -697,11 +697,11 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Salomão Moraes — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "04/08/2026 04:00",
-          "timestamp": 1785826800
+          "titulo": "Rio Grande do Sul escolhe hoje deputados estaduais; acompanhe resultado da apuração",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQld6WkZ3U3hnNnVQWFBBcU10cW84VU9vQkZKT1ZnZWNSMFBmOG1pb3IxWjQ5TGJOMEdkaXNoRTBIT21xUkhSdnRNd0kyVTNLWENFUEtTTDhiRzZUZldORF9HSUlPcUxuMUw5aXJwMUQ0SWszWE1KaUVEWW9NaE4wQWpOMkFCSzVhNFNaY3F0ZFJtNGYz?oc=5",
+          "fonte": "UOL Notícias",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         }
       ]
     },
@@ -909,11 +909,11 @@
           "timestamp": 1790060400
         },
         {
-          "titulo": "Corsan entrega obra histórica e leva água tratada ao Corredor do Mel, em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3g1VGMxSUV1X3FlWEdOOVZ4WWgzdEhGYVBpb2hPQ0thSDRyUEFaeHBNNXp1WXUxS1ZselQ4MHJyRkxMcVZESXNQSkJqVG5adm8tY0ZvNTVXR1ptSHlHZXJEQy1xTlFidXV0bkVQZVp2NzFRVzc5ZmJRdk1wb2cyb1Zsc3hSeU44c1UzWEU5OTBVTEZwUEZJNzY5amstb0xFR0xfYWkzajZMdzNTX1E?oc=5",
-          "fonte": "CORSAN",
-          "data": "15/06/2026 04:00",
-          "timestamp": 1781506800
+          "titulo": "Concurso e atividades culturais marcam celebração do Abril Indígena na aldeia Goj Tánh, no Cassino",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRU9aaEVQNVhzN2pxZGlqTU5EVkVMWmQydWRudUtaNG1BXzdJMUVLdWNvUDdYU0RjV0tXSHJHWURjSXBVcEI5QU9tSHhWV2M3aEpSc1hWbHZMTklnWUdnTnZEU1c2RWs2NkRjMXN6QkZ2N1dsa2d0R1A2cGVLRmt4b1pORHRXZWhRYnk3c1hVVVRYbVV0QnR3c2M3TFE2WFZrRnpwdDExUVk1dVZFUVVOUUhONkdfbW11cEw4RjZiVWpMX3dWODQyZXdwMXpGUWlFYnJXTVRSTHVwZTFub3k2MlI5NlI4TVp5SXhJcVZSSzRGLVNoSElSRmVpaDc3N09sRVVr?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "16/08/2026 23:38",
+          "timestamp": 1786934305
         }
       ]
     },
@@ -1242,11 +1242,11 @@
           "timestamp": 1791183600
         },
         {
-          "titulo": "Em meio ao sucesso do SIFR 2026, sediado no Rio Grande do Norte, a ASSOBRAFIR foi até o estande do CREFITO-1 para agradecer pelo envolvimento e pela contribuição que tornaram possível a realização da 22ª edição do Simpósio de Fisioterapia Respiratória, Cardiovascular e em Terapia Intensiva.\n\nNa ocasião, o presidente do CREFITO-1, Dr. Flávio Maciel, reafirmou o compromisso do Conselho em apoiar iniciativas que fortaleçam a Fisioterapia e a Terapia Ocupacional em benefício da sociedade.\n\nDr. Flávio também reforçou a parceria entre o CREFITO-1 e as associações de especialidades, destacando o papel do Conselho na valorização, no fortalecimento e na defesa das profissões.\n\n#sifr2026 #crefito1 #assobrafir",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaFhOOE9GQUJoa2VwV3lwQTZEME02akF5Wjd5TUJvclpLYkYwazB5OGhncWN5TlhVU21zMHFxUnRha2Y2Q1FHd1k3bjdVdnlQc1gyQU5hdDZLM1lZQ09WNlo3RkNtZF83RFdRWmMyTEEzTjRKczAtYkxDQmc3eWZwcXgxM0ZUYVhSMWc0dHAxMzVtU1BTN1U5OHFuejNCM0RBSGNhM1ZBU0gyZEgzUHBLeFN2ZDhTOHhvbjdtZWp4TmtXSXNtcXRPcjgwZjl2dFJKb1RV?oc=5",
+          "titulo": "Agora é seguir em frente e continuar fazendo ainda mais pelo nosso Rio Grande.\n\nAmanhã é dia de votar 12333! 🗳️💙🧡\n\nGilmar Sossella para deputado estadual!",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWXFUeEFjYlBqbXY4ZmVnUHMyZmVlMi1DT0xNV0Uybl92a2ZEbWp0MWt0Sk5wQmswQ1pGZk44bUNxaTFSVzJBeGhaM1ZxS1F4aHRjNmlfT3c4c1Vjd2l6RjQ4ZDNlbWVqMHhDOWNjUTBoQ3ctdlNaU2s5T3c4cUY5bjVaaVJIYWE2X1hFdW1uTmluQjFlX2NhZExISXJVWWsxQkJyOFhkaVNRN0p3ZW9nMmF5OVZFOFJVNTBnNmVFSV9oNHlxZmh6NmE0RGlVeGJvQUZuWU1nS0V5VUJRb1Y4RWxySWE?oc=5",
           "fonte": "Facebook",
-          "data": "14/08/2026 04:00",
-          "timestamp": 1786690800
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
         }
       ]
     },
