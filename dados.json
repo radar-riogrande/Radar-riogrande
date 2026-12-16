@@ -4,13 +4,8 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "16/12/2026 às 00:37",
+  "atualizado_em": "16/12/2026 às 01:40",
   "agenda_camara": [
-    {
-      "data": "15/DEZ/2026",
-      "hora": "18h30",
-      "evento": "Sessão Solene de outorga de “Méritos Educacional e da Saúde”"
-    },
     {
       "data": "16/DEZ/2026",
       "hora": "18h30",
@@ -20,6 +15,11 @@
       "data": "16/DEZ/2026",
       "hora": "14h00",
       "evento": "Outorga de Voto de Louvor ao “Projeto Carmen da Silva”"
+    },
+    {
+      "data": "17/DEZ/2026",
+      "hora": "14h00",
+      "evento": "Sessão Especial alusiva aos “20 Anos do Curso de Educação Física da Univer..."
     }
   ],
   "ultima_atividade_imprensa": {
@@ -61,6 +61,13 @@
           "timestamp": 1789196400
         },
         {
+          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
+          "fonte": "GZH",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
+        },
+        {
           "titulo": "🎙️ Diálogo sobre o futuro da nossa região.\n\nA prefeita do Rio Grande, Darlene Pereira, participou ao lado dos prefeitos de Pelotas e de São Lourenço do Sul, do Painel Liderança em Foco, promovido pela Rádio Cultura Zona Sul, com o tema \"As oportunidades da Bacia Pelotas: compreendendo o impacto nos municípios da Região Sul\".\n\nO encontro reuniu lideranças para debater o potencial da Bacia Pelotas e as oportunidades que a sua exploração poderá trazer para o desenvolvimento regional, com geração de empregos, fortalecimento da economia do mar, qualificação da mão de obra e compromisso com a sustentabilidade.\n\n🤝 Um diálogo importante para construir, desde agora, o futuro da nossa região.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra a participação da prefeita Darlene Pereira no Painel Liderança em Foco. Também aparecem os prefeitos de Pelotas e de São Lourenço do Sul, além de imagens do debate, do público presente e dos participantes no palco, discutindo",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORjlNVmFOWHk3azN4T0VhLWlpNXowWUtTc253QU9MekhNZTl6Vk5vQ1hSZXJXU0dqdUlrZDZTWGZ1elJ3RDVpbGNWT2t4d19wQUI0OGZMTldON180aDhzVEhnWFkwd3VsQVRVMVlPblV2QUt0cTBsSWVqbngzbDBGeTQ2V1BSMFk4T2drQllmV1dSSGJZa1E4bEhScWtzdzN0MFZNcnNZdWVIWll2X1FKc1p2WTl6NHFwb0hlakZWZXR5LTB6YzJ2Z3laeU5WWHVxR05ra0lrWHZicFcxQkVnNjNkX1V4b3VEb1ZTbElVZUREX2c?oc=5",
           "fonte": "Facebook",
@@ -80,13 +87,6 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
-        },
-        {
-          "titulo": "Rio Grande faz história: Darlene Pereira, primeira prefeita da cidade, assume a Prefeitura em transmissão de cargo no Paço Municipal",
-          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQeG1LRE9FR1RNMk1IUGw2aXBxMVliQ3NPek9jS0wxTk43c0ViSFBkU21aUlJCWjJsLXE4X09NbjhucTJZQ0dwSmltUUtvZkZXamVZbnJSWjR4cTBmY3Q0UVVEbGtHcUREOEZManBCLVk5SDRldlBaRThRelhWbXBqd1AxcS0tdWszeHJDWW9tYlhaZ2RBXzJZNEdvNFdkY1VRNjVWdGtkLVctY1ZIUTR1cmI1bnRKRHpiVk1wNUdKU0VkX0JZSjJDVURHbzBPWEs5WENkcVJ3cUdGOUNMLVkwbkh2aTh6UHhLYXQtTldIUmZHTFNCV19fOEpRX3FJdjVlcmFvdlhuakFaOUtiaDdWUjJFa2wySGRpTU5RRVJjTnBSQll0T3NFeGJxY2FScDQ?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "01/01/2025 05:00",
-          "timestamp": 1735718400
         }
       ]
     },
@@ -168,7 +168,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -225,7 +225,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -240,9 +240,16 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796944818,
+      "ultima_noticia_ts": 1796946615,
       "ultima_noticia_data": "10/12/2026",
       "atividades": [
+        {
+          "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/12/2026 20:50",
+          "timestamp": 1796946615
+        },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
@@ -265,11 +272,11 @@
           "timestamp": 1794816000
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
+          "titulo": "O 6º Núcleo do CPERS/Sindicato esteve na sexta-feira (28.11) na Praça da Alfândega em Porto Alegre, participando da Etapa Estadual da 6ª Mostra Pedagógica do CPERS, um verdadeiro pulsar de emoções do que proporciona a educação pública. \n\nO projeto \"Presente Ausente – O Silêncio Do Bullying: uma proposta de instalação artística do 8º ano de tempo integral\", da Escola Alfredo Ferreira Rodriguês, de Rio Grande, foi o destaque dos anos finais do ensino fundamental. Coordenado pela professora Sara Pinkoski Luzzardi, e executado pelos estudantes Murillo Carvalho Vergara e Lucas Rodrigues da Silva, o resultado emocionou a todos, não só pela temática necessária, mas por mostrar o poder da educação pública e de qualidade na vida dos jovens. \n\nSete projetos do 6° Núcleo foram selecionados para participarem entre os 150 apresentados em todo o Estado, o que muito nos orgulha e faz de todos/as vencedores! \n\n#6Nucleo #CPERS #EducaçaoPublica \n\nLeia e veja mais fotos deste momento emocionante em https",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdG1mRXUwbElDRHQ1YWFLd0NqVGo1QXB4amNmdU0zX0h1VGhPUXpFZjV1U3JBemc4Qk96RFFpcUlfaWoxQnBpcnZPRkFHMkJXT2hyR3NieWYxUTNiM2RiZmtEcVJvS25xMFRVYS0yNzlnX0JvN0hvQ09RMHlGa0xnaVkzTHBjbGxnaENDTmhVQnNQTU9nb3Z5VHRhSi1hM0lCUV92ZFROdGFKQnc2RGdNQTI1emVleDhTQ1hSc3R5V0o5QWYxWWZyZFdWTkJ4Y2xuOWlrcXA3bjhjaksyQm1JUkhlWUppQlZLLWNjUDRYUlA0QQ?oc=5",
+          "fonte": "Facebook",
+          "data": "01/12/2025 05:00",
+          "timestamp": 1764576000
         }
       ]
     },
@@ -289,7 +296,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -360,7 +367,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -431,7 +438,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -487,6 +494,77 @@
       ]
     },
     {
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "16/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796323814,
+      "ultima_noticia_data": "03/12/2026",
+      "atividades": [
+        {
+          "titulo": "Fabio Costa e Marciley Lessa encaminham à Câmara projeto de estágio remunerado a jovens de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3BfX194aTlBODJwcVF5NTg3eXdLOURaVnVyWVpKTzFpVU5BNE9hVlB4ampRckd4SFNpT2dDUjFvRmJ4X3Y5em9KWFNuQnNYYzFMVE1SQkk3UFpFS2k0Y2JCblNkZ3ZXWWZUVjV1WHpOYWxjTWotaU1DcHUxWml4WjktdGZRb1lJUHJLOWhoeW1PVzhoaUJEWUR4QWlpX3o1aWpfbHlGVld3Q0NiOFVSTERDeTdzSlI2XzRSakFqRU1uSDRKVkpwcVZ6dzVvdGtoQ21hYQ?oc=5",
+          "fonte": "O Diário 24H",
+          "data": "03/12/2026 15:50",
+          "timestamp": 1796323814
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
+        },
+        {
+          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
+          "fonte": "Jornal Atual",
+          "data": "25/11/2026 17:05",
+          "timestamp": 1795637114
+        },
+        {
+          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
+        },
+        {
+          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/08/2026 04:00",
+          "timestamp": 1785740400
+        }
+      ]
+    },
+    {
       "nome": "Jefferson Bonilha Mendes",
       "nome_urna": "Lary",
       "partido": "PODEMOS",
@@ -501,7 +579,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -572,7 +650,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -619,11 +697,11 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "titulo": "Salomão Moraes — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "04/08/2026 04:00",
+          "timestamp": 1785826800
         }
       ]
     },
@@ -643,7 +721,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -676,25 +754,25 @@
           "timestamp": 1793692800
         },
         {
-          "titulo": "Em novembro, Emicida faz show gratuito no Museu do Hip Hop em Porto Alegre",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1plYjdLWG1OQ3pFTVk4OFA5enhHZERpYnp3Y1RacVRITTQxRW5qQXdGLTRzNmJJeTdfeHg4T0VmbUNQRzlMQ1J1Ymd2RVg2OUdKYVE5bXhCZ2lKeS1CWkpqWjBQOEk0dU1icEJfOUxkQ0Z4VXhRWlZZdElxc2JVNWsxY2JUeGJhMXFudjM5TXdTVnZzaUVuNXZhb240RmRoZHVTTWtZZVBUYUtRRnRJ0gG-AUFVX3lxTE0waXFJQUY3LTlLREVmQmNDSWhJaEJnNGQ1aVFIRksxZXA4ak5VaXBxaVZ1bm9oT2o3ZXJ6QUtsV2hfMGl3dWluTVBTaGJXN2VfUUZhOFJwVWxpNHBHYzBCY0RMNnlPRFBsNnk5OTVuX3RqdE5BTm5tZTBIZXQ1TkVqblVpSDNReUJfRlJTdF9QZDQwSlNWMmFZSE9yOVlUdTlQY2pFNDRQdk9tOXllUFo1dWxuSFFGVEUxU1R1cnc?oc=5",
-          "fonte": "G1",
-          "data": "01/11/2026 04:00",
-          "timestamp": 1793516400
-        },
-        {
-          "titulo": "Passou fome e chegou à Câmara: conheça Janones, o fenômeno das redes",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWpOdUZzcFdpdGhNWkxicElBWDhfbkl6d09BQkFibWowZGlSSFByUVVEMnpZQjd3aTB6SEVmRTVQWmhaLTdmVloxaEt6SklfMHM0MEFnLXJsVDNQWHBEa2RxUGh0UGc4UHZKZXVSNHZ4Uzd3U1JFZ2hycHQ0UHBfdUpaYlFLODA1S0pTOERKRGwwdC1BNGJCTXdja2tXOU5uQ1BJR3hMVWE2RXhzRE9QdzJzeDdUTlk?oc=5",
-          "fonte": "Metrópoles",
-          "data": "18/10/2026 04:00",
-          "timestamp": 1792306800
-        },
-        {
           "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
           "fonte": "www.abcmais.com",
           "data": "29/09/2026 04:00",
           "timestamp": 1790665200
+        },
+        {
+          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
+          "fonte": "G1",
+          "data": "01/09/2026 04:00",
+          "timestamp": 1788246000
+        },
+        {
+          "titulo": "Doncic diz estar frustrado com lesão e não sabe quando volta aos Lakers",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWTczWWZIMlU3WW16NHRjbGdKX0VzV0wtdlhvaWsxaXp4TXFubHFudEQzQzJVWEdOZnc1dzExZ2dzYzhxeDBYbEI4NVFHNEdsMm52NGtpMUNfZVJUbU8xVmQ1M1h3X3J0TGlBeW5wYUg3ajRSU054V2RsTmFSVmhyZHdCTHQ5Y2xXLVVLcDdMY1RKQ3FpRnU4ODQ3bnRGS0RjcTQ5dktNVFI1MGZLMUMwOERsYmhfWERlU3Q4?oc=5",
+          "fonte": "CNN Brasil",
+          "data": "06/05/2026 04:00",
+          "timestamp": 1778050800
         }
       ]
     },
@@ -713,7 +791,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -784,7 +862,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -854,7 +932,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -925,7 +1003,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -996,7 +1074,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1020,13 +1098,6 @@
           "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
-        },
-        {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDFHTjhWaTRmU2p2dTB0LUJpeVVFUlB5akE4THJsU0hBMFVyM1loTTVCOExOczB5blQwdjFwZ1NjQmdIOTh3NThBUm05dmFiOXVybHE2UGlsYVZZcTgtWGJrUWZhTkFHYnhQZ0VlUWVZSE9sSXk2QnVQc2tJU3JJSHNzSmZPd1Jobjl0a3ZKQjdPWjdBVUUtN2pSMjBTYmhDS2RUSVU2TllVeFVBQm9FYnhmYTl3SC1zWDdJYm1adkZOTkFycXNVT3BDcXNmUQ?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
         }
       ]
     },
@@ -1047,7 +1118,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1117,7 +1188,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1188,7 +1259,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1259,7 +1330,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1315,56 +1386,6 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Junção",
-        "São Miguel",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1785740400,
-      "ultima_noticia_data": "03/08/2026",
-      "atividades": [
-        {
-          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
-          "fonte": "Instagram",
-          "data": "03/08/2026 04:00",
-          "timestamp": 1785740400
-        },
-        {
-          "titulo": "📍 Compromisso com RIO GRANDE! 🤝 Estamos em Rio Grande ao lado do vereador Fabinho, do presidente do PSD municipal, Petter, e de diversas lideranças que trabalham pelo desenvolvimento da região. Nosso roteiro incluiu uma visita à CEEE Equatori",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tLUVnSlo0UDhmRkh6N3FPQTNTQU5QUUxCejQ4akU0VGlGa3AxbEdjTV85NTJCUHQ2U1MyeDNvMUM0bzliQWw5M2dzTkc2b2xEZlE?oc=5",
-          "fonte": "Instagram",
-          "data": "14/02/2025 05:00",
-          "timestamp": 1739520000
-        }
-      ]
-    },
-    {
       "nome": "Rovam Simões Gonçalves de Castro",
       "nome_urna": "Rovam Castro",
       "partido": "PT",
@@ -1380,7 +1401,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1451,7 +1472,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1494,7 +1515,7 @@
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "15/DEZ/2026"
+        "ultima_sessao": "16/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -1538,6 +1559,14 @@
       "data": "15/12/2026 18:10",
       "timestamp": 1797369057,
       "politico": "Renatinho Gomes"
+    },
+    {
+      "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+      "fonte": "Instagram",
+      "data": "10/12/2026 20:50",
+      "timestamp": 1796946615,
+      "politico": "Professora Denise Marques"
     },
     {
       "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
@@ -1596,28 +1625,20 @@
       "politico": "Laurinha"
     },
     {
-      "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
-      "fonte": "Instagram",
-      "data": "26/11/2026 05:00",
-      "timestamp": 1795680000,
-      "politico": "Lary"
+      "titulo": "Fabio Costa e Marciley Lessa encaminham à Câmara projeto de estágio remunerado a jovens de Iguaba Grande",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU3BfX194aTlBODJwcVF5NTg3eXdLOURaVnVyWVpKTzFpVU5BNE9hVlB4ampRckd4SFNpT2dDUjFvRmJ4X3Y5em9KWFNuQnNYYzFMVE1SQkk3UFpFS2k0Y2JCblNkZ3ZXWWZUVjV1WHpOYWxjTWotaU1DcHUxWml4WjktdGZRb1lJUHJLOWhoeW1PVzhoaUJEWUR4QWlpX3o1aWpfbHlGVld3Q0NiOFVSTERDeTdzSlI2XzRSakFqRU1uSDRKVkpwcVZ6dzVvdGtoQ21hYQ?oc=5",
+      "fonte": "O Diário 24H",
+      "data": "03/12/2026 15:50",
+      "timestamp": 1796323814,
+      "politico": "Fabinho"
     },
     {
-      "titulo": "🚔🎅 BRIGADA MILITAR LANÇA A OPERAÇÃO PAPAI NOEL 2026 EM RIO GRANDE\n\nA Brigada Militar, por meio do 6º Batalhão de Polícia Militar (6º BPM), realizou nesta quarta-feira (25/11), em Rio Grande, o lançamento da Operação Papai Noel 2026, que busca reforçar a segurança durante o período de compras de final de ano.\n\nO ato contou com a presença do Major PM Ederson dos Santos Garcia, respondendo pelo Comando do 6º BPM; do vice-prefeito de Rio Grande, Paulo Renato Mattos Gomes; do vereador Salomão Moraes, representando a Câmara Municipal; e de Flávio Bastos, diretor de Relações Institucionais da CDL Rio Grande.\n\n🚨 REFORÇO NO POLICIAMENTO\n\nA operação tem como objetivo ampliar a presença policial nas ruas, intensificando o policiamento ostensivo em áreas comerciais, centros de compras e locais com grande circulação de pessoas.\n\nAs ações terão atenção especial à prevenção e à repressão de delitos patrimoniais, considerando o aumento da movimentação de pessoas e financeira que antecede as festividad",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeFJKNVU3eVlWZFlleVBXdWNvRklDRUVjMS1FVkFpRTFDWGlvZ3ctMEc4WnE0SGZSRmNXX1BSM0RSMTFxWC1sM2F4SGRHNHZZLUl4cjhIeHdjS3NQS1U0ZlQwTUNSdGR5RnpJMllXeGNtQ0ZJS3I0MVZZa0FsUVFyRG9IVENaM0pJM0gyTE1ncTByZXJfTlJrQkRMbTFGTzFpMU0yOGhlNGcwcjg4YUpBZ2tKUEJrZ0dDV1NnVEk4MldXYVhUaC1tMThOY3RNTUNrekxNRmpPRFFTeHZyTnREZ19jbmRsR0JTWmRTNTlIWjJrcFhNQm40RA?oc=5",
-      "fonte": "Facebook",
-      "data": "25/11/2026 12:34",
-      "timestamp": 1795620897,
-      "politico": "Salomão Moraes"
-    },
-    {
-      "titulo": "Brigada Militar inicia Operação Papai Noel, reforçando a segurança no comércio da região central A ação tem início nesta quarta-feira, 25, e se estende até o dia 31 de dezembro 🔗Para saber mais, baixe o app de O Litorâneo ou acesse: https://www.olitorane",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUmdNd3pNbF8tWmdWZTVYVVM2YjVIcmlCWlJ0NkJteWNFSGYxZWlzOHhocTJ1VXdmbXdiQnJ3RElOaHlnV2VUWVpKd3d6MVZ5UnVLNHNR?oc=5",
-      "fonte": "Instagram",
-      "data": "25/11/2026 05:00",
-      "timestamp": 1795593600,
-      "politico": "Salomão Moraes"
+      "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
+      "fonte": "Folha de S.Paulo",
+      "data": "03/12/2026 05:00",
+      "timestamp": 1796284800,
+      "politico": "Fabinho"
     }
   ],
   "mural_bairros": [
