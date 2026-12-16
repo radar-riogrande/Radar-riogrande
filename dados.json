@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "16/12/2026 às 19:29",
+  "atualizado_em": "16/12/2026 às 20:27",
   "agenda_camara": [
     {
       "data": "16/DEZ/2026",
@@ -50,9 +50,16 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
+      "ultima_noticia_ts": 1794816000,
+      "ultima_noticia_data": "16/11/2026",
       "atividades": [
+        {
+          "titulo": "Projeto de acessibilidade “Inclui Rio Grande” é apresentado à prefeita Darlene Pereira",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTmxhYnd0NU9NM25xYWRZNGJUSHI1Q1N0NVlNSGEtbFdzazdpR25WVFQ0UGRaa0pyN3BVYjZGanYzSXpVN2MyYnhVb1V1MDRPcWtUZklNR2VzaGRrZ0s4bDVBamJhclVxbXRVbHNLeGtYeFA4bFVRSEQ2RHhxT2QzSkpVYkVLQ3FwUFdRSXBYcW1WVFAtRlRsME4zNDJNV3NadklWckNRUUlXdDU5Z0FaSG1vRTF5WHd3bzlseE5obGdNWW9UOUNFZHc2VWJJZlJUeXg5aHJEMHAzOERnVnIyQ2kxblpjRDIxNExqckJEZklTUFIzZ2stYQ?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "16/11/2026 05:00",
+          "timestamp": 1794816000
+        },
         {
           "titulo": "Prefeita sanciona leis que autorizam mais de R$ 167 milhões em investimentos no Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb3d2em84YTdxaFdES1pXTjM2bFpiLVhTR2VSLVd5cU0weXpYQ2tVNWtBZVNvd1pQU0hRM004WHc1U05SQmJjVkhYbm1oWTZ2MkM4dnlkMXBTRm9IY1J0QWpGZGlHWk9FUEx0cmV4QzNWRjJFbzZYbS1SZ2EzOFJRZkhRZ1BYbmZ1ZFNqVF9BWjZ4bHF2a24yYWlSd3BRSWhjdE9FSjNFMHk5TjJtRVpKNTU5bEVOMkdEWUd4RkdpWmVydGNBYUFoM2tkaGtJZVV6QTZrbGdCRjlkMms4eWo4eVZvaWIzS1djZ0k1Nw?oc=5",
@@ -80,13 +87,6 @@
           "fonte": "Facebook",
           "data": "24/07/2026 04:00",
           "timestamp": 1784876400
-        },
-        {
-          "titulo": "Nova estação de bombeamento vai ampliar capacidade de coleta e tratamento de esgoto em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDBsUEZXcjlILVZMNlBqbTRoN2M3bXhlc3NaWWx2U3V2aXRqV19YS3NwQU5lOTVsLUpwRmlkM0Y1RVNyR2J4LWQ5NlRkQ1FRWnd3b2Q5MkNCUms2MERRMXpQQmFXY0JJTVcwRFZWcXl4bGRLQXVUSVV1SUpVc0pOZVdxd2Z5VU1pY3VwTV9xWUkwZGZBTjF0NThVZHpxUEhvVzkyc1ZZQ3ZFTW9EQ2JRYWs5VkY2Mkp3SHhnbDBuV0lhQQ?oc=5",
-          "fonte": "CORSAN",
-          "data": "08/07/2026 04:00",
-          "timestamp": 1783494000
         }
       ]
     },
@@ -223,6 +223,76 @@
       ]
     },
     {
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Hidráulica"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "16/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797442617,
+      "ultima_noticia_data": "16/12/2026",
+      "atividades": [
+        {
+          "titulo": "Movimento político pelo fim da Zona Azul ganha força em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGlYY0JPejQ2aEZPNWxqUDJlQTlPQU1pbHhvTmstSW45ZFJlUm9EQmx1M0t3LVVURVRsRjZnVDJMTGd2c3ZiMDRESWlrTlNYOU0yMzBEX291MUxWQWdmZnQyVUdlc2dIX256RlBnUlhzNFM0OUtYdzhIdGVaeGl4U3NBZ0JKY0pINWdhSHNyUWdrQzQ4Z0VvdHczZ21hNHVLM2F0OTdmSjUzNzY3LU1uNjJud0J3c1pfWlU3S2tCX0JfSkt0MVcxV2JYaVZzb21vbExz?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "16/12/2026 14:36",
+          "timestamp": 1797442617
+        },
+        {
+          "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
+          "fonte": "Instagram",
+          "data": "26/11/2026 05:00",
+          "timestamp": 1795680000
+        },
+        {
+          "titulo": "Léo Santana leva Teto para o pagode em parceria inédita no “paGGodin na Varanda”, novo audiovisual do GG",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZmppeUR0eWxNNW5HeW82NUNtMzNMM24zZjluZEVWOV9kM3Vockl3ZkVBUjg1cWE4bkZLQUd4ckxrOHJWOTlYWWVhMTNTRkt5S1dPRkIzM2I3QUIzV2pGTHBfODNxem1abzBwTkF6VjNJNnRpQ1hfT1NsOG5qbzYwTE5QaDVNUS0zX25Uc1NWN3dfUHVBWE5sR3dzVG0wVS1odW5LZmRlRlhOZmxTU0R1blVic19PLVZsVnRSQTBIYjlqWUZZV0V4NEtaVnhFcV9tUlY5ZzhWMG1wOHM?oc=5",
+          "fonte": "rolecomfish.com.br",
+          "data": "06/11/2026 05:00",
+          "timestamp": 1793952000
+        },
+        {
+          "titulo": "Prêmio Mulheres Pérolas Negras terá mais uma edição nesta quarta-feira na Câmara de Nova Friburgo",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHF4eG1JMXU1cmlUNXJvNFR3bE1xTF9nZ3NrdUNQaDBwZUNIcWJvem1UdmN4TF93emlieHdYSkZCZGZnMjZ5dDRrN19hWE5wOWlwUnBlaGxpYkdNZHBNUUp3clRSQUlVOEFzaE03RzRheWhtR1NHS3pZLWRBTmNEd3h2OFc5M2JTMW1MVnRKRGVqRlBQMWFpOFFnRGRMWGU4T2ZOWGJyWDh3SUtkNXppVlJIbGw3cFBKcDNlRDh5ZEZ5NWF3UWFMMnZTYmh3TGM?oc=5",
+          "fonte": "Descubra Nova Friburgo",
+          "data": "14/07/2026 04:00",
+          "timestamp": 1784012400
+        },
+        {
+          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
+          "fonte": "Instagram",
+          "data": "17/05/2026 04:00",
+          "timestamp": 1779001200
+        }
+      ]
+    },
+    {
       "nome": "Ângelo Fernando Silva Ribeiro",
       "nome_urna": "Nando Ribeiro",
       "partido": "PT",
@@ -285,11 +355,11 @@
           "timestamp": 1793865600
         },
         {
-          "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT0hSTktaRU53aDNTUGJOUDlOZWhuVXhuWGdpYkVWM0NDdk54UXI1SGZITDdkSGdhMnM2SWFSVWJiRGhucTh0VV9fM3hYX2tzNDR2TFFtcTR4bEpvUjA2S3dHbDlRWUNCY1FaTWZ5Vjd6cFhjOFlkWTROSDBJcWE2dk9SMUE3ZkZzdTQta0hoUnczeTV6a0Uwdjl3bmh5NlhDTU1ucmJPajNLV3JtWllUcVZCSEktNWNWTXllNi1NSGxCeGxKbjlXdUprdV9MMGVPb3Y5TG9QVzA0RGt4aEtrR3JOellkb3dfajlRcEtyUUZUQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "22/09/2026 04:00",
-          "timestamp": 1790060400
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
         }
       ]
     },
@@ -351,76 +421,6 @@
       ]
     },
     {
-      "nome": "Jefferson Bonilha Mendes",
-      "nome_urna": "Lary",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Hidráulica"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "16/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797277330,
-      "ultima_noticia_data": "14/12/2026",
-      "atividades": [
-        {
-          "titulo": "Marília Tavares integra EP002 do projeto Cabbana, já disponível no YouTube",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVktnYW9mNHZUWHlsVmotME9GYTYtQkpFbjFoM3dzSWNTaFAzWnNDTTJsVlNLVkRLOW1YY2VxMXBOSllySHU1b0lMbFFDYm1FSEk0ZGFmQ2dLNzI3Wkk4Mnd1bDFRN1B0bldXRmlSYXBMX1VadGJkM0c1Qk1VS080a0k3dk5ZUlI4ZmRmQm16R1c2SkM1WmktcnhxTE5SSEtNeTZCRWRJOXJ0WVprWG9BODR6aV9KcHUtSnFr?oc=5",
-          "fonte": "Arena de Notícias",
-          "data": "14/12/2026 16:42",
-          "timestamp": 1797277330
-        },
-        {
-          "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
-          "fonte": "Instagram",
-          "data": "26/11/2026 05:00",
-          "timestamp": 1795680000
-        },
-        {
-          "titulo": "Léo Santana leva Teto para o pagode em parceria inédita no “paGGodin na Varanda”, novo audiovisual do GG",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZmppeUR0eWxNNW5HeW82NUNtMzNMM24zZjluZEVWOV9kM3Vockl3ZkVBUjg1cWE4bkZLQUd4ckxrOHJWOTlYWWVhMTNTRkt5S1dPRkIzM2I3QUIzV2pGTHBfODNxem1abzBwTkF6VjNJNnRpQ1hfT1NsOG5qbzYwTE5QaDVNUS0zX25Uc1NWN3dfUHVBWE5sR3dzVG0wVS1odW5LZmRlRlhOZmxTU0R1blVic19PLVZsVnRSQTBIYjlqWUZZV0V4NEtaVnhFcV9tUlY5ZzhWMG1wOHM?oc=5",
-          "fonte": "rolecomfish.com.br",
-          "data": "06/11/2026 05:00",
-          "timestamp": 1793952000
-        },
-        {
-          "titulo": "Prêmio Mulheres Pérolas Negras terá mais uma edição nesta quarta-feira na Câmara de Nova Friburgo",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHF4eG1JMXU1cmlUNXJvNFR3bE1xTF9nZ3NrdUNQaDBwZUNIcWJvem1UdmN4TF93emlieHdYSkZCZGZnMjZ5dDRrN19hWE5wOWlwUnBlaGxpYkdNZHBNUUp3clRSQUlVOEFzaE03RzRheWhtR1NHS3pZLWRBTmNEd3h2OFc5M2JTMW1MVnRKRGVqRlBQMWFpOFFnRGRMWGU4T2ZOWGJyWDh3SUtkNXppVlJIbGw3cFBKcDNlRDh5ZEZ5NWF3UWFMMnZTYmh3TGM?oc=5",
-          "fonte": "Descubra Nova Friburgo",
-          "data": "14/07/2026 04:00",
-          "timestamp": 1784012400
-        },
-        {
-          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
-          "fonte": "Instagram",
-          "data": "17/05/2026 04:00",
-          "timestamp": 1779001200
-        }
-      ]
-    },
-    {
       "nome": "Denise Rodrigues Marques",
       "nome_urna": "Professora Denise Marques",
       "partido": "PT",
@@ -469,18 +469,18 @@
           "timestamp": 1796944818
         },
         {
+          "titulo": "Semana dos Estomizados começa com anúncio de mutirão de exames",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2h1NVZ2d1Q2OHprTEtfd0thbHl5bmEtWnFRQzNWZThpdU5BNGlYTFhkd2ZNTktsRWJLX29WRE9YS1BTNnJadVo0Vm8zX2hQUEZQYzNLRksxeVlGb3RRbTE0ajEwbC16d0VXeHByaW5KYkZVbGNIaEFBSWNVQ3RHamZHem1zdlljUUhtRnlKdzA4b3Zwa2did3pIV05WanZBc1BFTHNRcldhYmpyU2Uwdm8tZUtzUFFVTXpuZm1SeGlWZXNNYkwyTEVB?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "23/11/2026 05:00",
+          "timestamp": 1795420800
+        },
+        {
           "titulo": "Rio Grande abre oficialmente a 4ª Semana Municipal de Conscientização e Luta pelo Parto Humanizado",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0RNZ2dmUjU5RXlZUU1wcHlhNDNESFR6VWxpODh0VGJXdmhKVXBtSjNyYU1FT2FTcmppYW9WYmg3cEV4ZkNnalp4YXNjbmwxLTVNczRDaXBaaWxzeVVnZURFSDFNdmUtY01HcHZiak5vZU1OZ3FEQ2RFRmVOZVliT2pCeEpfaXozVkxrdHhLWlVKNEZkUTE3dURiakdzeW9oSFR1eU9rTWtMbktENWZNMGx1a3ZGbEQ5RlQxdXM2YzAtSkFOY3pMNTJ2UFNIdkxVZ1Ywb3FsajkwV1VjM0FNQ2dmUEk2ZFJSSm5WTENTZVNheFJONFJHLTdn?oc=5",
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "16/11/2026 05:00",
           "timestamp": 1794816000
-        },
-        {
-          "titulo": "Rio Grande entrega quatro veículos para ampliar e qualificar os serviços de saúde",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2VjVzhNbVZUNlJuWkd0eVo1ZFdpTDlqOUt0blI2ajAyY2Q5OVVPb0kwYU5uaXhVckNzZF9ELVBPcjFkXzFpUEhITmpFRU1Jbzd3V2RZZlRpYUExTFNQV2s1QWprbnpOOE9mUndXZVVoRXUzSGZMd0M4TjQ3Y2czNnFOa0x2VC10aDBGMW9uMEsyYzhFS1V2aEVEd2FURkluVUFCTkFQZE9zeURUaExjaUhXRjU3TVBqay03MU4wWVAxb29qaWJKUkU2RUhfREdRci1LcVdveUdxemNTSmVfMzBMZw?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "22/10/2026 04:00",
-          "timestamp": 1792652400
         },
         {
           "titulo": "O 6º Núcleo do CPERS/Sindicato esteve na sexta-feira (28.11) na Praça da Alfândega em Porto Alegre, participando da Etapa Estadual da 6ª Mostra Pedagógica do CPERS, um verdadeiro pulsar de emoções do que proporciona a educação pública. \n\nO projeto \"Presente Ausente – O Silêncio Do Bullying: uma proposta de instalação artística do 8º ano de tempo integral\", da Escola Alfredo Ferreira Rodriguês, de Rio Grande, foi o destaque dos anos finais do ensino fundamental. Coordenado pela professora Sara Pinkoski Luzzardi, e executado pelos estudantes Murillo Carvalho Vergara e Lucas Rodrigues da Silva, o resultado emocionou a todos, não só pela temática necessária, mas por mostrar o poder da educação pública e de qualidade na vida dos jovens. \n\nSete projetos do 6° Núcleo foram selecionados para participarem entre os 150 apresentados em todo o Estado, o que muito nos orgulha e faz de todos/as vencedores! \n\n#6Nucleo #CPERS #EducaçaoPublica \n\nLeia e veja mais fotos deste momento emocionante em https",
@@ -540,13 +540,6 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "COMPARTILHEM!!! O Brasil tem futuro! O Rio Grande tem futuro! Dia 25 é Flávio Bolsonaro 22! VAMOS RIO GRANDE! 🎥 @mateusraugust",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNOFJLUlBCSnROVEJUZ0pVakNyZ3RoUnFHWmxOQkdhd3JnZWN6YVpTdDlqR3pjNlh2VHlyaGtMaTRfZkhNUkU2MjNlTHF3UWVjcnJSMGxn?oc=5",
-          "fonte": "Instagram",
-          "data": "14/10/2026 04:00",
-          "timestamp": 1791961200
-        },
-        {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
           "fonte": "GZH",
@@ -559,6 +552,13 @@
           "fonte": "GZH",
           "data": "16/08/2026 12:54",
           "timestamp": 1786895664
+        },
+        {
+          "titulo": "Uma bandeira nas mãos, um futuro inteiro pela frente. 💙💚🧡 Que a gente nunca perca a esperança de construir um Rio Grande melhor para quem está chegando. Foto @fredyvieira #BetoFantinel #Beto15500 PROPAGANDA ELEITORAL - ELEICAO 2026 RO",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHhqQTJGVjdJb0MtMEg1bGZYSzUxNkpQa1VXNTREcUlPM3pPV2kzYkd4V25tc1pxdzFpYi1ZM0o5T2ZqM29qMXZROG4wTWhYckE?oc=5",
+          "fonte": "Instagram",
+          "data": "16/08/2026 04:00",
+          "timestamp": 1786863600
         }
       ]
     },
@@ -895,18 +895,18 @@
           "timestamp": 1793692800
         },
         {
-          "titulo": "Em novembro, Emicida faz show gratuito no Museu do Hip Hop em Porto Alegre",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY1plYjdLWG1OQ3pFTVk4OFA5enhHZERpYnp3Y1RacVRITTQxRW5qQXdGLTRzNmJJeTdfeHg4T0VmbUNQRzlMQ1J1Ymd2RVg2OUdKYVE5bXhCZ2lKeS1CWkpqWjBQOEk0dU1icEJfOUxkQ0Z4VXhRWlZZdElxc2JVNWsxY2JUeGJhMXFudjM5TXdTVnZzaUVuNXZhb240RmRoZHVTTWtZZVBUYUtRRnRJ0gG-AUFVX3lxTE0waXFJQUY3LTlLREVmQmNDSWhJaEJnNGQ1aVFIRksxZXA4ak5VaXBxaVZ1bm9oT2o3ZXJ6QUtsV2hfMGl3dWluTVBTaGJXN2VfUUZhOFJwVWxpNHBHYzBCY0RMNnlPRFBsNnk5OTVuX3RqdE5BTm5tZTBIZXQ1TkVqblVpSDNReUJfRlJTdF9QZDQwSlNWMmFZSE9yOVlUdTlQY2pFNDRQdk9tOXllUFo1dWxuSFFGVEUxU1R1cnc?oc=5",
-          "fonte": "G1",
-          "data": "01/11/2026 04:00",
-          "timestamp": 1793516400
-        },
-        {
           "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
           "fonte": "www.abcmais.com",
           "data": "29/09/2026 04:00",
           "timestamp": 1790665200
+        },
+        {
+          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
+          "fonte": "G1",
+          "data": "01/09/2026 04:00",
+          "timestamp": 1788246000
         },
         {
           "titulo": "Doncic diz estar frustrado com lesão e não sabe quando volta aos Lakers",
@@ -1560,6 +1560,14 @@
       "politico": "Juquinha"
     },
     {
+      "titulo": "Movimento político pelo fim da Zona Azul ganha força em Rio Grande",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGlYY0JPejQ2aEZPNWxqUDJlQTlPQU1pbHhvTmstSW45ZFJlUm9EQmx1M0t3LVVURVRsRjZnVDJMTGd2c3ZiMDRESWlrTlNYOU0yMzBEX291MUxWQWdmZnQyVUdlc2dIX256RlBnUlhzNFM0OUtYdzhIdGVaeGl4U3NBZ0JKY0pINWdhSHNyUWdrQzQ4Z0VvdHczZ21hNHVLM2F0OTdmSjUzNzY3LU1uNjJud0J3c1pfWlU3S2tCX0JfSkt0MVcxV2JYaVZzb21vbExz?oc=5",
+      "fonte": "O Litorâneo",
+      "data": "16/12/2026 14:36",
+      "timestamp": 1797442617,
+      "politico": "Lary"
+    },
+    {
       "titulo": "Rio Grande inaugura primeiro CRAS do Balneário Cassino",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHhrSEZ5V0drOHoxdUNXdUd0ZmlWNi1TU05nTUVhMV9RdS0wal85bkZidFl2TDg5bER5bXd5dXF5YmU0bFlOTVhnQTh4UGxLdV9RcmNrdlo3X3BPazVvZkRoX2pveTdIWE8wSEl4eUVWTkdEbVljbzBzdGJlUmZEZTktXzhxNGpRMGs1NXQyV1lkb2h4YXdESEhOLWtYc245Y2MtQ0JCeWoxYWM5S3B1ZXNhQXpIZktIdjd6X3hIeVVDNzA?oc=5",
       "fonte": "O Litorâneo",
@@ -1590,14 +1598,6 @@
       "data": "15/12/2026 16:28",
       "timestamp": 1797362887,
       "politico": "Eninho"
-    },
-    {
-      "titulo": "Marília Tavares integra EP002 do projeto Cabbana, já disponível no YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVktnYW9mNHZUWHlsVmotME9GYTYtQkpFbjFoM3dzSWNTaFAzWnNDTTJsVlNLVkRLOW1YY2VxMXBOSllySHU1b0lMbFFDYm1FSEk0ZGFmQ2dLNzI3Wkk4Mnd1bDFRN1B0bldXRmlSYXBMX1VadGJkM0c1Qk1VS080a0k3dk5ZUlI4ZmRmQm16R1c2SkM1WmktcnhxTE5SSEtNeTZCRWRJOXJ0WVprWG9BODR6aV9KcHUtSnFr?oc=5",
-      "fonte": "Arena de Notícias",
-      "data": "14/12/2026 16:42",
-      "timestamp": 1797277330,
-      "politico": "Lary"
     },
     {
       "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
