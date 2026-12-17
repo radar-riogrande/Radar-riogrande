@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "17/12/2026 às 12:35",
+  "atualizado_em": "17/12/2026 às 13:36",
   "agenda_camara": [
     {
       "data": "17/DEZ/2026",
@@ -23,11 +23,11 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1797449490,
-    "data_hora": "16/12/2026 16:31",
-    "politico": "Juquinha",
-    "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5"
+    "timestamp": 1797506455,
+    "data_hora": "17/12/2026 08:20",
+    "politico": "Luka",
+    "titulo": "Doncic faz 42 pontos, supera marca de Kobe e Lakers vencem o Timberwolves em Minneapolis",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUNTMlhlMV9kT0ZrV1g1dUNwdVJJTmRVbFZ4bzVBZlNZWmo1Q3hvMVY0RUx3N0x0R2I5UjVmX04xdWdPRVFmX0NBbUlKQVBuUG85SzkzR2otNjgtcWo5TnBabzhYSEs1MmNtejNMTTNDbXRzSER5anpYcTdUT3NMT3Q4SklrUm9DTWNFNlgtZWNSRDlsUWZlTnNJNUlKamJPMVpDX05tMTdPZkZCMURzcDNvSGEzYnBnaTQyVkhJMklnU2llSHR6WnNn?oc=5"
   },
   "executivo": [
     {
@@ -152,6 +152,77 @@
     }
   ],
   "vereadores": [
+    {
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
+      "partido": "PSDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 439.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência",
+        "Bolaxa"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "17/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797506455,
+      "ultima_noticia_data": "17/12/2026",
+      "atividades": [
+        {
+          "titulo": "Doncic faz 42 pontos, supera marca de Kobe e Lakers vencem o Timberwolves em Minneapolis",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUNTMlhlMV9kT0ZrV1g1dUNwdVJJTmRVbFZ4bzVBZlNZWmo1Q3hvMVY0RUx3N0x0R2I5UjVmX04xdWdPRVFmX0NBbUlKQVBuUG85SzkzR2otNjgtcWo5TnBabzhYSEs1MmNtejNMTTNDbXRzSER5anpYcTdUT3NMT3Q4SklrUm9DTWNFNlgtZWNSRDlsUWZlTnNJNUlKamJPMVpDX05tMTdPZkZCMURzcDNvSGEzYnBnaTQyVkhJMklnU2llSHR6WnNn?oc=5",
+          "fonte": "bra1.com.br",
+          "data": "17/12/2026 08:20",
+          "timestamp": 1797506455
+        },
+        {
+          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
+          "fonte": "Instagram",
+          "data": "24/11/2026 05:00",
+          "timestamp": 1795507200
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
+          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
+          "fonte": "G1",
+          "data": "01/09/2026 04:00",
+          "timestamp": 1788246000
+        }
+      ]
+    },
     {
       "nome": "Rubilar Borges Tavares Junior",
       "nome_urna": "Juquinha",
@@ -918,77 +989,6 @@
       ]
     },
     {
-      "nome": "Luciano da Silva Figueiredo",
-      "nome_urna": "Luka",
-      "partido": "PSDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 439.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Querência",
-        "Bolaxa"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "17/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1795507200,
-      "ultima_noticia_data": "24/11/2026",
-      "atividades": [
-        {
-          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
-          "fonte": "Instagram",
-          "data": "24/11/2026 05:00",
-          "timestamp": 1795507200
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
-        },
-        {
-          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
-        },
-        {
-          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
-          "fonte": "G1",
-          "data": "01/09/2026 04:00",
-          "timestamp": 1788246000
-        },
-        {
-          "titulo": "Saiba quem são os candidatos do PSDB à Assembleia e à Câmara dos Deputados no RS",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOVlnWG9weDIyeFFCMVlScVUxQ3puTnRvTW1XWUxqNXZzTldPdzU4UGhmaHJRS2hhLWdIMVM5OG05ZTd0SnBHX0dhQ3k2NnZDYWctOEV2czJIdUxMSFRoc0lXWUwzRFQ2cHF0c1FUQm9wMjBwWHdLY2w4cGlRdTVRZTRJUjdJbHpHMVlRSGhWMUlPYXFvbjNYZkVobzJ3cHk5bzFfcXlxSS1Nb1A2UU1pYTl0N1lhblQ0Y1JIQ3cxSDVRdzVPLTJ6aFV3ZFdMWDR4WlV6NHpiMXZKVGZfeUNQc0xPVFBRZExrbXRnVm13a3FnLVV1SEZvSzQ2MGxjelU?oc=5",
-          "fonte": "Correio do Povo",
-          "data": "01/08/2026 04:00",
-          "timestamp": 1785567600
-        }
-      ]
-    },
-    {
       "nome": "Júlio César Lamim Martins de Oliveira",
       "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
@@ -1377,20 +1377,6 @@
           "timestamp": 1792566000
         },
         {
-          "titulo": "Eu acredito e o Rio Grande também!",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydmpYVEs3WC0wWkNKMmZhMmxFVmNXbzMxb2szWUVnR2RqOU5Mc01XUVZKT0pJbnNkeVktQmxWb2JidFNCYVd5bG56UFppOU9mVW0ydDJB?oc=5",
-          "fonte": "Instagram",
-          "data": "01/10/2026 04:00",
-          "timestamp": 1790838000
-        },
-        {
-          "titulo": "Alô 100 Limites!!! Ensaio aos domingos no Multipalco do Cassino à partir das 20:30. Ensaios em janeiro: dias 18 e 25 Ensaio de fevereiro: dia 8",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHdGlickN1eTkzczVHNkw2VnprdDF4dVpqUHZCMWpzR2dpcG55VFJZdjNlX0pUZl9iTmoyVjk4LVBIUjBkd0lPUVJNdjZ4a3VkZnc?oc=5",
-          "fonte": "Instagram",
-          "data": "13/01/2026 05:00",
-          "timestamp": 1768291200
-        },
-        {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
           "fonte": "A Hora do Sul",
@@ -1573,6 +1559,14 @@
   ],
   "ultimas_movimentacoes": [
     {
+      "titulo": "Doncic faz 42 pontos, supera marca de Kobe e Lakers vencem o Timberwolves em Minneapolis",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUNTMlhlMV9kT0ZrV1g1dUNwdVJJTmRVbFZ4bzVBZlNZWmo1Q3hvMVY0RUx3N0x0R2I5UjVmX04xdWdPRVFmX0NBbUlKQVBuUG85SzkzR2otNjgtcWo5TnBabzhYSEs1MmNtejNMTTNDbXRzSER5anpYcTdUT3NMT3Q4SklrUm9DTWNFNlgtZWNSRDlsUWZlTnNJNUlKamJPMVpDX05tMTdPZkZCMURzcDNvSGEzYnBnaTQyVkhJMklnU2llSHR6WnNn?oc=5",
+      "fonte": "bra1.com.br",
+      "data": "17/12/2026 08:20",
+      "timestamp": 1797506455,
+      "politico": "Luka"
+    },
+    {
       "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
       "fonte": "Clube Notícia",
@@ -1659,14 +1653,6 @@
       "data": "07/12/2026 23:21",
       "timestamp": 1796696473,
       "politico": "Nilton Machado"
-    },
-    {
-      "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "05/12/2026 19:56",
-      "timestamp": 1796511372,
-      "politico": "Rogério Gomes"
     }
   ],
   "mural_bairros": [
