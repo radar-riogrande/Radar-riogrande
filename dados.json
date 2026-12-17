@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "17/12/2026 às 15:36",
+  "atualizado_em": "17/12/2026 às 16:37",
   "agenda_camara": [
     {
       "data": "17/DEZ/2026",
@@ -131,8 +131,8 @@
           "titulo": "MELHORIAS NA ERS-734 Seguimos trabalhando por melhorias e investimentos que transformem a vida da nossa população. Em diálogo com o vice-prefeito Renatinho Gomes, reforçamos a importância de buscar soluções e garantir avanços para Rio Gran",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wWU1lMWE4MjZlVFIyN3FlVmVqdnE3N2Z0WDRIbzBLNnFBZHFfWjVtR2ZOMHJTcVJJM3hQSnlYX1dLSWZOMkU4VVB1M1hyNFFuejF4eVZR?oc=5",
           "fonte": "Instagram",
-          "data": "04/12/2026 05:00",
-          "timestamp": 1796371200
+          "data": "04/12/2026 10:44",
+          "timestamp": 1796391863
         },
         {
           "titulo": "Agente Mirim: alunos vivem um dia como agentes de trânsito e conhecem a Prefeitura",
@@ -341,13 +341,6 @@
           "timestamp": 1795680000
         },
         {
-          "titulo": "Léo Santana leva Teto para o pagode em parceria inédita no “paGGodin na Varanda”, novo audiovisual do GG",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZmppeUR0eWxNNW5HeW82NUNtMzNMM24zZjluZEVWOV9kM3Vockl3ZkVBUjg1cWE4bkZLQUd4ckxrOHJWOTlYWWVhMTNTRkt5S1dPRkIzM2I3QUIzV2pGTHBfODNxem1abzBwTkF6VjNJNnRpQ1hfT1NsOG5qbzYwTE5QaDVNUS0zX25Uc1NWN3dfUHVBWE5sR3dzVG0wVS1odW5LZmRlRlhOZmxTU0R1blVic19PLVZsVnRSQTBIYjlqWUZZV0V4NEtaVnhFcV9tUlY5ZzhWMG1wOHM?oc=5",
-          "fonte": "rolecomfish.com.br",
-          "data": "06/11/2026 05:00",
-          "timestamp": 1793952000
-        },
-        {
           "titulo": "Prêmio Mulheres Pérolas Negras terá mais uma edição nesta quarta-feira na Câmara de Nova Friburgo",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHF4eG1JMXU1cmlUNXJvNFR3bE1xTF9nZ3NrdUNQaDBwZUNIcWJvem1UdmN4TF93emlieHdYSkZCZGZnMjZ5dDRrN19hWE5wOWlwUnBlaGxpYkdNZHBNUUp3clRSQUlVOEFzaE03RzRheWhtR1NHS3pZLWRBTmNEd3h2OFc5M2JTMW1MVnRKRGVqRlBQMWFpOFFnRGRMWGU4T2ZOWGJyWDh3SUtkNXppVlJIbGw3cFBKcDNlRDh5ZEZ5NWF3UWFMMnZTYmh3TGM?oc=5",
           "fonte": "Descubra Nova Friburgo",
@@ -360,6 +353,13 @@
           "fonte": "Instagram",
           "data": "17/05/2026 04:00",
           "timestamp": 1779001200
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
         }
       ]
     },
@@ -698,77 +698,6 @@
       ]
     },
     {
-      "nome": "Paulo Rogério Mattos Gomes",
-      "nome_urna": "Rogério Gomes",
-      "partido": "CIDADANIA",
-      "cargo_mesa": "Presidente da Câmara (2026)",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "17/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 17112.4,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796511372,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 19:56",
-          "timestamp": 1796511372
-        },
-        {
-          "titulo": "Coronel Rogério Gomes Pitz recebe título de Cidadão Honorário de Francisco Beltrão",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmJMcWI2X0pjRE5pd3BDSTVBTFUzZmFNbWhHTWFqVkZ5SzFibFF3R1RQZlBEMERTSVN4R082MUZlM1VsOFg3UjM0TmM4c0lydi1oaXdoQ3lyaVpwblZIZl9oYVA2bFJHX082Y1ZRcS1kcGMteGIweTBlR19kWUdEN0ZHUkxDSFB5Z1Rmby1xcmtQT081UElKWHJjUHN6ekhySzl5Sg?oc=5",
-          "fonte": "Grupo RBJ de Comunicação",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "🏛️ Prefeito em exercício debate pagamento de retroativos do Descongela Municipal com sindicatos\n\nO prefeito em exercício, Rogério Gomes, reuniu-se com representantes do Sismurg e do Sinterg, por solicitação da prefeita Darlene Pereira e do vice-prefeito Renatinho Gomes, para dar continuidade às tratativas sobre o pagamento dos valores retroativos previstos na lei do Descongela Municipal, aprovada em 31 de março deste ano.\n\nConforme informado pela Secretaria de Município de Gestão Administrativa, a empresa responsável pelos cálculos deverá apresentar um retorno até o dia 11 de dezembro. Após a análise da Administração Municipal, a previsão é de que o resultado seja encaminhado à comissão instituída por lei até o dia 29 deste mês.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição do vídeo: O vídeo mostra a reunião realizada na sala de reuniões da Prefeitura Municipal, com a presença do prefeito em exercício, Rogério Gomes, representantes dos sindicatos dos servidores públicos munic",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanZJeUEza3phbVNaOGl3T3IyV2ZJUi1XekNkUmxKZVpTUmVKbEJaZ0NEa09ORllMalRGclZqNEZKbWlmOVR2eGpxV0xiTmxFdVRpVjZ6SGJvZUpfNWVnMVlwNkNUbG1PYlRidmQ4YlVHMk9lRVBfUzJGUFg4cjVFN0dKTEIwdzc0SDBlQlkzWlFwV21MOVQyeTBtMmgyYjJKTnZMMnZMRGtqSjVIMGdVZUxwbUljNzBYcUtsbEprQW96UkEwekN4bWpya3E3UGZOQUtnR0RiWlNWODk4Mld2N3gtRWlaa3M0OG9Wb0xR?oc=5",
-          "fonte": "Facebook",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
-          "fonte": "Polícia Penal",
-          "data": "22/10/2026 04:00",
-          "timestamp": 1792652400
-        },
-        {
-          "titulo": "Justiça derruba mais um ato da Câmara de Japeri",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZndoSF8waUw4MV9DbTdhTFJseVluNTNWVXNXNjN5eWpaeHFRWUtvc05RSjVpNGZQbWhTSEZrMmltSWhnWWNKR1ZwcnFKT21FSHNkN0RaRUR4X0w3a1dCOGwwVGU0eEc4cUczRnU2X1BRMF85MENYZWFBM05Kb25rUUdncE1HRnVOa0xqSzFqQWJrV0NzRXJ0blV2ZDk?oc=5",
-          "fonte": "Elizeu Pires",
-          "data": "01/10/2026 04:00",
-          "timestamp": 1790838000
-        }
-      ]
-    },
-    {
       "nome": "Laura Tais Machado Fagundes",
       "nome_urna": "Laurinha",
       "partido": "MDB",
@@ -836,6 +765,77 @@
           "fonte": "Instagram",
           "data": "26/05/2026 04:00",
           "timestamp": 1779778800
+        }
+      ]
+    },
+    {
+      "nome": "Paulo Rogério Mattos Gomes",
+      "nome_urna": "Rogério Gomes",
+      "partido": "CIDADANIA",
+      "cargo_mesa": "Presidente da Câmara (2026)",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "17/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 17112.4,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796457600,
+      "ultima_noticia_data": "05/12/2026",
+      "atividades": [
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 05:00",
+          "timestamp": 1796457600
+        },
+        {
+          "titulo": "Prefeitura debate com sindicatos pagamento de retroativos do Descongela Municipal",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWkRYVVNGZC1CVTBxLUU3c0RkWE1oRFRjaTg2VWRzc0lpTmEyeVRwOG9jRXlQRXNLazRua2xXNWdOTEs0TFFKaWFUSkFBN0FIUjFVaWR6bXhVcUE3ZDdZVi1pSjFIQ3pDbnE0MmtPb2pBd3ZWTDFhbko1WnhsMldwbVFHbjlhNmxNS0RYY0N0bTZ5QmlBcWx5Q25iaE0zNlZyVEx0aWxvdjkxcVRtQVI4QllOWGFpRVd3Nm4wMENhRG9sZzVvZW52WHdIQTJqQTMxTEdSbXdJZS10U3JYOUxMUUFHam1DVHM?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
+        },
+        {
+          "titulo": "🏛️ Prefeito em exercício debate pagamento de retroativos do Descongela Municipal com sindicatos\n\nO prefeito em exercício, Rogério Gomes, reuniu-se com representantes do Sismurg e do Sinterg, por solicitação da prefeita Darlene Pereira e do vice-prefeito Renatinho Gomes, para dar continuidade às tratativas sobre o pagamento dos valores retroativos previstos na lei do Descongela Municipal, aprovada em 31 de março deste ano.\n\nConforme informado pela Secretaria de Município de Gestão Administrativa, a empresa responsável pelos cálculos deverá apresentar um retorno até o dia 11 de dezembro. Após a análise da Administração Municipal, a previsão é de que o resultado seja encaminhado à comissão instituída por lei até o dia 29 deste mês.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição do vídeo: O vídeo mostra a reunião realizada na sala de reuniões da Prefeitura Municipal, com a presença do prefeito em exercício, Rogério Gomes, representantes dos sindicatos dos servidores públicos munic",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanZJeUEza3phbVNaOGl3T3IyV2ZJUi1XekNkUmxKZVpTUmVKbEJaZ0NEa09ORllMalRGclZqNEZKbWlmOVR2eGpxV0xiTmxFdVRpVjZ6SGJvZUpfNWVnMVlwNkNUbG1PYlRidmQ4YlVHMk9lRVBfUzJGUFg4cjVFN0dKTEIwdzc0SDBlQlkzWlFwV21MOVQyeTBtMmgyYjJKTnZMMnZMRGtqSjVIMGdVZUxwbUljNzBYcUtsbEprQW96UkEwekN4bWpya3E3UGZOQUtnR0RiWlNWODk4Mld2N3gtRWlaa3M0OG9Wb0xR?oc=5",
+          "fonte": "Facebook",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
+        },
+        {
+          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
+          "fonte": "Polícia Penal",
+          "data": "22/10/2026 04:00",
+          "timestamp": 1792652400
+        },
+        {
+          "titulo": "Justiça derruba mais um ato da Câmara de Japeri",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZndoSF8waUw4MV9DbTdhTFJseVluNTNWVXNXNjN5eWpaeHFRWUtvc05RSjVpNGZQbWhTSEZrMmltSWhnWWNKR1ZwcnFKT21FSHNkN0RaRUR4X0w3a1dCOGwwVGU0eEc4cUczRnU2X1BRMF85MENYZWFBM05Kb25rUUdncE1HRnVOa0xqSzFqQWJrV0NzRXJ0blV2ZDk?oc=5",
+          "fonte": "Elizeu Pires",
+          "data": "01/10/2026 04:00",
+          "timestamp": 1790838000
         }
       ]
     },
@@ -1094,7 +1094,7 @@
         },
         {
           "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDFHTjhWaTRmU2p2dTB0LUJpeVVFUlB5akE4THJsU0hBMFVyM1loTTVCOExOczB5blQwdjFwZ1NjQmdIOTh3NThBUm05dmFiOXVybHE2UGlsYVZZcTgtWGJrUWZhTkFHYnhQZ0VlUWVZSE9sSXk2QnVQc2tJU3JJSHNzSmZPd1Jobjl0a3ZKQjdPWjdBVUUtN2pSMjBTYmhDS2RUSVU2TllVeFVBQm9FYnhmYTl3SC1zWDdJYm1adkZOTkFycXNVT3BDcXNmUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
           "fonte": "O Litorâneo",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
@@ -1105,6 +1105,13 @@
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
+        },
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
         }
       ]
     },
@@ -1352,15 +1359,36 @@
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1783753200,
-      "ultima_noticia_data": "11/07/2026",
+      "ultima_noticia_ts": 1792566000,
+      "ultima_noticia_data": "21/10/2026",
       "atividades": [
+        {
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
         {
           "titulo": "Pompeo de Mattos. . O alerta para um possível Super El Niño preocupa todo o Brasil, especialmente o Rio Grande do Sul, que ainda enfrenta as consequências das enchentes de 2023 e 2024.\n\nComo relator da Comissão Externa das Enchentes do RS, acompanho de perto a situação em diversas cidades, cobrando providências e a execução das obras de prevenção e contenção. Dois anos se passaram e muitas intervenções seguem apenas no papel.\n\nNão podemos esperar uma nova tragédia para agir. Estamos atentos, fiscalizando e cobrando ações concretas para proteger a população gaúcha.",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ2Mwc3dRZXRRT1hncWVOX3RURTJlTjhoV0JsTzloWXVpMFRaMWNoYVVBVFBjNWpnTU0tMTF5U3F2eHFnM3JzLXN1emNuVEZfM2pmcHdZMEtjWGppMnJ4ZURNYmlRWnY4ME4ydW9OY3NMby0zWmhCbzZYM3lCbnhTTTBVX0hhSF9mamlOSVlZSGlMM2dwVmpaSHpfVTltUU9sWXJjVHZtWC1uQVpXMU12eDI5TE1pbGh2NWNHT0dWQ0NHMThCVjlzcjMyaWlCSjlaN1pCdWdzeGtGeWVuMXNQb21CZFdfRUh3bDB6ZXBZTQ?oc=5",
           "fonte": "Facebook",
           "data": "11/07/2026 04:00",
           "timestamp": 1783753200
+        },
+        {
+          "titulo": "Secretaria de Infraestrutura realiza obra para evitar alagamentos próximo à Escola de Belas Artes",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUthMTc3Q1ZSX2NRM1VFZ2NLbFEwTGV0WE5hWHZ2b3VmdmRxTzlsS3lKLUpFOFRkUG5yMGtTbUFLREV1YUd6UHk0cjd2dk0tdzF5Y3lyYldUcFh2aVVEWnRVTGZjazJfaUY1YURxa0xuMDdIa2VMRTNKbkUwZnJ4YlplQmllY1dFZ3hxZ1B3TWpPV1JzLVRXOGQ4MWZVQ3dQdm82RkF4RmhHWGtzcEVoaVh3MTlTY290LVpRUk5MR2FhOHZJV205VVRR?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "20/04/2026 04:00",
+          "timestamp": 1776668400
+        },
+        {
+          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
         },
         {
           "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
@@ -1411,6 +1439,13 @@
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
+        },
+        {
+          "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/06/2025 04:00",
+          "timestamp": 1750230000
         }
       ]
     },
@@ -1477,11 +1512,11 @@
           "timestamp": 1765180800
         },
         {
-          "titulo": "» TCE-RS realiza o 15º Encontro de Controle e Orientação em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmljNS1LZTh3bk42cE16NjV0amdIOUMwVHNIMmxfN3BlOGdWeHVEMl9sTTN3TjdDUnNXaUF5NS1MdDJQODNvUFlSdkJLVmZ3blA2clVZWGtJTm1UOUtYekxEZDhCMTVWb3MxSTBISnVySXQyZGtXeXdrNVM0S3ZGUWpsWkZPMHQwcWdPQ1MzXzZ2RkV2S19RSlQ2cTZuQQ?oc=5",
-          "fonte": "TCE-RS",
-          "data": "09/10/2025 04:00",
-          "timestamp": 1759993200
+          "titulo": "IFRS campus Rio Grande discute abertura de novo curso na área de cinema e audiovisual",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHlLMk9ZTjNhV3owbHhvTnQxMmdxdU1EUXVBQ0trRllwaVZfMlh5bkkzSEVoUDhWNTZPLXF6cU8wOHNFVnU0NTl2aWxaX25GS0tOMWpyNUJ6Zk1HdmZEV3FrUlNLNkdxSXZMelpzZUhuSmpwNUdqYkZMVzIzWHROblgtRFhYSktCSjhVVFBmRlIzeXF4bTQ3U3piVmRuUXVQUlRBZWdaRWdqc2NHeGFLX1RBS1NWN0N6NWc?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "30/03/2025 04:00",
+          "timestamp": 1743318000
         }
       ]
     },
@@ -1631,7 +1666,7 @@
       "fonte": "Rio Grande TEM",
       "data": "05/12/2026 19:56",
       "timestamp": 1796511372,
-      "politico": "Rogério Gomes"
+      "politico": "Laurinha"
     }
   ],
   "mural_bairros": [
