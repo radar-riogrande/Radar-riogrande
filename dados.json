@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "17/12/2026 às 22:48",
+  "atualizado_em": "17/12/2026 às 23:40",
   "agenda_camara": [
     {
       "data": "17/DEZ/2026",
@@ -128,6 +128,13 @@
           "timestamp": 1796761754
         },
         {
+          "titulo": "MELHORIAS NA ERS-734 Seguimos trabalhando por melhorias e investimentos que transformem a vida da nossa população. Em diálogo com o vice-prefeito Renatinho Gomes, reforçamos a importância de buscar soluções e garantir avanços para Rio Gran",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wWU1lMWE4MjZlVFIyN3FlVmVqdnE3N2Z0WDRIbzBLNnFBZHFfWjVtR2ZOMHJTcVJJM3hQSnlYX1dLSWZOMkU4VVB1M1hyNFFuejF4eVZR?oc=5",
+          "fonte": "Instagram",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
+        },
+        {
           "titulo": "Agente Mirim: alunos vivem um dia como agentes de trânsito e conhecem a Prefeitura",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRF9uMjhSZFFEUG5lOVRRSE1YZm1UeWJmWnl0TjRxS0dBLU9JWDgtdXB3WHNGUGd3b1Iyb2pPdXdmVVNSQlFVdWFnd1IzVFk2VWpyZ0dUNkFFX3hwalB3b0xHX0U4UFhaTGx3bE5Rcm0zNTlobFltVXdUWERqRHJfeFVid0lVQTJqQ3NxTEI2ZG9VSHpjMnhsTzVOUHFwVXlHQVhfNzVRY0h2cnc0R3RIQjJISVV5UUZRMWZIbmxSMHhUQ3dmUWFFXzNNSWQ5Y3ZKWU1IYVI0ZC0yZw?oc=5",
           "fonte": "Prefeitura Municipal de Rio Grande",
@@ -140,13 +147,6 @@
           "fonte": "Rio Grande TEM",
           "data": "08/09/2026 04:00",
           "timestamp": 1788850800
-        },
-        {
-          "titulo": "A prefeita Darlene Pereira e o vice-prefeito Renatinho Gomes participaram, ao lado do governador Eduardo Leite e da Defesa Civil, da apresentação do Prepara RS, programa estadual que fortalece a prevenção e a resposta dos municípios aos eventos clim",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFR19wamdEX1dBY1pKM09hekZwejVYZVFndUNybVp6RjR6Y0hDckwyTlhDWC1vX0VTQ3FRdnlUTEFlTzhyblRuV3o1Mll4cVNZQzd2akxn?oc=5",
-          "fonte": "Instagram",
-          "data": "03/07/2026 04:00",
-          "timestamp": 1783062000
         }
       ]
     }
@@ -506,56 +506,6 @@
       ]
     },
     {
-      "nome": "Ênio Duarte Fernandez Júnior",
-      "nome_urna": "Eninho",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 1.947.194,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Buchholz",
-        "Jardim do Sol"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "17/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797362887,
-      "ultima_noticia_data": "15/12/2026",
-      "atividades": [
-        {
-          "titulo": "Reel by Enio Fernandez Junior - Eninho (@eniofernandezjunior) · December 15, 2026",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNXBYbFN1dWpJWkg3MTIxQ2dIby05WS1aUWRIYkZ2VHlZVjVqR1dBdjNEekVMTnltcHZEcXRub1I1QkV5UjF4QXNzQ0IxY1ZQZ2xEcjV3?oc=5",
-          "fonte": "Instagram",
-          "data": "15/12/2026 16:28",
-          "timestamp": 1797362887
-        },
-        {
-          "titulo": "A transferência do controle societário da Usina Termelétrica Rio Grande (UTE) foi garantida, na manhã desta terça-feira (24), após o parecer favorável dos dois desembargadores federais da 3ª Turma do Tribunal Regional Federal da 4ª Região (TRF4). Luís",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R25keExWaksxNkl4bVZoZkNKUmRXUnF0cjdqcDJTUXFZMl8yTGExd1o2a3d1ODhrUXFjeHNZdVZ6YTFlaFhyV2lwMlN0WHlDNUE?oc=5",
-          "fonte": "Instagram",
-          "data": "24/03/2026 04:00",
-          "timestamp": 1774335600
-        }
-      ]
-    },
-    {
       "nome": "José Antônio da Silva",
       "nome_urna": "Repolhinho",
       "partido": "PSDB",
@@ -657,9 +607,16 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796944818,
+      "ultima_noticia_ts": 1796946615,
       "ultima_noticia_data": "10/12/2026",
       "atividades": [
+        {
+          "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/12/2026 20:50",
+          "timestamp": 1796946615
+        },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
@@ -682,11 +639,11 @@
           "timestamp": 1792652400
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
+          "titulo": "O 6º Núcleo do CPERS/Sindicato esteve na sexta-feira (28.11) na Praça da Alfândega em Porto Alegre, participando da Etapa Estadual da 6ª Mostra Pedagógica do CPERS, um verdadeiro pulsar de emoções do que proporciona a educação pública. \n\nO projeto \"Presente Ausente – O Silêncio Do Bullying: uma proposta de instalação artística do 8º ano de tempo integral\", da Escola Alfredo Ferreira Rodriguês, de Rio Grande, foi o destaque dos anos finais do ensino fundamental. Coordenado pela professora Sara Pinkoski Luzzardi, e executado pelos estudantes Murillo Carvalho Vergara e Lucas Rodrigues da Silva, o resultado emocionou a todos, não só pela temática necessária, mas por mostrar o poder da educação pública e de qualidade na vida dos jovens. \n\nSete projetos do 6° Núcleo foram selecionados para participarem entre os 150 apresentados em todo o Estado, o que muito nos orgulha e faz de todos/as vencedores! \n\n#6Nucleo #CPERS #EducaçaoPublica \n\nLeia e veja mais fotos deste momento emocionante em https",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdG1mRXUwbElDRHQ1YWFLd0NqVGo1QXB4amNmdU0zX0h1VGhPUXpFZjV1U3JBemc4Qk96RFFpcUlfaWoxQnBpcnZPRkFHMkJXT2hyR3NieWYxUTNiM2RiZmtEcVJvS25xMFRVYS0yNzlnX0JvN0hvQ09RMHlGa0xnaVkzTHBjbGxnaENDTmhVQnNQTU9nb3Z5VHRhSi1hM0lCUV92ZFROdGFKQnc2RGdNQTI1emVleDhTQ1hSc3R5V0o5QWYxWWZyZFdWTkJ4Y2xuOWlrcXA3bjhjaksyQm1JUkhlWUppQlZLLWNjUDRYUlA0QQ?oc=5",
+          "fonte": "Facebook",
+          "data": "01/12/2025 05:00",
+          "timestamp": 1764576000
         }
       ]
     },
@@ -758,6 +715,56 @@
           "fonte": "Polícia Penal",
           "data": "22/10/2026 04:00",
           "timestamp": 1792652400
+        }
+      ]
+    },
+    {
+      "nome": "Ênio Duarte Fernandez Júnior",
+      "nome_urna": "Eninho",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 1.947.194,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Buchholz",
+        "Jardim do Sol"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "17/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796646771,
+      "ultima_noticia_data": "07/12/2026",
+      "atividades": [
+        {
+          "titulo": "🩵Solenidade da Imaculada Conceição🩵\n\nSob o manto de Maria, somos convidados a renovar nossa fé e celebrar as graças de Deus!\n\nConvidamos o povo de Deus para a Santa Missa no dia 08 de dezembro:\n\n🕕 18h — Paróquia Sagrada Família Cidade\nAvenida Pelotas, 355 — Cidade Nova.\n\n🕗 20h — Comunidade Imaculada Conceição\nAvenida Querência, 79.\n\n💙 Maria, concebida sem pecado, rogai por nós que recorremos a vós!",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORm9uaFRTNk9sZTdNMWJ0RW5vc3hWRmtPcDF6SG1VVnBGOHQtdWI1QjgtUG5MMGRVQUJvMjFPREFLX3h3RS10cG1KUjFaTE5zYjdpVWVuaFJXUEdCcGhRX3MxM3M5SDNvbWpKeTRERk5GcEZ4aU5acUlKVERndDlIeWhNLTRsUFNNajNnaEJTc3pQUGRYdDNBbVoxTGg1VXEzVExpWlBZZTZVY1V0V1JURlRxZHpiXzVjdEFQTkRtWG9odlIxNXVnM3RSaXl0RXV1bDlsODNTZVJVMTJhNm96dHhwdnQ?oc=5",
+          "fonte": "Facebook",
+          "data": "07/12/2026 09:32",
+          "timestamp": 1796646771
+        },
+        {
+          "titulo": "A transferência do controle societário da Usina Termelétrica Rio Grande (UTE) foi garantida, na manhã desta terça-feira (24), após o parecer favorável dos dois desembargadores federais da 3ª Turma do Tribunal Regional Federal da 4ª Região (TRF4). Luís",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R25keExWaksxNkl4bVZoZkNKUmRXUnF0cjdqcDJTUXFZMl8yTGExd1o2a3d1ODhrUXFjeHNZdVZ6YTFlaFhyV2lwMlN0WHlDNUE?oc=5",
+          "fonte": "Instagram",
+          "data": "24/03/2026 04:00",
+          "timestamp": 1774335600
         }
       ]
     },
@@ -893,6 +900,13 @@
           "fonte": "www.plural.jor.br",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
+        },
+        {
+          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/08/2026 04:00",
+          "timestamp": 1785740400
         }
       ]
     },
@@ -1600,20 +1614,20 @@
       "politico": "Renatinho Gomes"
     },
     {
-      "titulo": "Reel by Enio Fernandez Junior - Eninho (@eniofernandezjunior) · December 15, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNXBYbFN1dWpJWkg3MTIxQ2dIby05WS1aUWRIYkZ2VHlZVjVqR1dBdjNEekVMTnltcHZEcXRub1I1QkV5UjF4QXNzQ0IxY1ZQZ2xEcjV3?oc=5",
-      "fonte": "Instagram",
-      "data": "15/12/2026 16:28",
-      "timestamp": 1797362887,
-      "politico": "Eninho"
-    },
-    {
       "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
       "fonte": "Folha de S.Paulo",
       "data": "14/12/2026 06:03",
       "timestamp": 1797238987,
       "politico": "Repolhinho"
+    },
+    {
+      "titulo": "🏛️👏 𝗣𝗥𝗘𝗩𝗜𝗥𝗚 𝗛𝗢𝗠𝗘𝗡𝗔𝗚𝗘𝗜𝗔 𝗦𝗘𝗥𝗩𝗜𝗗𝗢𝗥𝗘𝗦 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗜𝗦 𝗤𝗨𝗘 𝗦𝗘 𝗔𝗣𝗢𝗦𝗘𝗡𝗧𝗔𝗥𝗔𝗠 𝗘𝗠 𝟮𝟬𝟮𝟲 🎓 Uma cerimônia marcada por reconhecimento, emoção e histórias de dedicação celebrou os servidores municipais de Rio Grande que encerraram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzRUZXV1RDOHNBRkNiVlFFVjVqTTZPQ0pTT1hxcng3SzlOM00wZ21TUzB3ekFTbGk2VW5MZnVkUmI1T1A3RFNwT29IOVJkQWRUaHc?oc=5",
+      "fonte": "Instagram",
+      "data": "10/12/2026 20:50",
+      "timestamp": 1796946615,
+      "politico": "Professora Denise Marques"
     },
     {
       "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
