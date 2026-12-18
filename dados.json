@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "18/12/2026 às 08:33",
+  "atualizado_em": "18/12/2026 às 09:42",
   "agenda_camara": [
     {
       "data": "18/DEZ/2026",
@@ -769,77 +769,6 @@
       ]
     },
     {
-      "nome": "Laura Tais Machado Fagundes",
-      "nome_urna": "Laurinha",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796457600,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 13:27",
-          "timestamp": 1796401666
-        },
-        {
-          "titulo": "Será que assim ele vem ? 👀",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbjdOUm5HRkxKTzJFS3ltS2FiVnBDamlHZS1OMTlBa0tnb0pIMnlxTWlTa1p0NXQzbFQwSERFUkltaXJNNmFlRzkzSDFaNDM0ck1TbUV3?oc=5",
-          "fonte": "Instagram",
-          "data": "27/11/2026 05:00",
-          "timestamp": 1795766400
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
-        },
-        {
-          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
-          "fonte": "Correio Braziliense",
-          "data": "20/07/2026 04:00",
-          "timestamp": 1784530800
-        }
-      ]
-    },
-    {
       "nome": "Fábio de Oliveira Domingues",
       "nome_urna": "Fabinho",
       "partido": "PSD",
@@ -907,6 +836,56 @@
           "fonte": "Instagram",
           "data": "03/08/2026 04:00",
           "timestamp": 1785740400
+        }
+      ]
+    },
+    {
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Profilurb",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1795766400,
+      "ultima_noticia_data": "27/11/2026",
+      "atividades": [
+        {
+          "titulo": "Será que assim ele vem ? 👀",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbjdOUm5HRkxKTzJFS3ltS2FiVnBDamlHZS1OMTlBa0tnb0pIMnlxTWlTa1p0NXQzbFQwSERFUkltaXJNNmFlRzkzSDFaNDM0ck1TbUV3?oc=5",
+          "fonte": "Instagram",
+          "data": "27/11/2026 05:00",
+          "timestamp": 1795766400
+        },
+        {
+          "titulo": "Os influenciadores Waguinho e Laurinha fazem o maior sucesso nas redes sociais. Naturais do Rio Grande do Norte, os papais do pequeno Nicolas Levi conquistaram, juntos, quase 8 milhões de seguidores ao compartilhar a rotina divertida da família. O pe",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqSzlpcjgwbC1kUEdoNTBMWkR0TE5BLWs5Z3RkQVZDWnRGaVJjSVJQZmFfVk1yYUpmUm81eTU1bmJEaXF0RDh6REtHOTBuc0sydklXM1Nn?oc=5",
+          "fonte": "Instagram",
+          "data": "26/05/2026 04:00",
+          "timestamp": 1779778800
         }
       ]
     },
@@ -1023,32 +1002,11 @@
           "timestamp": 1795620897
         },
         {
-          "titulo": "Eleições em Rio Grande (RS): veja a apuração do 1º turno",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVUkyUVJ6eDRwQTdob1gyQVRPUmEwM2JJcXdNVWJTMlhOSW15dTRDLXlOZnhfd0FpNFRRWDRmM05XdjZaNlA2XzBvUWtodmtvT0FiSVplMUE5aDg1T2hWVWNGVW1zbXBpaW9vMTVnLWpfSm5WN2tQWHBNbzlQMWVFejFrWGhJRGdFR1VIc1RwMGtsb0hISE1Ja0JlUG1XbjVGOHE2Z05LbmhCU1pCSUlyU0xmM20wQkZpSUFLc0I4b0hZR0XSAdIBQVVfeXFMUFJZbjhqYWhjWTNzakZ1aXQwcGtuNFBrYTBYLVBPMEFzdFluemZXYm5yVy1xdjJDQ2lsSlkzcDNNSTJlSFE5UFA1dnlSZ2tqZTM3MFZ2QmJJZUprWkZqaFNGT3NHNC04a3huN3hhZFFUeUFsRWh0bFB2ZFlTd3VYRF9uenJ5UUpJbDRNUVloY21rMkVFNExTSnNVQ2p3MUllQWl1UF9MWGtnMnNfc3VCVkY4T0FLSmRzdmtMSHJhMTAxOVVPd2Zra25RaXNjaUx2RkN3?oc=5",
-          "fonte": "O GLOBO",
-          "data": "05/10/2026 04:00",
-          "timestamp": 1791183600
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Rio Grande do Sul escolhe hoje deputados estaduais; acompanhe resultado da apuração",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQld6WkZ3U3hnNnVQWFBBcU10cW84VU9vQkZKT1ZnZWNSMFBmOG1pb3IxWjQ5TGJOMEdkaXNoRTBIT21xUkhSdnRNd0kyVTNLWENFUEtTTDhiRzZUZldORF9HSUlPcUxuMUw5aXJwMUQ0SWszWE1KaUVEWW9NaE4wQWpOMkFCSzVhNFNaY3F0ZFJtNGYz?oc=5",
-          "fonte": "UOL Notícias",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "titulo": "\"Que saia, que vá embora. Ele não segue a orientação do partido.\" Um clima de insatisfação nos eleitores do PL em Rio Grande, seguida de uma forte pressão sobre o partido. O vereador Salomão Moraes, que se elegeu sob a legenda de Jair Bolsonaro co",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04VW1DNUZvMV9QSzRrUlYtZmE2OXl2T2lSLU1CMU1zdnk5M0J0b25CaDdSZG1OU3dtV2REd3F2V3FqSVBtLXVhcmlsdGNvYmUzUmc?oc=5",
+          "fonte": "Instagram",
+          "data": "02/07/2025 04:00",
+          "timestamp": 1751439600
         }
       ]
     },
@@ -1370,18 +1328,18 @@
           "timestamp": 1792566000
         },
         {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
           "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
           "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
           "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
+        },
+        {
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
         },
         {
           "titulo": "Marciano Perondi (PL) foi eleito deputado federal na noite deste domingo (4). Catarinense, o político passou a residir em Pelotas e já havia disputado a Prefeitura do município nas eleições de 2024. Na eleição municipal, Perondi chegou ao segundo turno, m",
