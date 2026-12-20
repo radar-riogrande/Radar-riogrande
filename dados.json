@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "19/12/2026 às 20:23",
+  "atualizado_em": "19/12/2026 às 21:38",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -265,6 +265,13 @@
           "timestamp": 1797449490
         },
         {
+          "titulo": "Eleições 2026: Ficha de Juquinha (PSB)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC05VFc0Tkt0a09qY3NNZU5hdS1YU3pITmJzWE1kYzMwRHlFNmYyWVVlNWN0Q0h3bG1ERzBYR1o1Y0UtQmFvb21FV01jT2FHZWY0TWw1bTJBX0UtQmdyY1Vub3N0VUJLYTNpby1rLXE5RE9zYWxnekRhdVc5R2xwQWFKMlB5WjV6ZDVxREdYeFB3djVRYUhkeUR2QUdlZlN4M2FlVXJyNGY0NkYw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
           "titulo": "Incêndio atinge Monte do Galo, em Carnaúba dos Dantas",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFhOQTNyaFl2SlN4VEtEUk5YMXc0WFQydmIzYmZWRU9vc2lpMFlQbHQtUkdQaXNKNlJ4Qi10a0xsR1NKU011dkUxR2l4Y0VUV0ZoQWNWenY2aXZkUDE2blJBVmFiazdBc0xuVGZrOXd6bTZGbmtkQ1J4X1ZCS0tDaml5N0hoQWFKTzZyYnZsOFZCZV8yM1F5cDllblZnNVZuQ2FydzFJcWNVM3BFNVdDQUhPRXhBTmhfMGd6Y2Rn0gHMAUFVX3lxTFBMNUpuZnV0Y3M0RmNHcTg0d2R2alpERkFRVWRkaFhteXhVNktMRUZLc185VUt5c3hYX1EzdnNZUUxUcUNmcTNOT0dYYTZadzdyUnJ3Q09lWFZyTEtTM3A3Z0ZLYWlIUTh0b3VGQU8yRWF0ZFVWSVFfTXlMQ1RfMGt3VUJKd2JjRUxhcF9ENTBTb0hjaG5BWEhuTFRYcFlQVnJxdjl0TTRHY2NibS04ZGNNVkV6ODk1SVhzNkVBaU0xMmJDbHhHOENSQnRTdg?oc=5",
           "fonte": "G1",
@@ -284,13 +291,6 @@
           "fonte": "Facebook",
           "data": "06/09/2026 04:00",
           "timestamp": 1788678000
-        },
-        {
-          "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NDItUFZGY1psNTZZRlhyMlNFUkRpQndvRDhfS0R5b0RFNGNGc3d5S2k3dld1cEEtUmFCQS1RaXo4MWgtQ0RzWWN0NTQ0cG9xXzlpWXFn?oc=5",
-          "fonte": "Instagram",
-          "data": "15/08/2026 04:00",
-          "timestamp": 1786777200
         }
       ]
     },
@@ -361,77 +361,6 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "03/11/2025 05:00",
           "timestamp": 1762156800
-        }
-      ]
-    },
-    {
-      "nome": "Denise Rodrigues Marques",
-      "nome_urna": "Professora Denise Marques",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 82.993,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cassino",
-        "Cidade Nova"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797423889,
-      "ultima_noticia_data": "16/12/2026",
-      "atividades": [
-        {
-          "titulo": "HISTÓRICO! Fim da Escala 6x1 no Brasil 🇧🇷\n\nA partir de hoje (16), começa a valer a nova jornada de trabalho no país. A carga cai de 44 para 42 horas semanais, com dois dias de descanso remunerado.\n\nVitória da classe trabalhadora! ⭐️",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2VVMUVQQTlKdTltWWZXSlJ5MHlOY3REVndZVHU2NElfRFh4VTFoZmdXTjlpRENhdHRoZHRRMGRvendKWGJMWVFqZ1JPMTBqZTlVMW82ZXVfTmhYZE52SDY1cFdrQjJDM09McklfckdXX183VC14bXZYT243N2w3NERFRTNfMEpOWF8tMjlJcFVHb25jTWhXVllmcGo5aHlULVBjU3RHbk5wbWxMekdGdUJreG1PSTV1aFdOa293N1hNVGVRdUdjZXZlNFBacmFCQ2dNdUFRTTM1YTRfTEpj?oc=5",
-          "fonte": "Facebook",
-          "data": "16/12/2026 09:24",
-          "timestamp": 1797423889
-        },
-        {
-          "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "10/12/2026 20:20",
-          "timestamp": 1796944818
-        },
-        {
-          "titulo": "Rio Grande abre oficialmente a 4ª Semana Municipal de Conscientização e Luta pelo Parto Humanizado",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0RNZ2dmUjU5RXlZUU1wcHlhNDNESFR6VWxpODh0VGJXdmhKVXBtSjNyYU1FT2FTcmppYW9WYmg3cEV4ZkNnalp4YXNjbmwxLTVNczRDaXBaaWxzeVVnZURFSDFNdmUtY01HcHZiak5vZU1OZ3FEQ2RFRmVOZVliT2pCeEpfaXozVkxrdHhLWlVKNEZkUTE3dURiakdzeW9oSFR1eU9rTWtMbktENWZNMGx1a3ZGbEQ5RlQxdXM2YzAtSkFOY3pMNTJ2UFNIdkxVZ1Ywb3FsajkwV1VjM0FNQ2dmUEk2ZFJSSm5WTENTZVNheFJONFJHLTdn?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "16/11/2026 05:00",
-          "timestamp": 1794816000
-        },
-        {
-          "titulo": "NOTA PÚBLICA \n\nAté onde as pessoas vão por pequenos conflitos do dia a dia?\n\nNesta terça-feira, 25 de agosto, vivi uma situação pela qual jamais imaginaria passar. \n\nApós um incidente no trânsito, a condutora do outro veículo me acompanhou até o local onde eu faria um exame médico e, após sair do carro, partiu para cima de mim com socos na cabeça e no rosto.\n\nNão houve qualquer tentativa de diálogo ou resolução da situação. Ela não foi até o local para conversar sobre o ocorrido. Foi para me confrontar, me agredir física e verbalmente. Fui atingida, fiquei com marcas da agressão e, depois, ela simplesmente foi embora. \n\nFiquei com marcas no corpo. Mas, principalmente, fiquei com uma marca que não aparece: a tristeza, a indignação e a decepção de ter sido agredida daquela forma.\n\nDesde o primeiro momento busquei resolver a situação com respeito e tranquilidade, como acredito que qualquer conflito deve ser resolvido. \n\nAinda assim, fui covardemente agredida.\nEstou profundamente abalada.",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ2p1TjFpN0xxQnJpVEJ2SjRfeVBjUFdlVURQNEI5bzZ5Y1BQSGFPOXFFUnFKYmRNUk1CT21iUV9rdmpxOFpfdjVnTlI3QVAzMXo2LVVKajRsSmVKQzdtenhWWGZwSVBNcm9wTXNCZnU1QTdieDdGRkVKc3JrQnpwenVsQV8tak1aNjVtX3V0RjdNWDRjVXlUVkNKZGxIdHdKVjlBb29PNHh5VGNtRXFWZHp4THpVRVhpWkM1MHdQQkdscTdjcHh0elM4cFFqR2trR3NhUVVYbjVPS2dXUUJ1X3FQZXdxejhpX0ZrNlFmU3luUWhtRDZJQmhn?oc=5",
-          "fonte": "Facebook",
-          "data": "26/08/2026 04:00",
-          "timestamp": 1787727600
-        },
-        {
-          "titulo": "Primeira Semana Municipal das Pessoas Ostomizadas reforça visibilidade, direitos e políticas públicas no Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOREh2RTVrRmZGdEN0S3FQdGpnV2JtYzBEaGlYdlhhNHJyU3hLRlpWQ3dUZk1sbm9zMHBDLTQ1M2UtU1VXbE1kU0tlaEhCZjV4S3ctNWJzLXFSODdJT0hEcDhoVzA0ejYyZW51eVloODVJeEJadE9GS1dJaDhLNzZOS3ZCeUE5MmNoSXkydWR4SW5VYjk0YUVrQ0FBUV96OE03Q1dUV0w2UEJkUWpKTnpjVk1uZEhNaEhaNDRNYjd5dldzeTgxcGlWNHhNOGs4aE1FVGVQV1hoVDd1cEJ4THZCWnpVVFdFWWl4b294WnZzazBVd3YzWHAxTlpZdHZXaXdHRTFRdE9oNTNWczJnVnBHTGhwdw?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "11/11/2025 05:00",
-          "timestamp": 1762848000
         }
       ]
     },
@@ -574,6 +503,77 @@
           "fonte": "Rio Grande TEM",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
+        }
+      ]
+    },
+    {
+      "nome": "Denise Rodrigues Marques",
+      "nome_urna": "Professora Denise Marques",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 82.993,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cassino",
+        "Cidade Nova"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796944818,
+      "ultima_noticia_data": "10/12/2026",
+      "atividades": [
+        {
+          "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "10/12/2026 20:20",
+          "timestamp": 1796944818
+        },
+        {
+          "titulo": "Rio Grande abre oficialmente a 4ª Semana Municipal de Conscientização e Luta pelo Parto Humanizado",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd0RNZ2dmUjU5RXlZUU1wcHlhNDNESFR6VWxpODh0VGJXdmhKVXBtSjNyYU1FT2FTcmppYW9WYmg3cEV4ZkNnalp4YXNjbmwxLTVNczRDaXBaaWxzeVVnZURFSDFNdmUtY01HcHZiak5vZU1OZ3FEQ2RFRmVOZVliT2pCeEpfaXozVkxrdHhLWlVKNEZkUTE3dURiakdzeW9oSFR1eU9rTWtMbktENWZNMGx1a3ZGbEQ5RlQxdXM2YzAtSkFOY3pMNTJ2UFNIdkxVZ1Ywb3FsajkwV1VjM0FNQ2dmUEk2ZFJSSm5WTENTZVNheFJONFJHLTdn?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "16/11/2026 05:00",
+          "timestamp": 1794816000
+        },
+        {
+          "titulo": "NOTA PÚBLICA \n\nAté onde as pessoas vão por pequenos conflitos do dia a dia?\n\nNesta terça-feira, 25 de agosto, vivi uma situação pela qual jamais imaginaria passar. \n\nApós um incidente no trânsito, a condutora do outro veículo me acompanhou até o local onde eu faria um exame médico e, após sair do carro, partiu para cima de mim com socos na cabeça e no rosto.\n\nNão houve qualquer tentativa de diálogo ou resolução da situação. Ela não foi até o local para conversar sobre o ocorrido. Foi para me confrontar, me agredir física e verbalmente. Fui atingida, fiquei com marcas da agressão e, depois, ela simplesmente foi embora. \n\nFiquei com marcas no corpo. Mas, principalmente, fiquei com uma marca que não aparece: a tristeza, a indignação e a decepção de ter sido agredida daquela forma.\n\nDesde o primeiro momento busquei resolver a situação com respeito e tranquilidade, como acredito que qualquer conflito deve ser resolvido. \n\nAinda assim, fui covardemente agredida.\nEstou profundamente abalada.",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ2p1TjFpN0xxQnJpVEJ2SjRfeVBjUFdlVURQNEI5bzZ5Y1BQSGFPOXFFUnFKYmRNUk1CT21iUV9rdmpxOFpfdjVnTlI3QVAzMXo2LVVKajRsSmVKQzdtenhWWGZwSVBNcm9wTXNCZnU1QTdieDdGRkVKc3JrQnpwenVsQV8tak1aNjVtX3V0RjdNWDRjVXlUVkNKZGxIdHdKVjlBb29PNHh5VGNtRXFWZHp4THpVRVhpWkM1MHdQQkdscTdjcHh0elM4cFFqR2trR3NhUVVYbjVPS2dXUUJ1X3FQZXdxejhpX0ZrNlFmU3luUWhtRDZJQmhn?oc=5",
+          "fonte": "Facebook",
+          "data": "26/08/2026 04:00",
+          "timestamp": 1787727600
+        },
+        {
+          "titulo": "O 6º Núcleo do CPERS/Sindicato esteve na sexta-feira (28.11) na Praça da Alfândega em Porto Alegre, participando da Etapa Estadual da 6ª Mostra Pedagógica do CPERS, um verdadeiro pulsar de emoções do que proporciona a educação pública. \n\nO projeto \"Presente Ausente – O Silêncio Do Bullying: uma proposta de instalação artística do 8º ano de tempo integral\", da Escola Alfredo Ferreira Rodriguês, de Rio Grande, foi o destaque dos anos finais do ensino fundamental. Coordenado pela professora Sara Pinkoski Luzzardi, e executado pelos estudantes Murillo Carvalho Vergara e Lucas Rodrigues da Silva, o resultado emocionou a todos, não só pela temática necessária, mas por mostrar o poder da educação pública e de qualidade na vida dos jovens. \n\nSete projetos do 6° Núcleo foram selecionados para participarem entre os 150 apresentados em todo o Estado, o que muito nos orgulha e faz de todos/as vencedores! \n\n#6Nucleo #CPERS #EducaçaoPublica \n\nLeia e veja mais fotos deste momento emocionante em https",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdG1mRXUwbElDRHQ1YWFLd0NqVGo1QXB4amNmdU0zX0h1VGhPUXpFZjV1U3JBemc4Qk96RFFpcUlfaWoxQnBpcnZPRkFHMkJXT2hyR3NieWYxUTNiM2RiZmtEcVJvS25xMFRVYS0yNzlnX0JvN0hvQ09RMHlGa0xnaVkzTHBjbGxnaENDTmhVQnNQTU9nb3Z5VHRhSi1hM0lCUV92ZFROdGFKQnc2RGdNQTI1emVleDhTQ1hSc3R5V0o5QWYxWWZyZFdWTkJ4Y2xuOWlrcXA3bjhjaksyQm1JUkhlWUppQlZLLWNjUDRYUlA0QQ?oc=5",
+          "fonte": "Facebook",
+          "data": "01/12/2025 05:00",
+          "timestamp": 1764576000
+        },
+        {
+          "titulo": "Primeira Semana Municipal das Pessoas Ostomizadas reforça visibilidade, direitos e políticas públicas no Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOREh2RTVrRmZGdEN0S3FQdGpnV2JtYzBEaGlYdlhhNHJyU3hLRlpWQ3dUZk1sbm9zMHBDLTQ1M2UtU1VXbE1kU0tlaEhCZjV4S3ctNWJzLXFSODdJT0hEcDhoVzA0ejYyZW51eVloODVJeEJadE9GS1dJaDhLNzZOS3ZCeUE5MmNoSXkydWR4SW5VYjk0YUVrQ0FBUV96OE03Q1dUV0w2UEJkUWpKTnpjVk1uZEhNaEhaNDRNYjd5dldzeTgxcGlWNHhNOGs4aE1FVGVQV1hoVDd1cEJ4THZCWnpVVFdFWWl4b294WnZzazBVd3YzWHAxTlpZdHZXaXdHRTFRdE9oNTNWczJnVnBHTGhwdw?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "11/11/2025 05:00",
+          "timestamp": 1762848000
         }
       ]
     },
@@ -1054,6 +1054,76 @@
       ]
     },
     {
+      "nome": "Júlio César Lamim Martins de Oliveira",
+      "nome_urna": "Júlio Lamim",
+      "partido": "UNIÃO",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 56.150,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Miguel de Castro Moreira"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1794556800,
+      "ultima_noticia_data": "13/11/2026",
+      "atividades": [
+        {
+          "titulo": "Júlio Lamim Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3dCYTFfRzFHUm0wVVo0eVJZWDdDcnRHbkNadkdGYTVLU1hhakdmb2l1Y2xKSXpscEtpak5VdXZyaENYQlVPQ0VUcXV5ZWJsUHBKTEZpdTBEc29mYWZ5OUFXcFdNdmpFZmRFOVVCd0x3bXEwbVVHaGt3YUwyQkhyX05vdkJWb3FlaGo3QVlLUW1nMmUzemdUbE1XUXQ2dVRlR2hZVndNaVlqdw?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
+          "fonte": "Facebook",
+          "data": "23/09/2026 04:00",
+          "timestamp": 1790146800
+        },
+        {
+          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 10:44",
+          "timestamp": 1786887895
+        },
+        {
+          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "05/08/2026 04:00",
+          "timestamp": 1785913200
+        }
+      ]
+    },
+    {
       "nome": "Giovani Bastos Moralles",
       "nome_urna": "Giovani Moralles",
       "partido": "PRD",
@@ -1091,13 +1161,6 @@
           "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
           "fonte": "O Litorâneo",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
@@ -1158,6 +1221,13 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
           "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
           "fonte": "O Litorâneo",
@@ -1177,83 +1247,6 @@
           "fonte": "Facebook",
           "data": "14/08/2026 04:00",
           "timestamp": 1786690800
-        },
-        {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
-          "fonte": "GZH",
-          "data": "22/05/2026 04:00",
-          "timestamp": 1779433200
-        }
-      ]
-    },
-    {
-      "nome": "Júlio César Lamim Martins de Oliveira",
-      "nome_urna": "Júlio Lamim",
-      "partido": "UNIÃO",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 56.150,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Miguel de Castro Moreira"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1791097200,
-      "ultima_noticia_data": "04/10/2026",
-      "atividades": [
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
-          "fonte": "Facebook",
-          "data": "23/09/2026 04:00",
-          "timestamp": 1790146800
-        },
-        {
-          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 10:44",
-          "timestamp": 1786887895
-        },
-        {
-          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "05/08/2026 04:00",
-          "timestamp": 1785913200
-        },
-        {
-          "titulo": "Ao longo dos últimos anos, o deputado federal Busato e o vereador Júlio Lamim trabalharam juntos para melhorar a vida das pessoas em Rio Grande. Com esse trabalho, conquistaram recursos para pavimentação de ruas e importantes investimentos para a",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teTVqRU5KVFRLTk12SGhLNXhjQUhOdXhfaFNNUUI2TGNxT1dQUHZVenlRUENRNG9VNTk5WE9kbmt2d0NpSlEzcUlLZWtORktvZ19NVFNR?oc=5",
-          "fonte": "Instagram",
-          "data": "30/05/2026 04:00",
-          "timestamp": 1780124400
         }
       ]
     },
@@ -1288,9 +1281,16 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1790838000,
-      "ultima_noticia_data": "01/10/2026",
+      "ultima_noticia_ts": 1792566000,
+      "ultima_noticia_data": "21/10/2026",
       "atividades": [
+        {
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
         {
           "titulo": "Eu acredito e o Rio Grande também!",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydmpYVEs3WC0wWkNKMmZhMmxFVmNXbzMxb2szWUVnR2RqOU5Mc01XUVZKT0pJbnNkeVktQmxWb2JidFNCYVd5bG56UFppOU9mVW0ydDJB?oc=5",
@@ -1598,14 +1598,6 @@
       "politico": "Lary"
     },
     {
-      "titulo": "HISTÓRICO! Fim da Escala 6x1 no Brasil 🇧🇷\n\nA partir de hoje (16), começa a valer a nova jornada de trabalho no país. A carga cai de 44 para 42 horas semanais, com dois dias de descanso remunerado.\n\nVitória da classe trabalhadora! ⭐️",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2VVMUVQQTlKdTltWWZXSlJ5MHlOY3REVndZVHU2NElfRFh4VTFoZmdXTjlpRENhdHRoZHRRMGRvendKWGJMWVFqZ1JPMTBqZTlVMW82ZXVfTmhYZE52SDY1cFdrQjJDM09McklfckdXX183VC14bXZYT243N2w3NERFRTNfMEpOWF8tMjlJcFVHb25jTWhXVllmcGo5aHlULVBjU3RHbk5wbWxMekdGdUJreG1PSTV1aFdOa293N1hNVGVRdUdjZXZlNFBacmFCQ2dNdUFRTTM1YTRfTEpj?oc=5",
-      "fonte": "Facebook",
-      "data": "16/12/2026 09:24",
-      "timestamp": 1797423889,
-      "politico": "Professora Denise Marques"
-    },
-    {
       "titulo": "Rio Grande inaugura o primeiro CRAS do Balneário Cassino",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWUtZTBmX1hFbE9rZkg1X2g1REMyaUZxc0lldG1UNld1NTdpa0NsNllyWjlNQU5Tb3RvNFMtcm91d1A4WFYwQUhmVXdkUFRqeTV1ckhDRFRybzhYdXl6Ml9BYVhMWUhweE1qc3NkNWc0c0ZObEFBdGJGa3h5SU5CQlkzcmozbkxJcE1hSHhwdzNRSkpIdDE0TzBLZUlBLUk4bjJKY0FCS1gwMjJna1VDUmlSb3Q?oc=5",
       "fonte": "Prefeitura Municipal de Rio Grande",
@@ -1659,6 +1651,14 @@
       "fonte": "Rio Grande TEM",
       "data": "05/12/2026 05:00",
       "timestamp": 1796457600,
+      "politico": "Rogério Gomes"
+    },
+    {
+      "titulo": "Grupo Oceano. . O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdXVjZUFhUEFQb3FSNmVmM0JSWTh1NmVkOHl6MG1fdmNjR2ZyeGpkNVJYZ2lTQVVlVU5KZXROb19hWUlacnk2ZktwVC1fU2tTYTlRbFREQW5qVEdpQ0p2dHNZc3pCZEdGUWV1cXZKc0FYNGFtaVVaUlJyRlJ0NkY0Q2cyOXI2eHRjeG1ZOEhqdUNKQ2RJcnd5OFctUU16QUU2ZlpUY21uRGZfbERPOTkxVm9ZOER1QmtUbnJpZXliSld0WVRuNHVROW1qSFRWVnRXTkNiWnMzWDJ2aVBoQmdHUVo0NG1mdw?oc=5",
+      "fonte": "Facebook",
+      "data": "04/12/2026 05:00",
+      "timestamp": 1796371200,
       "politico": "Rogério Gomes"
     }
   ],
