@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "20/12/2026 às 04:46",
+  "atualizado_em": "20/12/2026 às 05:37",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -61,13 +61,6 @@
           "timestamp": 1794816000
         },
         {
-          "titulo": "Reunião com a prefeita de Rio Grande, Darlene Pereira, para fortalecer a parceria entre a Polícia Rodoviária Federal e o município. Conversamos sobre possibilidades de integração e cooperação, especialmente nas áreas de videomonitoramento e seguran",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlalJCX243cjVSVG44by1ZSDV6Y1FSVEZabWhmTFRyZXl2RkktUzhWeXptaHhTdXNoc3c1YTFHS1QyRjRrNlNnTDRFWXlERldfZlhNdzk2OTM0RVFSeHc?oc=5",
-          "fonte": "Instagram",
-          "data": "07/11/2026 05:00",
-          "timestamp": 1794038400
-        },
-        {
           "titulo": "Darlene anuncia novas estruturas e projetos para fortalecer o esporte no Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOHZHdXdYN0tPVGxtUEFUWUVzQ0JOLUZDa2NSREM1MVBRWk12T044NDk4LVVXRzhsVkxCWnhvVUxDa3ZsRUFrQktmbVRlWWs3SU1uMDZjQXJiZ0VpMlNUSWRxVDFKN2FCak85aXc2bTVHTjBrb3N6a2V1REFmekJHc1pUMGwyNVBKeDhSbUVudHdROW9xeUhSQWhvMi15cElaRzlhQ2RVMl83MWlBMUxXVTRXYXVWV2NkdlBwRlRkdHFFYzdkUnk2SmVoUXhGUHU2amc?oc=5",
           "fonte": "Prefeitura Municipal de Rio Grande",
@@ -119,6 +112,34 @@
           "fonte": "Facebook",
           "data": "18/12/2026 13:14",
           "timestamp": 1797610464
+        },
+        {
+          "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "08/12/2026 17:29",
+          "timestamp": 1796761754
+        },
+        {
+          "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "03/12/2026 21:04",
+          "timestamp": 1796342690
+        },
+        {
+          "titulo": "Rio Grande terá simulado sobre inundações e chuvas intensas nesta quarta-feira (9)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHV0UUFURXhMajI3UndlbzZpX3Rzd2cybmU5OTdDc3ViS1hna0VQenY4R0tybU9kcm56QVJ0cE9Vd05UWTdGdkJoY3NFeXAwUjIxb3RncHk3akFLeVZBNnBQS2drWUM3c1NWY3JFeDJKdGFyUlNaUnBtbFlNbkxLV1RRMzk3S3RuWnQtbWgwZXYwMnV5eEdTSHdiQlk1d2FJYUoyMWgyenRkeDZRSm8wU2czZw?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "08/09/2026 04:00",
+          "timestamp": 1788850800
+        },
+        {
+          "titulo": "Rio Grande terá Unidade do ICMBio",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gci16ZkVIeVlMQmJwVW4wdktKeWtiVDVaaXFRREpuX1VWZUNqbHVmajc5bHQwdzlENzZhNTFOUkhFdWY1ZmNZcXBTdVRfYlFBczJVUFVGcFJzNlBhY3pLZWx6cnhGTnRhOTlLZlJ2bVVVSVdk?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "06/07/2026 04:00",
+          "timestamp": 1783321200
         }
       ]
     }
@@ -337,76 +358,6 @@
       ]
     },
     {
-      "nome": "Júlio César Lamim Martins de Oliveira",
-      "nome_urna": "Júlio Lamim",
-      "partido": "UNIÃO",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 56.150,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Miguel de Castro Moreira"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797442617,
-      "ultima_noticia_data": "16/12/2026",
-      "atividades": [
-        {
-          "titulo": "Movimento político pelo fim da Zona Azul ganha força em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGlYY0JPejQ2aEZPNWxqUDJlQTlPQU1pbHhvTmstSW45ZFJlUm9EQmx1M0t3LVVURVRsRjZnVDJMTGd2c3ZiMDRESWlrTlNYOU0yMzBEX291MUxWQWdmZnQyVUdlc2dIX256RlBnUlhzNFM0OUtYdzhIdGVaeGl4U3NBZ0JKY0pINWdhSHNyUWdrQzQ4Z0VvdHczZ21hNHVLM2F0OTdmSjUzNzY3LU1uNjJud0J3c1pfWlU3S2tCX0JfSkt0MVcxV2JYaVZzb21vbExz?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "16/12/2026 14:36",
-          "timestamp": 1797442617
-        },
-        {
-          "titulo": "Júlio Lamim Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3dCYTFfRzFHUm0wVVo0eVJZWDdDcnRHbkNadkdGYTVLU1hhakdmb2l1Y2xKSXpscEtpak5VdXZyaENYQlVPQ0VUcXV5ZWJsUHBKTEZpdTBEc29mYWZ5OUFXcFdNdmpFZmRFOVVCd0x3bXEwbVVHaGt3YUwyQkhyX05vdkJWb3FlaGo3QVlLUW1nMmUzemdUbE1XUXQ2dVRlR2hZVndNaVlqdw?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
-          "fonte": "Facebook",
-          "data": "23/09/2026 04:00",
-          "timestamp": 1790146800
-        },
-        {
-          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "05/08/2026 04:00",
-          "timestamp": 1785913200
-        }
-      ]
-    },
-    {
       "nome": "Ângelo Fernando Silva Ribeiro",
       "nome_urna": "Nando Ribeiro",
       "partido": "PT",
@@ -474,6 +425,77 @@
           "fonte": "CORSAN",
           "data": "15/06/2026 04:00",
           "timestamp": 1781506800
+        }
+      ]
+    },
+    {
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
+      "partido": "PSDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 439.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência",
+        "Bolaxa"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797380873,
+      "ultima_noticia_data": "15/12/2026",
+      "atividades": [
+        {
+          "titulo": "Photo by D'Luka Modas (@dlukamodas) · December 16, 2026",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hVUQ0dzVTYTZmREFnUGExTkRwQnUxbjZOaUVJZUlwdUhYZ0U2d1poOTQ2eS1oSXlrTHlnTHlDMlo5ZlBaYUhlc3V3QWV3emRQcnc?oc=5",
+          "fonte": "Instagram",
+          "data": "15/12/2026 21:27",
+          "timestamp": 1797380873
+        },
+        {
+          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
+          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
+          "fonte": "G1",
+          "data": "01/09/2026 04:00",
+          "timestamp": 1788246000
         }
       ]
     },
@@ -764,9 +786,16 @@
       "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796457600,
+      "ultima_noticia_ts": 1796473017,
       "ultima_noticia_data": "05/12/2026",
       "atividades": [
+        {
+          "titulo": "Coronel Pitz recebe honraria na Câmara de Beltrão",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzdzMUZwOEZ6M0hsQkJvSWMyTFZMTG5UMXFCc2N2OUc5aEJ4YjhoRU1Mb1JBT2V0aFZ2OV9nQUQwcS1ZSDZZa29JN201dURPYnNnMi1PaWJYZzdXSk96T0ZSUWdwdnNsNF9HY1JMUUtQRHpsODNzYmlDd0V5Tll6ZjNKaUt0YjgzMHh2XzRvZnpvWm5mdm0ycjNvQQ?oc=5",
+          "fonte": "Jornal de Beltrão",
+          "data": "05/12/2026 09:16",
+          "timestamp": 1796473017
+        },
         {
           "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
@@ -775,11 +804,11 @@
           "timestamp": 1796457600
         },
         {
-          "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "03/12/2026 21:04",
-          "timestamp": 1796342690
+          "titulo": "Grupo Oceano. . O Grupo Oceano conversou com o prefeito em exercício que assumiu o passo municipal na ausência da prefeita Darlene Pereira e do vice Renato Gomes. Na conversa, o vereador Rogério Gomes explicou sobre as ações tomadas nos dois dias frente à Prefeitura Municipal e sobre como foi a experiência de assumir a cidade do Rio Grande. \n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdXVjZUFhUEFQb3FSNmVmM0JSWTh1NmVkOHl6MG1fdmNjR2ZyeGpkNVJYZ2lTQVVlVU5KZXROb19hWUlacnk2ZktwVC1fU2tTYTlRbFREQW5qVEdpQ0p2dHNZc3pCZEdGUWV1cXZKc0FYNGFtaVVaUlJyRlJ0NkY0Q2cyOXI2eHRjeG1ZOEhqdUNKQ2RJcnd5OFctUU16QUU2ZlpUY21uRGZfbERPOTkxVm9ZOER1QmtUbnJpZXliSld0WVRuNHVROW1qSFRWVnRXTkNiWnMzWDJ2aVBoQmdHUVo0NG1mdw?oc=5",
+          "fonte": "Facebook",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
         },
         {
           "titulo": "Coronel Rogério Gomes Pitz recebe título de Cidadão Honorário de Francisco Beltrão",
@@ -789,11 +818,11 @@
           "timestamp": 1796284800
         },
         {
-          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
-          "fonte": "Polícia Penal",
-          "data": "22/10/2026 04:00",
-          "timestamp": 1792652400
+          "titulo": "🏛️ Presidente da Câmara, Rogério Gomes, assume como prefeito em exercício até sexta-feira (4)\n\nO presidente da Câmara Municipal, Rogério Gomes, assumiu, na manhã desta quinta-feira (3), o cargo de prefeito em exercício do Rio Grande, em razão do afastamento temporário da prefeita Darlene Pereira, que está em período de férias, e do vice-prefeito Renatinho Gomes, que cumpre agendas em Porto Alegre.\n\nDurante o período, Rogério dará continuidade ao trabalho desenvolvido pela Administração Municipal, seguindo as orientações deixadas pela prefeita e pelo vice-prefeito.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: Contém texto alternativo.",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNXzRfNGdTX2Z0d29RUll3WDRkdlVYV1dkOEN3RjY2cFZwWlJsMGxpcVFYZl96cGlCbW5pLVRsalZlb1JnRFRsU0tUM3g3NndJSGVZRE1YTmJBY2Z0TXFNV1lBMmRqQUNNTVlLdlo1SmZTbUVfRHd4dGUySUFSVlVhYTVVdjRoNF94N3JWTDFQYmtycVhXSFRaeU1HYldISnhLMVlIbVR6YWNtVW00THA0Q2o4amxKZVRuVUNpX0IzeTRzcXZYbUE2VmJ2c0FZazZxaDhuUTJXM2tSem5FOXJ5elpPSGdDQndmczhYR0ZJMHlBY3NxTFQyQ0lodTFZYW1M?oc=5",
+          "fonte": "Facebook",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
         }
       ]
     },
@@ -1011,17 +1040,16 @@
       ]
     },
     {
-      "nome": "Luciano da Silva Figueiredo",
-      "nome_urna": "Luka",
-      "partido": "PSDB",
+      "nome": "Júlio César Lamim Martins de Oliveira",
+      "nome_urna": "Júlio Lamim",
+      "partido": "UNIÃO",
       "cargo_mesa": "",
-      "bens_declarados": "R$ 439.000,00",
+      "bens_declarados": "R$ 56.150,00",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Cassino",
-        "Querência",
-        "Bolaxa"
+        "Centro",
+        "Miguel de Castro Moreira"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -1038,46 +1066,46 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "",
+      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1795507200,
-      "ultima_noticia_data": "24/11/2026",
+      "ultima_noticia_ts": 1794556800,
+      "ultima_noticia_data": "13/11/2026",
       "atividades": [
         {
-          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
-          "fonte": "Instagram",
-          "data": "24/11/2026 05:00",
-          "timestamp": 1795507200
-        },
-        {
-          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
+          "titulo": "Júlio Lamim Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3dCYTFfRzFHUm0wVVo0eVJZWDdDcnRHbkNadkdGYTVLU1hhakdmb2l1Y2xKSXpscEtpak5VdXZyaENYQlVPQ0VUcXV5ZWJsUHBKTEZpdTBEc29mYWZ5OUFXcFdNdmpFZmRFOVVCd0x3bXEwbVVHaGt3YUwyQkhyX05vdkJWb3FlaGo3QVlLUW1nMmUzemdUbE1XUXQ2dVRlR2hZVndNaVlqdw?oc=5",
           "fonte": "G1",
           "data": "13/11/2026 05:00",
           "timestamp": 1794556800
         },
         {
-          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         },
         {
-          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
+          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
+          "fonte": "Facebook",
+          "data": "23/09/2026 04:00",
+          "timestamp": 1790146800
         },
         {
-          "titulo": "Candidatos a deputado estadual em RS; veja quem são e os números — de J a Z",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOc3JITXJWc0pBaUdrYV9nbWJXVi12WWh4U1hRY1RlWTBBX2Y4bThnQVdHQUJ5VHY5dEVQQTNTcnkwSGpsT2ZYS0YtVUVtOUpEeEwxa1A5UHVKaGxPeE4xRlpPSzIwTElPMEs3d0dXbFl3U2pzSEVOMFpQcXp1aUp3RjY3M29BTVBtdjlhemZCVHJOazYxRFRsc2xjYnE5NHFqSE5Ub051MU9QRHZoeEM5ZDJOd0tfMzgzVWgxRjZDS01hVnhwRU1hbDMyakp2T3kySzl1WjBTVXFPdWxPXzl3TUVKZjJYY0tpdTVyNjhNSDZtQ1o0SkR1VHV2eGhnZ9IBjAJBVV95cUxOanNlZUlSQ0dVYWlvNHhIYXB4YjZ4RVBFdllBMU1hN2NtRUswSkt5YmJFLXB1MGpwbXlwcGlPeGxWUkNjTEpUWDJiNlRjMkNYYzJlNUpoY1M3ejVya0pVQ3AtUjM5UGoyX2kyWFhldDljUUVmUERKN0NSSHVoeU5ta1g3ODV5Y011dGtGRm1KaWc5WU93UmE0ZHYxNndHZVktcGNlSlNYV1Jyc3lkVjNiSUMzQkxrWFlWUHhjZjJUcG5jRFJpYmRISVNSMV9aMlZYVFhYYnhpd3pZLVduWExDakQ2YW1WbkdCNmFKTzg1aDRRczItM25MdFZQM2Z1U3YtMlVKZktPdkxrOWRt?oc=5",
-          "fonte": "G1",
-          "data": "01/09/2026 04:00",
-          "timestamp": 1788246000
+          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 10:44",
+          "timestamp": 1786887895
+        },
+        {
+          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "05/08/2026 04:00",
+          "timestamp": 1785913200
         }
       ]
     },
@@ -1179,13 +1207,6 @@
           "timestamp": 1792566000
         },
         {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
           "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
           "fonte": "O Litorâneo",
@@ -1205,6 +1226,13 @@
           "fonte": "Facebook",
           "data": "14/08/2026 04:00",
           "timestamp": 1786690800
+        },
+        {
+          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
+          "fonte": "GZH",
+          "data": "22/05/2026 04:00",
+          "timestamp": 1779433200
         }
       ]
     },
@@ -1239,16 +1267,9 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
+      "ultima_noticia_ts": 1790838000,
+      "ultima_noticia_data": "01/10/2026",
       "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
         {
           "titulo": "Eu acredito e o Rio Grande também!",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydmpYVEs3WC0wWkNKMmZhMmxFVmNXbzMxb2szWUVnR2RqOU5Mc01XUVZKT0pJbnNkeVktQmxWb2JidFNCYVd5bG56UFppOU9mVW0ydDJB?oc=5",
@@ -1564,6 +1585,14 @@
       "politico": "Nando Ribeiro"
     },
     {
+      "titulo": "Photo by D'Luka Modas (@dlukamodas) · December 16, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hVUQ0dzVTYTZmREFnUGExTkRwQnUxbjZOaUVJZUlwdUhYZ0U2d1poOTQ2eS1oSXlrTHlnTHlDMlo5ZlBaYUhlc3V3QWV3emRQcnc?oc=5",
+      "fonte": "Instagram",
+      "data": "15/12/2026 21:27",
+      "timestamp": 1797380873,
+      "politico": "Luka"
+    },
+    {
       "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
       "fonte": "Folha de S.Paulo",
@@ -1588,6 +1617,14 @@
       "politico": "Professora Denise Marques"
     },
     {
+      "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
+      "fonte": "Prefeitura Municipal de Rio Grande",
+      "data": "08/12/2026 17:29",
+      "timestamp": 1796761754,
+      "politico": "Renatinho Gomes"
+    },
+    {
       "titulo": "E eu que agora sou cidadã Rio-Grandina, gente?! ❤️ Que alegria encontrar vocês hoje nessa cidade que eu amo e receber esse título ao lado do meu amigo e companheiro @henriquefontana13! Obrigada ao vereador Glauber Nunes Pedroso pela iniciativ",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MRVNHWEFSeUoxZlBFT19ydmt3eWwyeE42b3h6dnU0Wk9xVUd1SWNxMFczTnl3dnp1clhOTUprc2E2TVV3LUxkUG8yeUhtdjhlX3c?oc=5",
       "fonte": "Instagram",
@@ -1596,27 +1633,11 @@
       "politico": "Nilton Machado"
     },
     {
-      "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "05/12/2026 05:00",
-      "timestamp": 1796457600,
-      "politico": "Rogério Gomes"
-    },
-    {
-      "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-      "fonte": "GZH",
-      "data": "04/12/2026 05:00",
-      "timestamp": 1796371200,
-      "politico": "Laurinha"
-    },
-    {
-      "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "03/12/2026 21:04",
-      "timestamp": 1796342690,
+      "titulo": "Coronel Pitz recebe honraria na Câmara de Beltrão",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzdzMUZwOEZ6M0hsQkJvSWMyTFZMTG5UMXFCc2N2OUc5aEJ4YjhoRU1Mb1JBT2V0aFZ2OV9nQUQwcS1ZSDZZa29JN201dURPYnNnMi1PaWJYZzdXSk96T0ZSUWdwdnNsNF9HY1JMUUtQRHpsODNzYmlDd0V5Tll6ZjNKaUt0YjgzMHh2XzRvZnpvWm5mdm0ycjNvQQ?oc=5",
+      "fonte": "Jornal de Beltrão",
+      "data": "05/12/2026 09:16",
+      "timestamp": 1796473017,
       "politico": "Rogério Gomes"
     }
   ],
