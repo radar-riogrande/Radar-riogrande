@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "22/12/2026 às 06:45",
+  "atualizado_em": "22/12/2026 às 07:42",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -225,6 +225,77 @@
       ]
     },
     {
+      "nome": "Nilton Mendes Machado",
+      "nome_urna": "Nilton Machado",
+      "partido": "REPUBLICANOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Junção",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "17/12/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797530404,
+      "ultima_noticia_data": "17/12/2026",
+      "atividades": [
+        {
+          "titulo": "Meu discurso da última sessão ordinária de 2026 do dia 16/12, onde abordei os seguinte assuntos: 1º Emendas Impositivas 2º Nossa Apae 3º Obra da nossa PONTE 🫡",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LQVdzM3pSbF9sUFZWUWR5dUlkQ2tCUmQwbWZwWHlvb2tqMFQzM3c4dXp0QXpMTURZV0x5VndFVS1rWEVzQjk0WUdqZGZtUVlQQ3ZMazBR?oc=5",
+          "fonte": "Instagram",
+          "data": "17/12/2026 15:00",
+          "timestamp": 1797530404
+        },
+        {
+          "titulo": "E eu que agora sou cidadã Rio-Grandina, gente?! ❤️ Que alegria encontrar vocês hoje nessa cidade que eu amo e receber esse título ao lado do meu amigo e companheiro @henriquefontana13! Obrigada ao vereador Glauber Nunes Pedroso pela iniciativ",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MRVNHWEFSeUoxZlBFT19ydmt3eWwyeE42b3h6dnU0Wk9xVUd1SWNxMFczTnl3dnp1clhOTUprc2E2TVV3LUxkUG8yeUhtdjhlX3c?oc=5",
+          "fonte": "Instagram",
+          "data": "07/12/2026 23:21",
+          "timestamp": 1796696473
+        },
+        {
+          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
+        },
+        {
+          "titulo": "candidato nilton machado | eleiçoes 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 12:54",
+          "timestamp": 1786895664
+        }
+      ]
+    },
+    {
       "nome": "Júlio César Lamim Martins de Oliveira",
       "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
@@ -291,76 +362,6 @@
           "fonte": "Instagram",
           "data": "28/08/2026 04:00",
           "timestamp": 1787900400
-        }
-      ]
-    },
-    {
-      "nome": "Jefferson Bonilha Mendes",
-      "nome_urna": "Lary",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Hidráulica"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797442617,
-      "ultima_noticia_data": "16/12/2026",
-      "atividades": [
-        {
-          "titulo": "Movimento político pelo fim da Zona Azul ganha força em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGlYY0JPejQ2aEZPNWxqUDJlQTlPQU1pbHhvTmstSW45ZFJlUm9EQmx1M0t3LVVURVRsRjZnVDJMTGd2c3ZiMDRESWlrTlNYOU0yMzBEX291MUxWQWdmZnQyVUdlc2dIX256RlBnUlhzNFM0OUtYdzhIdGVaeGl4U3NBZ0JKY0pINWdhSHNyUWdrQzQ4Z0VvdHczZ21hNHVLM2F0OTdmSjUzNzY3LU1uNjJud0J3c1pfWlU3S2tCX0JfSkt0MVcxV2JYaVZzb21vbExz?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "16/12/2026 14:36",
-          "timestamp": 1797442617
-        },
-        {
-          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "10/12/2026 05:00",
-          "timestamp": 1796889600
-        },
-        {
-          "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
-          "fonte": "Instagram",
-          "data": "26/11/2026 05:00",
-          "timestamp": 1795680000
-        },
-        {
-          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
-          "fonte": "Instagram",
-          "data": "17/05/2026 04:00",
-          "timestamp": 1779001200
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
         }
       ]
     },
@@ -621,22 +622,21 @@
       ]
     },
     {
-      "nome": "Nilton Mendes Machado",
-      "nome_urna": "Nilton Machado",
-      "partido": "REPUBLICANOS",
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
+      "partido": "PODEMOS",
       "cargo_mesa": "",
       "bens_declarados": "Mistério...",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
         "Parque Marinha",
-        "Junção",
-        "Vila Militar"
+        "Hidráulica"
       ],
       "presenca": {
         "presentes": "A conferir",
         "total": "A conferir",
-        "ultima_sessao": "17/12/2026"
+        "ultima_sessao": "18/DEZ/2026"
       },
       "financeiro": {
         "meses_exercidos": 24,
@@ -648,46 +648,46 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
+      "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796696473,
-      "ultima_noticia_data": "07/12/2026",
+      "ultima_noticia_ts": 1796889600,
+      "ultima_noticia_data": "10/12/2026",
       "atividades": [
         {
-          "titulo": "E eu que agora sou cidadã Rio-Grandina, gente?! ❤️ Que alegria encontrar vocês hoje nessa cidade que eu amo e receber esse título ao lado do meu amigo e companheiro @henriquefontana13! Obrigada ao vereador Glauber Nunes Pedroso pela iniciativ",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MRVNHWEFSeUoxZlBFT19ydmt3eWwyeE42b3h6dnU0Wk9xVUd1SWNxMFczTnl3dnp1clhOTUprc2E2TVV3LUxkUG8yeUhtdjhlX3c?oc=5",
-          "fonte": "Instagram",
-          "data": "07/12/2026 23:21",
-          "timestamp": 1796696473
-        },
-        {
-          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
           "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
+          "data": "10/12/2026 05:00",
+          "timestamp": 1796889600
         },
         {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 12:54",
-          "timestamp": 1786895664
-        },
-        {
-          "titulo": "Uma bandeira nas mãos, um futuro inteiro pela frente. 💙💚🧡 Que a gente nunca perca a esperança de construir um Rio Grande melhor para quem está chegando. Foto @fredyvieira #BetoFantinel #Beto15500 PROPAGANDA ELEITORAL - ELEICAO 2026 RO",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaHhqQTJGVjdJb0MtMEg1bGZYSzUxNkpQa1VXNTREcUlPM3pPV2kzYkd4V25tc1pxdzFpYi1ZM0o5T2ZqM29qMXZROG4wTWhYckE?oc=5",
+          "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kYzJBN2RlOE9DMjQ0TmYxQm9mVzQxT2JFZlFuRUx5eDlCeGtyOHBQdHprYkkwZzdxWG5qcXUzN3N6RngxYU9PdWpHQUtrcFdTTHc?oc=5",
           "fonte": "Instagram",
-          "data": "16/08/2026 04:00",
-          "timestamp": 1786863600
+          "data": "26/11/2026 05:00",
+          "timestamp": 1795680000
+        },
+        {
+          "titulo": "Prêmio Mulheres Pérolas Negras terá mais uma edição nesta quarta-feira na Câmara de Nova Friburgo",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbHF4eG1JMXU1cmlUNXJvNFR3bE1xTF9nZ3NrdUNQaDBwZUNIcWJvem1UdmN4TF93emlieHdYSkZCZGZnMjZ5dDRrN19hWE5wOWlwUnBlaGxpYkdNZHBNUUp3clRSQUlVOEFzaE03RzRheWhtR1NHS3pZLWRBTmNEd3h2OFc5M2JTMW1MVnRKRGVqRlBQMWFpOFFnRGRMWGU4T2ZOWGJyWDh3SUtkNXppVlJIbGw3cFBKcDNlRDh5ZEZ5NWF3UWFMMnZTYmh3TGM?oc=5",
+          "fonte": "Descubra Nova Friburgo",
+          "data": "14/07/2026 04:00",
+          "timestamp": 1784012400
+        },
+        {
+          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
+          "fonte": "Instagram",
+          "data": "17/05/2026 04:00",
+          "timestamp": 1779001200
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
         }
       ]
     },
@@ -1151,16 +1151,16 @@
       "ultima_noticia_data": "21/10/2026",
       "atividades": [
         {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
-          "fonte": "O Litorâneo",
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
         {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
+          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
+          "fonte": "O Litorâneo",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
@@ -1233,6 +1233,13 @@
           "fonte": "O Litorâneo",
           "data": "20/10/2026 04:00",
           "timestamp": 1792479600
+        },
+        {
+          "titulo": "Marciano Perondi (PL) foi eleito deputado federal na noite deste domingo (4). Catarinense, o político passou a residir em Pelotas e já havia disputado a Prefeitura do município nas eleições de 2024. Na eleição municipal, Perondi chegou ao segundo turno, m",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TenpRcVppcU9kNm5VZHFpMms3V0xVR1ZMT0F0Nm4wSHJrdk5ZTkVPNmV4cFBqTk0zN1FfY0htX0ltVjY3T2diZFNna0NIR01qYXc?oc=5",
+          "fonte": "Instagram",
+          "data": "05/10/2026 04:00",
+          "timestamp": 1791183600
         }
       ]
     },
@@ -1342,6 +1349,13 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "Vinte anos depois de um dos maiores desastres ambientais da história do Rio Grande do Sul, a Justiça condenou os responsáveis a pagar mais de R$8 milhões por danos ao Rio dos Sinos.\n\nA decisão atende a um pedido do Ministério Público gaúcho e condena o Curtume Kern Mattes e dois ex-diretores. A indenização é de R$7,8 milhões por danos materiais ambientais, mais R$500 mil por danos morais coletivos. \n\n🔹 O caso aconteceu em outubro de 2006, quando o descarte irregular de efluentes contaminados provocou a morte de cerca de 86 toneladas de peixes de pelo menos 16 espécies. O cálculo da indenização considerou a mortandade, os impactos na reprodução e os danos ao ecossistema.\n\nSegundo a promotora Ximena Cardozo Ferreira, os recursos devem ser destinados ao Fundo para Reconstituição de Bens Lesados para financiar projetos ambientais.\n\nComo a decisão é de primeira instância, ainda cabe recurso. A empresa foi procurada, mas não se manifestou até a publicação deste vídeo e o espaço segue em aber",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZkNGYk1ucW1oNGJVTFk1bkhIOUZnQTlLRC10Nk9Wa0dDWG4xWnVOQXU1d0JZdDZlTTNhZFBMWXlOdlZTekxnd3dvLWllNF9Sb3ZDa0JYQnREZE5sOXo2RkFxNV84RzZhSGtzRnN6OVd2UnN1R01yRXFhaVFmRXo5Z0I5VlpmQkVkVFkwM21oTTVWS0hlbDdpcmlQaE55Y0dadnh1VThBUjFzcUpaQnFmTmhDQk5vVkY4bHRJa3IwLTB3UldHVzRGc0U4VW54QzBudmU4ODlxQm15M28?oc=5",
+          "fonte": "Facebook",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
+        },
+        {
           "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkw2ZjJweDUzTlNYMWZCSjZpZVN5SnBXRUtac2IwMDlNMjBFWVJwdmhLMEo5MUprQTViSEtFb0dfZ2pEdlFSb2xXbS1OVUFveUtQYWhCTTZMSXlBT2hFRkV1QXZ3UDNMaXAyb2pqRzZGNHZlc2NWT3JVWFk3aTBDNDg4R0liZlM4RlNzUEtwZjMtNVdPQ0VaNDBMSFVrbHF5enpKWGhTdGhGN2RyMlJ3S1NxdS15bnN2UnREdjN6aC1ETFg0LWc?oc=5",
           "fonte": "Rio Grande TEM",
@@ -1356,11 +1370,11 @@
           "timestamp": 1764748800
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
+          "titulo": "Casa de Bombas da Rua Salgado Filho está 100% de volta! Após uma tentativa de furto que danificou a estrutura, a Prefeitura concluiu nesta quinta (17) o conserto da bomba de drenagem do local! O que foi feito? ⚙️ Compra e troca do motor ⚡ Compra e in",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2RGIyR1h4TkNXRjFhQkpucjNOUS1ES0F6UTd1NEtCdmdQRjh4eEh0RkNRd3MzeEN3Z2thVFduY3RycE5wNFYxY3lvb2xtTEJXTGhQRjhn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/04/2025 04:00",
+          "timestamp": 1744959600
         }
       ]
     },
@@ -1540,6 +1554,14 @@
       "politico": "Renatinho Gomes"
     },
     {
+      "titulo": "Meu discurso da última sessão ordinária de 2026 do dia 16/12, onde abordei os seguinte assuntos: 1º Emendas Impositivas 2º Nossa Apae 3º Obra da nossa PONTE 🫡",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LQVdzM3pSbF9sUFZWUWR5dUlkQ2tCUmQwbWZwWHlvb2tqMFQzM3c4dXp0QXpMTURZV0x5VndFVS1rWEVzQjk0WUdqZGZtUVlQQ3ZMazBR?oc=5",
+      "fonte": "Instagram",
+      "data": "17/12/2026 15:00",
+      "timestamp": 1797530404,
+      "politico": "Nilton Machado"
+    },
+    {
       "titulo": "Movimento político pelo fim da Zona Azul ganha força em Rio Grande",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOGlYY0JPejQ2aEZPNWxqUDJlQTlPQU1pbHhvTmstSW45ZFJlUm9EQmx1M0t3LVVURVRsRjZnVDJMTGd2c3ZiMDRESWlrTlNYOU0yMzBEX291MUxWQWdmZnQyVUdlc2dIX256RlBnUlhzNFM0OUtYdzhIdGVaeGl4U3NBZ0JKY0pINWdhSHNyUWdrQzQ4Z0VvdHczZ21hNHVLM2F0OTdmSjUzNzY3LU1uNjJud0J3c1pfWlU3S2tCX0JfSkt0MVcxV2JYaVZzb21vbExz?oc=5",
       "fonte": "O Litorâneo",
@@ -1610,14 +1632,6 @@
       "data": "07/12/2026 23:21",
       "timestamp": 1796696473,
       "politico": "Nilton Machado"
-    },
-    {
-      "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "05/12/2026 05:00",
-      "timestamp": 1796457600,
-      "politico": "Rogério Gomes"
     }
   ],
   "mural_bairros": [
