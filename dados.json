@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "23/12/2026 às 12:42",
+  "atualizado_em": "23/12/2026 às 13:42",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798040565,
+    "timestamp": 1798044142,
     "data_hora": "23/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798040565,
+      "ultima_noticia_ts": 1798044142,
       "ultima_noticia_data": "23/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "23/12/2026",
-          "timestamp": 1798040565
+          "timestamp": 1798044142
         },
         {
           "titulo": "Hoje foi um dia importante na Câmara Municipal de Rio Grande, com a eleição da Presidência e da Mesa Diretora. Tenho a satisfação de compartilhar que fui eleito para ocupar o cargo de 2º vice-presidente da Mesa Diretora. Pelo terceiro ano consecutivo, t",
@@ -605,11 +605,11 @@
           "timestamp": 1792479600
         },
         {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
+          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
+          "fonte": "GZH",
+          "data": "22/05/2026 04:00",
+          "timestamp": 1779433200
         },
         {
           "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
@@ -712,11 +712,11 @@
           "timestamp": 1797971186
         },
         {
-          "titulo": "Diocese de Rio Grande - RS",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhQ253MzEyaWkyUkJuNUFvM1Y2V2ZFRFVGZU11R0VIODJJc1J0bzNqOW5QZzRaZDUzbV9vUnJHZ1QxdVdhS2pLdHBXbG5ud0hBa0pKaEdpbGthQVl3NXZtbzJadEdRV0FZQU9v?oc=5",
-          "fonte": "Facebook",
-          "data": "07/12/2026 02:22",
-          "timestamp": 1796620974
+          "titulo": "Em sessão na presidência da Câmara Municipal de Rio Grande, tive a honra e a alegria de receber hoje o título de cidadão Rio-grandino, homenagem feita pelo trabalho em prol do desenvolvimento e inovação realizados para o município representando a R",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yd3ZfUGpLWTR1ZTF6aG9DbnBsTkFuaDJ6X0xDNkh5VFZYU1IyMDF4SUZiYzZ0SVFHSUhvU0VqN0JCQ3JtZHFWVUoybnJhSHJ2alE?oc=5",
+          "fonte": "Instagram",
+          "data": "11/12/2026 17:38",
+          "timestamp": 1797021496
         }
       ]
     },
@@ -1075,77 +1075,6 @@
       ]
     },
     {
-      "nome": "Luiz Francisco Spotorno",
-      "nome_urna": "Luiz Francisco Spotorno",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 1.369.682,10",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Barra"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1795852800,
-      "ultima_noticia_data": "28/11/2026",
-      "atividades": [
-        {
-          "titulo": "GIRO PELO RIO GRANDE\nCâmaras gastam mais de 63 \nmilhões com viagens e cursos\nEstado - RS - Só as diárias dos Legislativos gaúchos consumiram 38 milhões e 500 mil em 2025, aumento de 37% sobre 2024. O levantamento do jornalista Giovani Grizotti usa dados da Muniscan. Entre os maiores valores citados estão Pelotas, com um milhão e 206 mil; Rosário do Sul, com um milhão, 14 mil e 36; Torres, com 949 mil e 700; Tramandaí, com 891 mil e 800; e Bagé, com 743 mil e 300. Os totais envolvem diferentes categorias de despesas.\n\nEm São Borja, a conta chegou a 620 mil e 253, alta de 44%. Desse total, 371 mil e nove foram para diárias. O pagamento tem previsão legal e não configura irregularidade por si só, mas precisa respeitar as regras e atender ao interesse público.\n\n(Redação, João Lemes. Fonte: Fronteira 360, com levantamento de Giovani Grizotti e dados da Muniscan)",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOWtXWWNoYVhhVm9OdmZCR281SWR5UFdWS21HRXlEQUpCSEZkN1pLN2gtRm1JSzVER2tkUlpjSFpLcERfZDRrSEVXTzFaVmpMVmR3d0czd1FyOGFNeXdMSjhMY3RuUWhDS1p2MUVkRGlsMTk0eG91YXJ2OENSTzR3eTFmR3FOSHBQNmtmRTVtUHphNV9QTFMwTnFXMWczM2s2aHdKWWVIdmF5Wjl4ek9wb3Q4NDN3QUpoSjdhNGFNU0Y4WGo2MXZEVEpnaWVtRTNjbVBvc2xNdjIzWUo1OHJfSm9nZ20tZw?oc=5",
-          "fonte": "Facebook",
-          "data": "28/11/2026 05:00",
-          "timestamp": 1795852800
-        },
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Senador Hamilton Mourão (Republicanos-RS) disse que tem acompanhado os trabalhos de recuperação do Rio Grande do Sul após as enchentes que atingiram o estado em 2024. “Há um planejamento. Há obras de prevenção para contenção de encostas, para a questão dos diques que têm que ser feitos na região da Grande Porto Alegre onde houve uma inundação enorme. A própria questão da ocupação irregular nas margens dos rios, principalmente ali no Vale do Taquari”. Mourão lembra que as medidas são competência do Poder Executivo e que cabe ao Legislativo fornecer os instrumentos legais que possibilitem a realização das obras.\n\nEm entrevista ao programa Assunto de Estado, o senador fala desse e de outros temas importantes para o seu estado, como a entrada em vigor do acordo Mercosul–União Europeia.\n\n#RioGrandedoSul #enchetes2024 #enchentesRS #AcordoMercosulUniãoEuropeia\n@GeneralHamiltonMourão\n\n🎥 O programa #AssuntodeEstado estreia às segundas-feiras, às 20h, na #tvsenado\n📲 Todos os episódios dessa temp",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1E5S3k0dXprSFZPWUJLYWdDMWs1czlzajVjc3h4WngwU2xlYlZqQ256d3RzVDlTT2taTUdCdm1jTmVKLXVFcS02T0c0Vks3eFhTS3FPem91TE9TbEI2MHFRNWdVVXZ5NDFUNGY0X3BKM3lsTExuX2MxWDRWZjlVNnl3R1UzQlgweS16dnlqMnJWN21Ba0dOc2g5bUt2djNMeVo2eXNjTmktazczbm0xbXh3bU9pcVpMc2JkY0g1dHFhVUhoTTY1R0xUSkxRaEk4akVHU3FhcExFNlM2?oc=5",
-          "fonte": "Facebook",
-          "data": "15/06/2026 04:00",
-          "timestamp": 1781506800
-        },
-        {
-          "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkw2ZjJweDUzTlNYMWZCSjZpZVN5SnBXRUtac2IwMDlNMjBFWVJwdmhLMEo5MUprQTViSEtFb0dfZ2pEdlFSb2xXbS1OVUFveUtQYWhCTTZMSXlBT2hFRkV1QXZ3UDNMaXAyb2pqRzZGNHZlc2NWT3JVWFk3aTBDNDg4R0liZlM4RlNzUEtwZjMtNVdPQ0VaNDBMSFVrbHF5enpKWGhTdGhGN2RyMlJ3S1NxdS15bnN2UnREdjN6aC1ETFg0LWc?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "12/05/2026 04:00",
-          "timestamp": 1778569200
-        },
-        {
-          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
-        }
-      ]
-    },
-    {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PODEMOS",
@@ -1358,6 +1287,77 @@
       ]
     },
     {
+      "nome": "Luiz Francisco Spotorno",
+      "nome_urna": "Luiz Francisco Spotorno",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 1.369.682,10",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Barra"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1792566000,
+      "ultima_noticia_data": "21/10/2026",
+      "atividades": [
+        {
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
+          "titulo": "Senador Hamilton Mourão (Republicanos-RS) disse que tem acompanhado os trabalhos de recuperação do Rio Grande do Sul após as enchentes que atingiram o estado em 2024. “Há um planejamento. Há obras de prevenção para contenção de encostas, para a questão dos diques que têm que ser feitos na região da Grande Porto Alegre onde houve uma inundação enorme. A própria questão da ocupação irregular nas margens dos rios, principalmente ali no Vale do Taquari”. Mourão lembra que as medidas são competência do Poder Executivo e que cabe ao Legislativo fornecer os instrumentos legais que possibilitem a realização das obras.\n\nEm entrevista ao programa Assunto de Estado, o senador fala desse e de outros temas importantes para o seu estado, como a entrada em vigor do acordo Mercosul–União Europeia.\n\n#RioGrandedoSul #enchetes2024 #enchentesRS #AcordoMercosulUniãoEuropeia\n@GeneralHamiltonMourão\n\n🎥 O programa #AssuntodeEstado estreia às segundas-feiras, às 20h, na #tvsenado\n📲 Todos os episódios dessa temp",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1E5S3k0dXprSFZPWUJLYWdDMWs1czlzajVjc3h4WngwU2xlYlZqQ256d3RzVDlTT2taTUdCdm1jTmVKLXVFcS02T0c0Vks3eFhTS3FPem91TE9TbEI2MHFRNWdVVXZ5NDFUNGY0X3BKM3lsTExuX2MxWDRWZjlVNnl3R1UzQlgweS16dnlqMnJWN21Ba0dOc2g5bUt2djNMeVo2eXNjTmktazczbm0xbXh3bU9pcVpMc2JkY0g1dHFhVUhoTTY1R0xUSkxRaEk4akVHU3FhcExFNlM2?oc=5",
+          "fonte": "Facebook",
+          "data": "15/06/2026 04:00",
+          "timestamp": 1781506800
+        },
+        {
+          "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkw2ZjJweDUzTlNYMWZCSjZpZVN5SnBXRUtac2IwMDlNMjBFWVJwdmhLMEo5MUprQTViSEtFb0dfZ2pEdlFSb2xXbS1OVUFveUtQYWhCTTZMSXlBT2hFRkV1QXZ3UDNMaXAyb2pqRzZGNHZlc2NWT3JVWFk3aTBDNDg4R0liZlM4RlNzUEtwZjMtNVdPQ0VaNDBMSFVrbHF5enpKWGhTdGhGN2RyMlJ3S1NxdS15bnN2UnREdjN6aC1ETFg0LWc?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "12/05/2026 04:00",
+          "timestamp": 1778569200
+        },
+        {
+          "titulo": "Jornal do Comércio. . O Rio Grande do Sul avança rumo à transição demográfica. Enquanto a população brasileira deverá começar a cair em 2042, o Estado já passará por esse processo a partir de 2027. Não à toa, possui 20,15% da sua população composta por pessoas idosas (acima dos 65 anos), percentual elevado frente aos 13,46% do País, além da maior idade mediana entre as unidades da federação. \n\nNesse contexto, 19 das 20 cidades mais envelhecidas do Braisl ficam em território gaúcho, conforme os dados do último censo do Instituto Brasileiro de Geografia e Estatística (IBGE), de 2022.\n\n🎙️Ana Stobbe\n\n📲 Leia a matéria completa em jornaldocomercio.com\n\n#MapaEconômico #MapaEconômicodoRS #RioGrandedoSul #Demografia #Idosos #IBGE",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSE9PYURXNGdmVmFBTFNXZDc5WGJWeHduYXVKTzZzckZlU3dYZ05rUE12RnY0RHpPMUhsZTI4OXRhVG1QUElDOXRWWnV0WDZRRl9tWXFKWGtLX3hhNzZiTFZza0g5Z1J0REFxWVh5b1NGUDhHSE1Md1BUczQxUTlyNEgxdlRCbWI4aEkwb0xfRUFPdkRWQjZUX2ZtRm12ZjI3TkliTVp5cTJNQVdzdjZZOVpnZVhxTnpaZm1idG5ZMlBKSWg2LW1jNWpoZWNTLVVhT3FUYlZIWlZIUlo3emVKdVlnbmYzeG5qZzRnci1NRXhwZHZURW1iVW84UmFWZ2pXSGFNbkNtRDJ6RHZUWnc?oc=5",
+          "fonte": "Facebook",
+          "data": "01/05/2026 04:00",
+          "timestamp": 1777618800
+        },
+        {
+          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
+        }
+      ]
+    },
+    {
       "nome": "Giovani Bastos Moralles",
       "nome_urna": "Giovani Moralles",
       "partido": "PRD",
@@ -1397,6 +1397,13 @@
           "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
+        },
+        {
+          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1549,7 +1556,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "23/12/2026",
-      "timestamp": 1798040565,
+      "timestamp": 1798044142,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1633,12 +1640,12 @@
       "politico": "Repolhinho"
     },
     {
-      "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3NFZGdCXzhSUkg5TnRLSU1xYlFjYTZTYTFkc25SUGRJVzJ2SE9DblMxeDhuel9lNTFUeHRJSUJPdGVNVUtCcUVKaDBJdHI2ejgtY05hbXBlXzBfQWtpWDZMZ2JtdG5vQ3pTNUhVTWpzTW9NOVI5NHcyMklUME11RmVKV1gyQWdDaEpkV3Z5Mnh6LXU5eGs5N0lFNjdWQUJfaUN3UTlabUpEYXRFMjJaSEF2c0otclVRa2FreGgxQTA4UEQt?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "10/12/2026 20:20",
-      "timestamp": 1796944818,
-      "politico": "Professora Denise Marques"
+      "titulo": "Em sessão na presidência da Câmara Municipal de Rio Grande, tive a honra e a alegria de receber hoje o título de cidadão Rio-grandino, homenagem feita pelo trabalho em prol do desenvolvimento e inovação realizados para o município representando a R",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yd3ZfUGpLWTR1ZTF6aG9DbnBsTkFuaDJ6X0xDNkh5VFZYU1IyMDF4SUZiYzZ0SVFHSUhvU0VqN0JCQ3JtZHFWVUoybnJhSHJ2alE?oc=5",
+      "fonte": "Instagram",
+      "data": "11/12/2026 17:38",
+      "timestamp": 1797021496,
+      "politico": "Eninho"
     }
   ],
   "mural_bairros": [
