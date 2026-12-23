@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "23/12/2026 às 01:47",
+  "atualizado_em": "23/12/2026 às 02:44",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798001245,
+    "timestamp": 1798004643,
     "data_hora": "23/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798001245,
+      "ultima_noticia_ts": 1798004643,
       "ultima_noticia_data": "23/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "23/12/2026",
-          "timestamp": 1798001245
+          "timestamp": 1798004643
         },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
@@ -333,6 +333,13 @@
           "fonte": "Facebook",
           "data": "22/12/2026 22:02",
           "timestamp": 1797987734
+        },
+        {
+          "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2026 17:29",
+          "timestamp": 1797971355
         }
       ]
     },
@@ -442,13 +449,6 @@
           "timestamp": 1797977584
         },
         {
-          "titulo": "Atenção, pesca artesanal! Informações sobre nosso PL 263/2025, que impacta positivamente a pesca do bagre, do dourado e do surubim.",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWHM4MXV1RlN4a3JidjRfc3otb1p0dzh1NEp1QWZGdjd1dVl6VmtQd2NIczlNTUJ2OC14NktUdDRmcWgzcVhHYmVSMGE1VHdKMWRQOWlR?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 14:50",
-          "timestamp": 1797961852
-        },
-        {
           "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
           "fonte": "G1",
@@ -461,6 +461,13 @@
           "fonte": "Folha de S.Paulo",
           "data": "29/10/2026 04:00",
           "timestamp": 1793257200
+        },
+        {
+          "titulo": "Para garantir os direitos das pessoas com deficiência vote 1511 para deputado federal ✨ @rogeriocarboni",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50blBEcGIxdm5VblB6T3FyWU1IM29oMVY5TFhxTmNyRHF2LWM2cGtmNUkxV091ZHFlbnhEeVRTU2h3VURaX3pyMzBCM2dDTnFibkJERWJR?oc=5",
+          "fonte": "Instagram",
+          "data": "17/09/2026 04:00",
+          "timestamp": 1789628400
         },
         {
           "titulo": "candidato nilton machado | eleiçoes 2026",
@@ -726,11 +733,11 @@
           "timestamp": 1797021496
         },
         {
-          "titulo": "A transferência do controle societário da Usina Termelétrica Rio Grande (UTE) foi garantida, na manhã desta terça-feira (24), após o parecer favorável dos dois desembargadores federais da 3ª Turma do Tribunal Regional Federal da 4ª Região (TRF4). Luís",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93R25keExWaksxNkl4bVZoZkNKUmRXUnF0cjdqcDJTUXFZMl8yTGExd1o2a3d1ODhrUXFjeHNZdVZ6YTFlaFhyV2lwMlN0WHlDNUE?oc=5",
-          "fonte": "Instagram",
-          "data": "24/03/2026 04:00",
-          "timestamp": 1774335600
+          "titulo": "Diocese de Rio Grande - RS",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhQ253MzEyaWkyUkJuNUFvM1Y2V2ZFRFVGZU11R0VIODJJc1J0bzNqOW5QZzRaZDUzbV9vUnJHZ1QxdVdhS2pLdHBXbG5ud0hBa0pKaEdpbGthQVl3NXZtbzJadEdRV0FZQU9v?oc=5",
+          "fonte": "Facebook",
+          "data": "07/12/2026 02:22",
+          "timestamp": 1796620974
         }
       ]
     },
@@ -764,15 +771,15 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796924340,
+      "ultima_noticia_ts": 1796889600,
       "ultima_noticia_data": "10/12/2026",
       "atividades": [
         {
           "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
           "fonte": "O Litorâneo",
-          "data": "10/12/2026 14:39",
-          "timestamp": 1796924340
+          "data": "10/12/2026 05:00",
+          "timestamp": 1796889600
         },
         {
           "titulo": "🚛 COLETA PROGRAMADA – 14ª EDIÇÃO Já está disponível o novo cronograma da Coleta Programada em Rio Grande! Os recolhimentos acontecerão entre os dias 30 de novembro e 5 de janeiro de 2027, contemplando diversos bairros do município. Orga",
@@ -1221,11 +1228,11 @@
           "timestamp": 1787900400
         },
         {
-          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 10:44",
-          "timestamp": 1786887895
+          "titulo": "Júlio Lamim 44100 - Candidato a deputado estadual do RS pelo UNIÃO | Eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2xRVExoSjVPU3lMTm52SnltbXZZMWsyMmF0X19ZWC0wWmR2N1JxSnpUWnpGdkRQWFo3WHV3Q1hzb2dNSFdfTkotT1pSSGoxRThvbWZtUTIzWGFTSVdycHJmSldvbVc4Qno0VG9yWDBXdFhtZ1Y5ZHRteW94cGJtUTlLWXJ4d2F3NktzRnA2bw?oc=5",
+          "fonte": "ND Mais",
+          "data": "11/08/2026 04:32",
+          "timestamp": 1786433575
         }
       ]
     },
@@ -1264,16 +1271,16 @@
       "ultima_noticia_data": "21/10/2026",
       "atividades": [
         {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
-          "fonte": "O Litorâneo",
+          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
+          "fonte": "GZH",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
         {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
+          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
+          "fonte": "O Litorâneo",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
@@ -1328,18 +1335,18 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "TRADIÇÃO 🎓 Um dos colégios mais tradicionais de Rio Grande, o Colégio Salesiano Leão XIII, completa 125 anos neste domingo (18). Fundada em 18 de outubro de 1901, a instituição segue funcionando no mesmo endereço onde começou suas atividade",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wWWtweVZWLVRaVlJFeDg3TVJyR2Fzam9RXy1XSXgwYVlmaW42TE1Lc091UlZIb2lIcUJjNkRjTTQtNFdyTlk3Qmc2SmFrSGVyMHc?oc=5",
+          "fonte": "Instagram",
+          "data": "18/10/2026 04:00",
+          "timestamp": 1792306800
+        },
+        {
           "titulo": "Quem conhece confia, vote 1300 Jonas Reis deputado federal!",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaVJaSGlKekF0cHBXNUFMVFB2N2ZScGhLV0V0QlQ4RDBIbG54UHlGY0JxN21Nd3ZJcXJvYWFndnlreVloRFVlOF8wamdkeDZIZEd4RTlzaG5wSnYtT1djZ0o5UnZqNXhSNXh2X280S3NqT2FPWkFuTnFvUW1hdTByTmkyc1h2cC1jcnUzenZKaThSVVlWdFVmcTBZSTZyR1dIVUhhVElQaEFIVHBEeFIwN0g3Q0ZwUWtmbU5r?oc=5",
           "fonte": "Facebook",
           "data": "03/10/2026 04:00",
           "timestamp": 1791010800
-        },
-        {
-          "titulo": "Eu acredito e o Rio Grande também!",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydmpYVEs3WC0wWkNKMmZhMmxFVmNXbzMxb2szWUVnR2RqOU5Mc01XUVZKT0pJbnNkeVktQmxWb2JidFNCYVd5bG56UFppOU9mVW0ydDJB?oc=5",
-          "fonte": "Instagram",
-          "data": "01/10/2026 04:00",
-          "timestamp": 1790838000
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1542,7 +1549,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "23/12/2026",
-      "timestamp": 1798001245,
+      "timestamp": 1798004643,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1568,14 +1575,6 @@
       "data": "22/12/2026 17:29",
       "timestamp": 1797971355,
       "politico": "Flavio Maciel"
-    },
-    {
-      "titulo": "Atenção, pesca artesanal! Informações sobre nosso PL 263/2025, que impacta positivamente a pesca do bagre, do dourado e do surubim.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWHM4MXV1RlN4a3JidjRfc3otb1p0dzh1NEp1QWZGdjd1dVl6VmtQd2NIczlNTUJ2OC14NktUdDRmcWgzcVhHYmVSMGE1VHdKMWRQOWlR?oc=5",
-      "fonte": "Instagram",
-      "data": "22/12/2026 14:50",
-      "timestamp": 1797961852,
-      "politico": "Nilton Machado"
     },
     {
       "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
@@ -1629,9 +1628,17 @@
       "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
       "fonte": "O Litorâneo",
-      "data": "10/12/2026 14:39",
-      "timestamp": 1796924340,
+      "data": "10/12/2026 05:00",
+      "timestamp": 1796889600,
       "politico": "Lary"
+    },
+    {
+      "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
+      "fonte": "Prefeitura Municipal de Rio Grande",
+      "data": "08/12/2026 17:29",
+      "timestamp": 1796761754,
+      "politico": "Renatinho Gomes"
     }
   ],
   "mural_bairros": [
