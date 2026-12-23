@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "22/12/2026 às 20:30",
+  "atualizado_em": "22/12/2026 às 21:47",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1797982208,
+    "timestamp": 1797986863,
     "data_hora": "22/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1797982208,
+      "ultima_noticia_ts": 1797986863,
       "ultima_noticia_data": "22/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "22/12/2026",
-          "timestamp": 1797982208
+          "timestamp": 1797986863
         },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
@@ -1392,6 +1392,13 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "Vinte anos depois de um dos maiores desastres ambientais da história do Rio Grande do Sul, a Justiça condenou os responsáveis a pagar mais de R$8 milhões por danos ao Rio dos Sinos.\n\nA decisão atende a um pedido do Ministério Público gaúcho e condena o Curtume Kern Mattes e dois ex-diretores. A indenização é de R$7,8 milhões por danos materiais ambientais, mais R$500 mil por danos morais coletivos. \n\n🔹 O caso aconteceu em outubro de 2006, quando o descarte irregular de efluentes contaminados provocou a morte de cerca de 86 toneladas de peixes de pelo menos 16 espécies. O cálculo da indenização considerou a mortandade, os impactos na reprodução e os danos ao ecossistema.\n\nSegundo a promotora Ximena Cardozo Ferreira, os recursos devem ser destinados ao Fundo para Reconstituição de Bens Lesados para financiar projetos ambientais.\n\nComo a decisão é de primeira instância, ainda cabe recurso. A empresa foi procurada, mas não se manifestou até a publicação deste vídeo e o espaço segue em aber",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZkNGYk1ucW1oNGJVTFk1bkhIOUZnQTlLRC10Nk9Wa0dDWG4xWnVOQXU1d0JZdDZlTTNhZFBMWXlOdlZTekxnd3dvLWllNF9Sb3ZDa0JYQnREZE5sOXo2RkFxNV84RzZhSGtzRnN6OVd2UnN1R01yRXFhaVFmRXo5Z0I5VlpmQkVkVFkwM21oTTVWS0hlbDdpcmlQaE55Y0dadnh1VThBUjFzcUpaQnFmTmhDQk5vVkY4bHRJa3IwLTB3UldHVzRGc0U4VW54QzBudmU4ODlxQm15M28?oc=5",
+          "fonte": "Facebook",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
+        },
+        {
           "titulo": "Senador Hamilton Mourão (Republicanos-RS) disse que tem acompanhado os trabalhos de recuperação do Rio Grande do Sul após as enchentes que atingiram o estado em 2024. “Há um planejamento. Há obras de prevenção para contenção de encostas, para a questão dos diques que têm que ser feitos na região da Grande Porto Alegre onde houve uma inundação enorme. A própria questão da ocupação irregular nas margens dos rios, principalmente ali no Vale do Taquari”. Mourão lembra que as medidas são competência do Poder Executivo e que cabe ao Legislativo fornecer os instrumentos legais que possibilitem a realização das obras.\n\nEm entrevista ao programa Assunto de Estado, o senador fala desse e de outros temas importantes para o seu estado, como a entrada em vigor do acordo Mercosul–União Europeia.\n\n#RioGrandedoSul #enchetes2024 #enchentesRS #AcordoMercosulUniãoEuropeia\n@GeneralHamiltonMourão\n\n🎥 O programa #AssuntodeEstado estreia às segundas-feiras, às 20h, na #tvsenado\n📲 Todos os episódios dessa temp",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1E5S3k0dXprSFZPWUJLYWdDMWs1czlzajVjc3h4WngwU2xlYlZqQ256d3RzVDlTT2taTUdCdm1jTmVKLXVFcS02T0c0Vks3eFhTS3FPem91TE9TbEI2MHFRNWdVVXZ5NDFUNGY0X3BKM3lsTExuX2MxWDRWZjlVNnl3R1UzQlgweS16dnlqMnJWN21Ba0dOc2g5bUt2djNMeVo2eXNjTmktazczbm0xbXh3bU9pcVpMc2JkY0g1dHFhVUhoTTY1R0xUSkxRaEk4akVHU3FhcExFNlM2?oc=5",
           "fonte": "Facebook",
@@ -1404,13 +1411,6 @@
           "fonte": "Rio Grande TEM",
           "data": "12/05/2026 04:00",
           "timestamp": 1778569200
-        },
-        {
-          "titulo": "Jornal do Comércio. . O Rio Grande do Sul avança rumo à transição demográfica. Enquanto a população brasileira deverá começar a cair em 2042, o Estado já passará por esse processo a partir de 2027. Não à toa, possui 20,15% da sua população composta por pessoas idosas (acima dos 65 anos), percentual elevado frente aos 13,46% do País, além da maior idade mediana entre as unidades da federação. \n\nNesse contexto, 19 das 20 cidades mais envelhecidas do Braisl ficam em território gaúcho, conforme os dados do último censo do Instituto Brasileiro de Geografia e Estatística (IBGE), de 2022.\n\n🎙️Ana Stobbe\n\n📲 Leia a matéria completa em jornaldocomercio.com\n\n#MapaEconômico #MapaEconômicodoRS #RioGrandedoSul #Demografia #Idosos #IBGE",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSE9PYURXNGdmVmFBTFNXZDc5WGJWeHduYXVKTzZzckZlU3dYZ05rUE12RnY0RHpPMUhsZTI4OXRhVG1QUElDOXRWWnV0WDZRRl9tWXFKWGtLX3hhNzZiTFZza0g5Z1J0REFxWVh5b1NGUDhHSE1Md1BUczQxUTlyNEgxdlRCbWI4aEkwb0xfRUFPdkRWQjZUX2ZtRm12ZjI3TkliTVp5cTJNQVdzdjZZOVpnZVhxTnpaZm1idG5ZMlBKSWg2LW1jNWpoZWNTLVVhT3FUYlZIWlZIUlo3emVKdVlnbmYzeG5qZzRnci1NRXhwZHZURW1iVW84UmFWZ2pXSGFNbkNtRDJ6RHZUWnc?oc=5",
-          "fonte": "Facebook",
-          "data": "01/05/2026 04:00",
-          "timestamp": 1777618800
         },
         {
           "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
@@ -1542,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "22/12/2026",
-      "timestamp": 1797982208,
+      "timestamp": 1797986863,
       "politico": "Professora Denise Marques"
     },
     {
