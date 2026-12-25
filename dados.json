@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "25/12/2026 às 15:39",
+  "atualizado_em": "25/12/2026 às 16:39",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798223957,
+    "timestamp": 1798227548,
     "data_hora": "25/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798223957,
+      "ultima_noticia_ts": 1798227548,
       "ultima_noticia_data": "25/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "25/12/2026",
-          "timestamp": 1798223957
+          "timestamp": 1798227548
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -262,13 +262,6 @@
           "fonte": "Facebook",
           "data": "23/12/2026 14:21",
           "timestamp": 1798046480
-        },
-        {
-          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "10/12/2026 14:39",
-          "timestamp": 1796924340
         },
         {
           "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
@@ -475,18 +468,18 @@
           "timestamp": 1797977584
         },
         {
+          "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
+          "fonte": "Instagram",
+          "data": "30/11/2026 05:00",
+          "timestamp": 1796025600
+        },
+        {
           "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
-        },
-        {
-          "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
-          "fonte": "Instagram",
-          "data": "18/06/2025 04:00",
-          "timestamp": 1750230000
         }
       ]
     },
@@ -1137,18 +1130,18 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "Senador Hamilton Mourão (Republicanos-RS) disse que tem acompanhado os trabalhos de recuperação do Rio Grande do Sul após as enchentes que atingiram o estado em 2024. “Há um planejamento. Há obras de prevenção para contenção de encostas, para a questão dos diques que têm que ser feitos na região da Grande Porto Alegre onde houve uma inundação enorme. A própria questão da ocupação irregular nas margens dos rios, principalmente ali no Vale do Taquari”. Mourão lembra que as medidas são competência do Poder Executivo e que cabe ao Legislativo fornecer os instrumentos legais que possibilitem a realização das obras.\n\nEm entrevista ao programa Assunto de Estado, o senador fala desse e de outros temas importantes para o seu estado, como a entrada em vigor do acordo Mercosul–União Europeia.\n\n#RioGrandedoSul #enchetes2024 #enchentesRS #AcordoMercosulUniãoEuropeia\n@GeneralHamiltonMourão\n\n🎥 O programa #AssuntodeEstado estreia às segundas-feiras, às 20h, na #tvsenado\n📲 Todos os episódios dessa temp",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY1E5S3k0dXprSFZPWUJLYWdDMWs1czlzajVjc3h4WngwU2xlYlZqQ256d3RzVDlTT2taTUdCdm1jTmVKLXVFcS02T0c0Vks3eFhTS3FPem91TE9TbEI2MHFRNWdVVXZ5NDFUNGY0X3BKM3lsTExuX2MxWDRWZjlVNnl3R1UzQlgweS16dnlqMnJWN21Ba0dOc2g5bUt2djNMeVo2eXNjTmktazczbm0xbXh3bU9pcVpMc2JkY0g1dHFhVUhoTTY1R0xUSkxRaEk4akVHU3FhcExFNlM2?oc=5",
+          "fonte": "Facebook",
+          "data": "15/06/2026 04:00",
+          "timestamp": 1781506800
+        },
+        {
           "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkw2ZjJweDUzTlNYMWZCSjZpZVN5SnBXRUtac2IwMDlNMjBFWVJwdmhLMEo5MUprQTViSEtFb0dfZ2pEdlFSb2xXbS1OVUFveUtQYWhCTTZMSXlBT2hFRkV1QXZ3UDNMaXAyb2pqRzZGNHZlc2NWT3JVWFk3aTBDNDg4R0liZlM4RlNzUEtwZjMtNVdPQ0VaNDBMSFVrbHF5enpKWGhTdGhGN2RyMlJ3S1NxdS15bnN2UnREdjN6aC1ETFg0LWc?oc=5",
           "fonte": "Rio Grande TEM",
           "data": "12/05/2026 04:00",
           "timestamp": 1778569200
-        },
-        {
-          "titulo": "Jornal do Comércio. . Dois anos após a maior tragédia climática da história do Rio Grande do Sul, as enchentes de maio de 2024, o cenário ainda é de incertezas e cicatrização lenta. O desastre, que expôs de forma trágica a vulnerabilidade da infraestrutura de contenção das cidades, vitimou 185 pessoas e deixou 23 desaparecidos. Hoje, o Estado vive à sombra do medo de novos eventos climáticos extremos.  \n\n✍️ Jamil Aiquel\n📷 Rodrigo Machado/PMSL/Divulgação/JC\n\n📲 Leia a matéria completa em jornaldocomercio.com\n\n#Geral #DasCicatrizesàReconstrução #Reconstrução #Enchente2024 #RioGrandeDoSul",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRXFyZUk0MTU0RkRzQUh3TTYyempUckRzcVpKdDNuN0ltdjdRSEtsbmd5X0g1a3ZGQV9wT0NaTC1veTZDRXN4TVd3OEduQWlCblhZWEFyemVaTWpKb1Rhc1FxeGZGcnVUV1N6SFgzbzBTcVFMUEp1MHBlOUdUeEpHQUNKSnNTaVNUYVdld2NpOVFpZUIxV1J3Y1B0LV93ZFRlWUVMXzZHckFmT0o5OHp2LWRCaVdKdGlLeUtyUDc1U1laZjJ5TDBXSXpIYlFzZDdsUV9sZWo4c2ZKdmp0OWFYcFQwWkRCM3l4YjhDckFMTjFuSXZEYVBqQTFlQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "08/05/2026 04:00",
-          "timestamp": 1778223600
         },
         {
           "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
@@ -1222,11 +1215,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "titulo": "Parobé - Nesta tarde de quarta-feira (3), foi realizada a solenidade que oficializa, para toda a comunidade de Parobé, a Operação Papai Noel, da Brigada Militar. A cerimônia contou com a presença do capitão Rodolfo Petrus, comandante da BM, do prefeito",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUnNPYVVtWG5qRUI2cXg1MzhfYVk0Ymw5dW1rY0Ywb1prc3lQazF0Rm5TNUFkbnlSb2JGU2M3WVoxVnY5TzIycC1rdnhhT09iQ1hCb1ZB?oc=5",
+          "fonte": "Instagram",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
         }
       ]
     },
@@ -1413,6 +1406,13 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "Quem conhece confia, vote 1300 Jonas Reis deputado federal!",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaVJaSGlKekF0cHBXNUFMVFB2N2ZScGhLV0V0QlQ4RDBIbG54UHlGY0JxN21Nd3ZJcXJvYWFndnlreVloRFVlOF8wamdkeDZIZEd4RTlzaG5wSnYtT1djZ0o5UnZqNXhSNXh2X280S3NqT2FPWkFuTnFvUW1hdTByTmkyc1h2cC1jcnUzenZKaThSVVlWdFVmcTBZSTZyR1dIVUhhVElQaEFIVHBEeFIwN0g3Q0ZwUWtmbU5r?oc=5",
+          "fonte": "Facebook",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
+        },
+        {
           "titulo": "SÃO BORJA ESTÁ COM A GENTE! 💙💛\n\nTiago Cadó, candidato a deputado estadual, pede o voto de São Borja para Afonso Motta: um deputado que ajudou a trazer muitos recursos para o município e toda a região.\n\nNeste domingo já sabe, né?! Um voto pela nossa região, um voto por São Borja, um voto pelo Rio Grande do Sul! Vamos juntos!\n\nInteiro pelo Rio Grande. Pelo Rio Grande inteiro.",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVkxSWGp0Tkthbm1xaFJ6R1NfWHlpSXZsV0pNRWtfc2FCY3ZYWk4td3VlV191NVZ3WTRkRTB3eHVOUWR4NGdWeGNlRHJIaXI1alAwYjdjOW1NdDdPNHlsMTN5V2ZaSW1pck1pckotTU1oUWF6MlVyQ1dQUDVpQTZEbnIycWVSd2Nqb2dEU0xnYWp0dDRCa0UybDhiSWdMNURneWtoLVFSY0NiTlJNUmhOV3g2dEROZjhmdDNpWEhsMDBLRkRfZENzc29RNjJmQUhNZ0F1cDJtREFzam9yNS1hM05EeGp6dnAzUHZxSWJ4bjZaSjQ?oc=5",
           "fonte": "Facebook",
@@ -1577,7 +1577,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "25/12/2026",
-      "timestamp": 1798223957,
+      "timestamp": 1798227548,
       "politico": "Professora Denise Marques"
     },
     {
