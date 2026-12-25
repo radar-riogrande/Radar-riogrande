@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "25/12/2026 às 09:43",
+  "atualizado_em": "25/12/2026 às 10:48",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798202620,
+    "timestamp": 1798206527,
     "data_hora": "25/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -50,9 +50,16 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1797863612,
-      "ultima_noticia_data": "21/12/2026",
+      "ultima_noticia_ts": 1797969064,
+      "ultima_noticia_data": "22/12/2026",
       "atividades": [
+        {
+          "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "22/12/2026 16:51",
+          "timestamp": 1797969064
+        },
         {
           "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
@@ -80,13 +87,6 @@
           "fonte": "Facebook",
           "data": "24/07/2026 04:00",
           "timestamp": 1784876400
-        },
-        {
-          "titulo": "Prefeitos de Rio Grande, São Lourenço do Sul e de Pelotas se reuniram nesta segunda-feira para alinhar ações coordenadas tendo em vista fim do pedágio nas rodovias da região",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNLTZOcFdUMklSb21MVE1SaFpobHluV2VBM01XdHYzNUstS0lTYkZOQXVlXy0yMkhTcXhxNFc5Tm03a20wTTFRS2g5OHBrSnFnbWRJdUIzNnpiS3Y5V052RjFrN2JKY3pidnlPWTgwaGtCVmZ2RUx0OXpNaUlmM203SnpyWk9XLW1tV1BFajJKY3VMRjVFdDY1ZHNFZmdBalJOUTlESWgyVlQyT0pSTnRvSHJhcHJ5TGdTekZncnA2YS1pWnMtWG82c2hPR1hueGRMckYzOHU4WHFmWU1icjlKdUhLVE9SdVVHQ3RwWWE1X25keUxGa1NxeEdaX1drX3hVY25QbldnTW9RVXI1V1dGNXh2T0IzRm5GRGtvQVhqRVhYdjFxWVcxZHlvVks3ZG1t?oc=5",
-          "fonte": "Prefeitura de Pelotas",
-          "data": "02/03/2026 05:00",
-          "timestamp": 1772438400
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798202620,
+      "ultima_noticia_ts": 1798206527,
       "ultima_noticia_data": "25/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "25/12/2026",
-          "timestamp": 1798202620
+          "timestamp": 1798206527
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -262,13 +262,6 @@
           "fonte": "Facebook",
           "data": "23/12/2026 14:21",
           "timestamp": 1798046480
-        },
-        {
-          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "10/12/2026 05:00",
-          "timestamp": 1796889600
         },
         {
           "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
@@ -755,17 +748,17 @@
       ]
     },
     {
-      "nome": "Luciano da Silva Figueiredo",
-      "nome_urna": "Luka",
-      "partido": "PSDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 439.000,00",
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
-        "Cassino",
-        "Querência",
-        "Bolaxa"
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -782,46 +775,39 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "",
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1797619200,
+      "ultima_noticia_ts": 1797608920,
       "ultima_noticia_data": "18/12/2026",
       "atividades": [
         {
-          "titulo": "Banrisul Cultural leva o Natal do Grupo Tholl a Tupanciretã após temporal",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWhCcHdKRk80dFdiYkNMQVJtYnZTMVpBcmVPcjZtV0d2REpYX3dDbDNJUGVCTUY1cW9sclhzUGNmcUJPeTQxU1JtUGJZMm1OYUMyVEwxSG5oQnlBSkVzSklKU3N3N3lRRFYwYWZMUTVUOWxnNnd2NG5kMTNJRzVIMEtR?oc=5",
-          "fonte": "Live Marketing News",
-          "data": "18/12/2026 15:40",
-          "timestamp": 1797619200
+          "titulo": "América anuncia retorno do volante Fabinho após 12 temporadas",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZloxdk1EemFJOU85WmNDbnZFRm5xMldvOC0wY3VETlMtNXhDU0VVN0E4V0NFeHFEcElnWDBFelYxNnJpSWItcmNBd2hHU1YzWjFjbk8yUEJMVTNsRmFNck9ZUFNMY19VNUw5YmhUcGNzQVNDOV9qVk8wNlFPbVpMRUR6eERsalZiUlFzSjFvMzZ4ejZ2czNBZGlwcVF4UHpTMVBz?oc=5",
+          "fonte": "Tribuna do Norte",
+          "data": "18/12/2026 12:48",
+          "timestamp": 1797608920
         },
         {
-          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
-          "fonte": "Instagram",
-          "data": "24/11/2026 05:00",
-          "timestamp": 1795507200
-        },
-        {
-          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
           "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
         },
         {
-          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
+          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
+          "fonte": "Prefeitura de Iguaba Grande",
+          "data": "28/10/2026 04:00",
+          "timestamp": 1793170800
+        },
+        {
+          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
         }
       ]
     },
@@ -1089,77 +1075,6 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Junção",
-        "São Miguel",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796284800,
-      "ultima_noticia_data": "03/12/2026",
-      "atividades": [
-        {
-          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
-          "fonte": "Jornal Atual",
-          "data": "27/11/2026 05:00",
-          "timestamp": 1795766400
-        },
-        {
-          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
-          "fonte": "Prefeitura de Iguaba Grande",
-          "data": "28/10/2026 04:00",
-          "timestamp": 1793170800
-        },
-        {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
-          "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
-        },
-        {
-          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        }
-      ]
-    },
-    {
       "nome": "Luiz Francisco Spotorno",
       "nome_urna": "Luiz Francisco Spotorno",
       "partido": "PT",
@@ -1302,6 +1217,77 @@
       ]
     },
     {
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
+      "partido": "PSDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 439.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Querência",
+        "Bolaxa"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1795507200,
+      "ultima_noticia_data": "24/11/2026",
+      "atividades": [
+        {
+          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
+          "fonte": "Instagram",
+          "data": "24/11/2026 05:00",
+          "timestamp": 1795507200
+        },
+        {
+          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Tráfico de drogas: aumento de pena para quem usar inocente avança na Câmara",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX3F6azRyQnRRT2tVTUlmREhuMjRuWUdIYkpTRTVIb2hOUjBXV21TQkxYM2plM1BheE1JdnQ2cTZkclg2OWJOMU1MMVlVUkxBaFIwOENFNmRXa2VhZjlGcE84c0VidVFabjdxWloybEtEeEFfZXJ1NjdRZW1leVBCQWUzV09IX0gxWU5kd0xMa1Z4RWhvSlRkay04UVhFbGNONHpoUk8zby1NajlaRkFEZUZ0UQ?oc=5",
+          "fonte": "CNN Brasil",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
+        },
+        {
+          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        }
+      ]
+    },
+    {
       "nome": "Júlio César Lamim Martins de Oliveira",
       "nome_urna": "Júlio Lamim",
       "partido": "UNIÃO",
@@ -1409,6 +1395,13 @@
           "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
           "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
           "fonte": "GZH",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
+        },
+        {
+          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVDFHTjhWaTRmU2p2dTB0LUJpeVVFUlB5akE4THJsU0hBMFVyM1loTTVCOExOczB5blQwdjFwZ1NjQmdIOTh3NThBUm05dmFiOXVybHE2UGlsYVZZcTgtWGJrUWZhTkFHYnhQZ0VlUWVZSE9sSXk2QnVQc2tJU3JJSHNzSmZPd1Jobjl0a3ZKQjdPWjdBVUUtN2pSMjBTYmhDS2RUSVU2TllVeFVBQm9FYnhmYTl3SC1zWDdJYm1adkZOTkFycXNVT3BDcXNmUQ?oc=5",
+          "fonte": "O Litorâneo",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
         },
@@ -1548,6 +1541,13 @@
           "timestamp": 1792566000
         },
         {
+          "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
+          "fonte": "Instagram",
+          "data": "21/08/2026 04:00",
+          "timestamp": 1787295600
+        },
+        {
           "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
           "fonte": "GZH",
@@ -1560,13 +1560,6 @@
           "fonte": "Universidade Federal do Rio Grande - FURG",
           "data": "08/12/2025 05:00",
           "timestamp": 1765180800
-        },
-        {
-          "titulo": "Começaram as obras na rua 122, que liga o Bolaxa ao Cassino 🚀 Essa é uma conquista e tanto para os moradores da região e pra cidade num todo, já que o trecho liga dois importantes bairros! 👉🏻Fica aqui o meu agradecimento ao Deputado @alexandre.li",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FXzh3SXkwT1VLTlViaG1fVzdEd3lUby02dTcwMUwyc29xWmZZR2IxOWRyZGdYQVZGOHRMV2J1WmZzbjRNU3ZHeDhKSEg5clVkdE04azJB?oc=5",
-          "fonte": "Instagram",
-          "data": "24/09/2025 04:00",
-          "timestamp": 1758697200
         },
         {
           "titulo": "Sexta feira é dia de Resumo Semanal ✅ Nossa semana começou com uma Sessão pra lá de Especial. A inauguração da galeria de acesso à câmara municipal com nome da Maria de Lourdes Lose, uma mulher inspiradora 💜 👉🏻 Ao longo da semana além d",
@@ -1584,7 +1577,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "25/12/2026",
-      "timestamp": 1798202620,
+      "timestamp": 1798206527,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1644,20 +1637,20 @@
       "politico": "Gaúcho dos Bairros"
     },
     {
+      "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
+      "fonte": "Rio Grande TEM",
+      "data": "22/12/2026 16:51",
+      "timestamp": 1797969064,
+      "politico": "Darlene Pereira"
+    },
+    {
       "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
       "fonte": "Facebook",
       "data": "21/12/2026 11:33",
       "timestamp": 1797863612,
       "politico": "Darlene Pereira"
-    },
-    {
-      "titulo": "Banrisul Cultural leva o Natal do Grupo Tholl a Tupanciretã após temporal",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWhCcHdKRk80dFdiYkNMQVJtYnZTMVpBcmVPcjZtV0d2REpYX3dDbDNJUGVCTUY1cW9sclhzUGNmcUJPeTQxU1JtUGJZMm1OYUMyVEwxSG5oQnlBSkVzSklKU3N3N3lRRFYwYWZMUTVUOWxnNnd2NG5kMTNJRzVIMEtR?oc=5",
-      "fonte": "Live Marketing News",
-      "data": "18/12/2026 15:40",
-      "timestamp": 1797619200,
-      "politico": "Luka"
     },
     {
       "titulo": "🤝 Vice-prefeito Renatinho Gomes recebe visita do coronel Facin Nesta semana, o vice-prefeito e coordenador da Defesa Civil Municipal, Renatinho Gomes, acompanhado do secretário executivo da Defesa Civil do Rio Grande, Anderson Montiel, e de sua ch",
@@ -1668,12 +1661,12 @@
       "politico": "Renatinho Gomes"
     },
     {
-      "titulo": "Denise Marques e Flávio Vigilante devem disputar a presidência da Câmara do Rio Grande Eleição da Mesa Diretora do Legislativo para 2027 ocorre na próxima terça-feira, 22, e movimenta as articulações políticas entre governistas e oposição. Disputa pod",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQlJEaHV6c0pmZUpoSmRrWWF5RnphT2Jia29uTWNCdmcxRHVYMncwN2JjTVcxU3FkSnpwX1Rxd1BnSXFCU0ZiYXkzaUQ1ajJwNmc?oc=5",
-      "fonte": "Instagram",
-      "data": "18/12/2026 11:19",
-      "timestamp": 1797603559,
-      "politico": "Flavio Maciel"
+      "titulo": "América anuncia retorno do volante Fabinho após 12 temporadas",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZloxdk1EemFJOU85WmNDbnZFRm5xMldvOC0wY3VETlMtNXhDU0VVN0E4V0NFeHFEcElnWDBFelYxNnJpSWItcmNBd2hHU1YzWjFjbk8yUEJMVTNsRmFNck9ZUFNMY19VNUw5YmhUcGNzQVNDOV9qVk8wNlFPbVpMRUR6eERsalZiUlFzSjFvMzZ4ejZ2czNBZGlwcVF4UHpTMVBz?oc=5",
+      "fonte": "Tribuna do Norte",
+      "data": "18/12/2026 12:48",
+      "timestamp": 1797608920,
+      "politico": "Fabinho"
     }
   ],
   "mural_bairros": [
