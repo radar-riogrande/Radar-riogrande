@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "24/12/2026 às 20:33",
+  "atualizado_em": "24/12/2026 às 21:46",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798155211,
+    "timestamp": 1798159614,
     "data_hora": "24/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798155211,
+      "ultima_noticia_ts": 1798159614,
       "ultima_noticia_data": "24/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "24/12/2026",
-          "timestamp": 1798155211
+          "timestamp": 1798159614
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -201,11 +201,11 @@
           "timestamp": 1797977914
         },
         {
-          "titulo": "Denise Marques e Flávio Vigilante devem disputar a presidência da Câmara do Rio Grande Eleição da Mesa Diretora do Legislativo para 2027 ocorre na próxima terça-feira, 22, e movimenta as articulações políticas entre governistas e oposição. Disputa pod",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQlJEaHV6c0pmZUpoSmRrWWF5RnphT2Jia29uTWNCdmcxRHVYMncwN2JjTVcxU3FkSnpwX1Rxd1BnSXFCU0ZiYXkzaUQ1ajJwNmc?oc=5",
+          "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SS2t1RGpTdXVBUE54b2ZzUlNTNXZYbjFXN3RPQlZxSGhXbGwzd3o5YmpCWUcxRUtVSFBOZTFDSXJ2b1JKdExrbmNNUG1CZmozLWtaOFVn?oc=5",
           "fonte": "Instagram",
-          "data": "18/12/2026 11:19",
-          "timestamp": 1797603559
+          "data": "22/12/2026 18:09",
+          "timestamp": 1797973748
         },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
@@ -468,13 +468,6 @@
           "timestamp": 1798000836
         },
         {
-          "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16b1RoWm50bUtVMjlWZnNUUmJqYUhkejVMZEFUeWc2aHhaMUNqUU1NMm1GT1otOXFpaGRxUnhwaS1TTlVwRHNDTmtNblVhTjY0SGc?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 19:18",
-          "timestamp": 1797977914
-        },
-        {
           "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
           "fonte": "Instagram",
@@ -487,6 +480,13 @@
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
+        },
+        {
+          "titulo": "Grande volume de chuvas no interior de Caxias do Sul e em outras regiões do Rio Grande do Sul. O volume de chuva tem causado transtornos, como alagamentos, bloqueios de estradas e risco de inundações. A Defesa Civil emitiu alertas e a situação é con",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNQ1gxNW5wTlJGV1kyVXp5NkNXVEdhZmd0MmdMS2RpOUxpRW51UWF0Q0FNMklRM0tFdmUwb2VuY1V4bVhPTU5JVEJpX256VnhTUGsydTVn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/06/2025 04:00",
+          "timestamp": 1750230000
         }
       ]
     },
@@ -1530,16 +1530,9 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
+      "ultima_noticia_ts": 1787295600,
+      "ultima_noticia_data": "21/08/2026",
       "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
         {
           "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
@@ -1562,6 +1555,13 @@
           "timestamp": 1765180800
         },
         {
+          "titulo": "Câmara Municipal concede título de cidadão rio-grandino a 17 pessoas",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnRMeFR0VDh4ZGFLUWxQTjZ3NC1NQWZXOF9xTjlMeWEzUkc1ekFFMjhwWURMNkZfOUxSaXpiaTY5Tl9lOG9iMkZYNVc5T09aS2dwUnk4WmNlZWZTcVBwSkp3cHR5QUVmc0Z1NkJwMEV1aHlSUVFncVFRb3VHR0UwUzZTSU9Gb2ZpSnpObm9aTXlwcDB5Q2xyaGhRQ2xfdUkwazFBN2FtY1RSU3haTUJvRnd6QndjQjJiS1NoZmQ0TUFobTBnaWVuQzlVODRuam9ObG9TaHB3?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
+        },
+        {
           "titulo": "Sexta feira é dia de Resumo Semanal ✅ Nossa semana começou com uma Sessão pra lá de Especial. A inauguração da galeria de acesso à câmara municipal com nome da Maria de Lourdes Lose, uma mulher inspiradora 💜 👉🏻 Ao longo da semana além d",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sRlVuTXRSUU5FS1ZvcTI3c3NXQm5DYzlNb0IwcWVWX2lwTWsyOU4xTWdwUjRpR2NLa3pUc2VVR3lsOXh6Ql9qY0RKRUgzWVJ5RGVzQ1dB?oc=5",
           "fonte": "Instagram",
@@ -1577,7 +1577,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "24/12/2026",
-      "timestamp": 1798155211,
+      "timestamp": 1798159614,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1613,6 +1613,14 @@
       "politico": "Flavio Maciel"
     },
     {
+      "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SS2t1RGpTdXVBUE54b2ZzUlNTNXZYbjFXN3RPQlZxSGhXbGwzd3o5YmpCWUcxRUtVSFBOZTFDSXJ2b1JKdExrbmNNUG1CZmozLWtaOFVn?oc=5",
+      "fonte": "Instagram",
+      "data": "22/12/2026 18:09",
+      "timestamp": 1797973748,
+      "politico": "Professora Denise Marques"
+    },
+    {
       "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
       "fonte": "Instagram",
@@ -1627,14 +1635,6 @@
       "data": "22/12/2026 17:47",
       "timestamp": 1797972438,
       "politico": "Gaúcho dos Bairros"
-    },
-    {
-      "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWndlSDhjRC1KNFhRcVRvTFJ6dzc5QmQ2c2ZQWUpwVWxGeDdEWnpURVhkdUIyWnp6eHd3V256TFlhV0wxek5FcW9QODI2anBhcDhTNHg3ZkViaUtUWGwtUDlBTjQxUzFUcXUxeG5nRjhEdU8tYWNEMlNFS1phUVV5Q29qM1dKQVJuTGlUaHJvbmpBOGE3V0twVnJlRGhSMFUtWVd5X250b3NtbkMxcDQwY0N6UGJvbkNOak5OZWh1NmJiLTZxb3gtSnFMZUVEbW1pM1dVZEE5Wi1fZw?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "22/12/2026 17:31",
-      "timestamp": 1797971460,
-      "politico": "Juquinha"
     },
     {
       "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
