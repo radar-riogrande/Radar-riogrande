@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "24/12/2026 às 22:54",
+  "atualizado_em": "24/12/2026 às 23:44",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798163688,
+    "timestamp": 1798166664,
     "data_hora": "24/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798163688,
+      "ultima_noticia_ts": 1798166664,
       "ultima_noticia_data": "24/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "24/12/2026",
-          "timestamp": 1798163688
+          "timestamp": 1798166664
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -1073,18 +1073,18 @@
           "timestamp": 1795766400
         },
         {
+          "titulo": "#nicolaslevi #waguinhov #laurinha",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnQy1sN3ZiUjYtZ0VQU1BIQ0lqWEVzVzJ3VE52RWtENzRmU3NpZmpOSGZRWXZpVWpHdV96N2hxTzdERzlwaU5hMXYzQkNjNXd1WHc?oc=5",
+          "fonte": "Instagram",
+          "data": "11/11/2026 05:00",
+          "timestamp": 1794384000
+        },
+        {
           "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
           "fonte": "Gama Revista",
           "data": "19/08/2026 04:00",
           "timestamp": 1787122800
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
         }
       ]
     },
@@ -1577,7 +1577,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "24/12/2026",
-      "timestamp": 1798163688,
+      "timestamp": 1798166664,
       "politico": "Professora Denise Marques"
     },
     {
