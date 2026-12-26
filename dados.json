@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "26/12/2026 às 19:27",
+  "atualizado_em": "26/12/2026 às 20:25",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798324046,
+    "timestamp": 1798327552,
     "data_hora": "26/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -121,6 +121,13 @@
           "timestamp": 1797610455
         },
         {
+          "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "08/12/2026 17:29",
+          "timestamp": 1796761754
+        },
+        {
           "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3NRdGtMOUR0NVdUVEI2Vks0aGQyeHBzSVp1REY5VFZ4WE03ZEtRWXdIdWlMWjdqYk9RT2djX0dyRmUwczhOUnJES0RZTHJENFRQY3QtNU1lNE80MWNKeXpUOFJ0dWhHeldEYVEwRHUzQmlYMnp5RWZocFJmaGJfNFlmXzVhblVMVFVtQ2hPbDhsa29XSnJSbjhPWDQtOVZYbjNYeVhRM1JsZWtES29DVHk5c3JGZVktR0FZMnFuQ1YxSXBUZkNfb2xCVGcySW1jQV82elh3?oc=5",
           "fonte": "O Litorâneo",
@@ -140,13 +147,6 @@
           "fonte": "Rio Grande TEM",
           "data": "08/09/2026 04:00",
           "timestamp": 1788850800
-        },
-        {
-          "titulo": "Rio Grande terá Unidade do ICMBio",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Gci16ZkVIeVlMQmJwVW4wdktKeWtiVDVaaXFRREpuX1VWZUNqbHVmajc5bHQwdzlENzZhNTFOUkhFdWY1ZmNZcXBTdVRfYlFBczJVUFVGcFJzNlBhY3pLZWx6cnhGTnRhOTlLZlJ2bVVVSVdk?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "06/07/2026 04:00",
-          "timestamp": 1783321200
         }
       ]
     }
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798324046,
+      "ultima_noticia_ts": 1798327552,
       "ultima_noticia_data": "26/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "26/12/2026",
-          "timestamp": 1798324046
+          "timestamp": 1798327552
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -700,9 +700,16 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1797972438,
+      "ultima_noticia_ts": 1797973357,
       "ultima_noticia_data": "22/12/2026",
       "atividades": [
+        {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
+        },
         {
           "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQVViZE5kSWxxOTdTcnVrS2RudngySmdveFU1YmFuZUJwSHdqQ1JkakJZZG1RSVhDY1pubzVZLS12WllaS2loNHFMZmlLaTdUa1E?oc=5",
@@ -730,13 +737,77 @@
           "fonte": "A Hora do Sul",
           "data": "02/12/2025 05:00",
           "timestamp": 1764662400
+        }
+      ]
+    },
+    {
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Profilurb",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797788419,
+      "ultima_noticia_data": "20/12/2026",
+      "atividades": [
+        {
+          "titulo": "A noite de sábado (19) foi de muita movimentação na Avenida Rio Grande, no Cassino, durante a realização da Cãominhada Iluminada de Natal. O evento reuniu tutores, pets, famílias e visitantes em uma caminhada especial pelas ruas do balneário. A iniciativa foi promovida pela vereadora Laurinha, junto à Causa Animal, com concentração em frente à igreja e percurso até a Casa Bianchini, onde os participantes foram recebidos pelo Papai Noel.\n\nImagens: Cãominhada Cassino",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTGx3OThiRDNYcDhpRjR6bjlOTWNlYjRhYUkxVHBmQlQ5ckEyaVZocThELTlYNnVXUmFjM2R3b29GUS1HRjE1RlAxaHBidUxfN0ptVms2SFpCOWd1czYzal96bXVIUlVVczZJVUFFOFlhWldkbzdGSDJydjJqalFvb1JDU2hnNkxZemhSYlVNMmp0X1ZjbE5PbDA5Q183cjl2cjgtSUgtemlabVZCN2Y3NS02T2lTNnR4NjlRWlRPVC05TkFXZVlnTFJQdlhMNXRfcFJwMEpJMWZaV19GOE0tTnprVndDMFBoV1ZxWDBXcGg?oc=5",
+          "fonte": "Facebook",
+          "data": "20/12/2026 14:40",
+          "timestamp": 1797788419
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
           "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
+          "data": "05/12/2026 05:00",
+          "timestamp": 1796457600
+        },
+        {
+          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
+          "fonte": "GZH",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
+        },
+        {
+          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
+          "fonte": "Gama Revista",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
+        },
+        {
+          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
+          "fonte": "BBC",
+          "data": "18/08/2026 04:00",
+          "timestamp": 1787036400
         }
       ]
     },
@@ -950,77 +1021,6 @@
           "fonte": "JOTA Info",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
-        }
-      ]
-    },
-    {
-      "nome": "Laura Tais Machado Fagundes",
-      "nome_urna": "Laurinha",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796457600,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 05:00",
-          "timestamp": 1796371200
-        },
-        {
-          "titulo": "Será que assim ele vem ? 👀",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbjdOUm5HRkxKTzJFS3ltS2FiVnBDamlHZS1OMTlBa0tnb0pIMnlxTWlTa1p0NXQzbFQwSERFUkltaXJNNmFlRzkzSDFaNDM0ck1TbUV3?oc=5",
-          "fonte": "Instagram",
-          "data": "27/11/2026 05:00",
-          "timestamp": 1795766400
-        },
-        {
-          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
-          "fonte": "Gama Revista",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
         }
       ]
     },
@@ -1563,7 +1563,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "26/12/2026",
-      "timestamp": 1798324046,
+      "timestamp": 1798327552,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1631,6 +1631,14 @@
       "politico": "Darlene Pereira"
     },
     {
+      "titulo": "A noite de sábado (19) foi de muita movimentação na Avenida Rio Grande, no Cassino, durante a realização da Cãominhada Iluminada de Natal. O evento reuniu tutores, pets, famílias e visitantes em uma caminhada especial pelas ruas do balneário. A iniciativa foi promovida pela vereadora Laurinha, junto à Causa Animal, com concentração em frente à igreja e percurso até a Casa Bianchini, onde os participantes foram recebidos pelo Papai Noel.\n\nImagens: Cãominhada Cassino",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTGx3OThiRDNYcDhpRjR6bjlOTWNlYjRhYUkxVHBmQlQ5ckEyaVZocThELTlYNnVXUmFjM2R3b29GUS1HRjE1RlAxaHBidUxfN0ptVms2SFpCOWd1czYzal96bXVIUlVVczZJVUFFOFlhWldkbzdGSDJydjJqalFvb1JDU2hnNkxZemhSYlVNMmp0X1ZjbE5PbDA5Q183cjl2cjgtSUgtemlabVZCN2Y3NS02T2lTNnR4NjlRWlRPVC05TkFXZVlnTFJQdlhMNXRfcFJwMEpJMWZaV19GOE0tTnprVndDMFBoV1ZxWDBXcGg?oc=5",
+      "fonte": "Facebook",
+      "data": "20/12/2026 14:40",
+      "timestamp": 1797788419,
+      "politico": "Laurinha"
+    },
+    {
       "titulo": "🤝 Vice-prefeito Renatinho Gomes recebe visita do coronel Facin Nesta semana, o vice-prefeito e coordenador da Defesa Civil Municipal, Renatinho Gomes, acompanhado do secretário executivo da Defesa Civil do Rio Grande, Anderson Montiel, e de sua ch",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FNjhRSW1Ib2MxcU01YjE1TkZYeEFpaGlRRmJDeUNYNEVvdzd3LWx3czBjZjF2SjF4REJZRTBmR1A1VlVFbUExZjJRcGRVbzU2Ync?oc=5",
       "fonte": "Instagram",
@@ -1645,14 +1653,6 @@
       "data": "16/12/2026 05:00",
       "timestamp": 1797408000,
       "politico": "Juquinha"
-    },
-    {
-      "titulo": "Rio Grande inaugura o primeiro CRAS do Balneário Cassino",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWUtZTBmX1hFbE9rZkg1X2g1REMyaUZxc0lldG1UNld1NTdpa0NsNllyWjlNQU5Tb3RvNFMtcm91d1A4WFYwQUhmVXdkUFRqeTV1ckhDRFRybzhYdXl6Ml9BYVhMWUhweE1qc3NkNWc0c0ZObEFBdGJGa3h5SU5CQlkzcmozbkxJcE1hSHhwdzNRSkpIdDE0TzBLZUlBLUk4bjJKY0FCS1gwMjJna1VDUmlSb3Q?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "15/12/2026 23:14",
-      "timestamp": 1797387270,
-      "politico": "Nando Ribeiro"
     }
   ],
   "mural_bairros": [
