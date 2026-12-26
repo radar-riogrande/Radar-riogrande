@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "26/12/2026 às 02:35",
+  "atualizado_em": "26/12/2026 às 03:44",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798263330,
+    "timestamp": 1798267444,
     "data_hora": "26/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -50,16 +50,9 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1797969064,
-      "ultima_noticia_data": "22/12/2026",
+      "ultima_noticia_ts": 1797863612,
+      "ultima_noticia_data": "21/12/2026",
       "atividades": [
-        {
-          "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "22/12/2026 16:51",
-          "timestamp": 1797969064
-        },
         {
           "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
@@ -87,6 +80,13 @@
           "fonte": "GZH",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
+        },
+        {
+          "titulo": "🎙️ Diálogo sobre o futuro da nossa região.\n\nA prefeita do Rio Grande, Darlene Pereira, participou ao lado dos prefeitos de Pelotas e de São Lourenço do Sul, do Painel Liderança em Foco, promovido pela Rádio Cultura Zona Sul, com o tema \"As oportunidades da Bacia Pelotas: compreendendo o impacto nos municípios da Região Sul\".\n\nO encontro reuniu lideranças para debater o potencial da Bacia Pelotas e as oportunidades que a sua exploração poderá trazer para o desenvolvimento regional, com geração de empregos, fortalecimento da economia do mar, qualificação da mão de obra e compromisso com a sustentabilidade.\n\n🤝 Um diálogo importante para construir, desde agora, o futuro da nossa região.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra a participação da prefeita Darlene Pereira no Painel Liderança em Foco. Também aparecem os prefeitos de Pelotas e de São Lourenço do Sul, além de imagens do debate, do público presente e dos participantes no palco, discutindo",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORjlNVmFOWHk3azN4T0VhLWlpNXowWUtTc253QU9MekhNZTl6Vk5vQ1hSZXJXU0dqdUlrZDZTWGZ1elJ3RDVpbGNWT2t4d19wQUI0OGZMTldON180aDhzVEhnWFkwd3VsQVRVMVlPblV2QUt0cTBsSWVqbngzbDBGeTQ2V1BSMFk4T2drQllmV1dSSGJZa1E4bEhScWtzdzN0MFZNcnNZdWVIWll2X1FKc1p2WTl6NHFwb0hlakZWZXR5LTB6YzJ2Z3laeU5WWHVxR05ra0lrWHZicFcxQkVnNjNkX1V4b3VEb1ZTbElVZUREX2c?oc=5",
+          "fonte": "Facebook",
+          "data": "24/07/2026 04:00",
+          "timestamp": 1784876400
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798263330,
+      "ultima_noticia_ts": 1798267444,
       "ultima_noticia_data": "26/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "26/12/2026",
-          "timestamp": 1798263330
+          "timestamp": 1798267444
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -1570,7 +1570,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "26/12/2026",
-      "timestamp": 1798263330,
+      "timestamp": 1798267444,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1630,14 +1630,6 @@
       "politico": "Gaúcho dos Bairros"
     },
     {
-      "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "22/12/2026 16:51",
-      "timestamp": 1797969064,
-      "politico": "Darlene Pereira"
-    },
-    {
       "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
       "fonte": "Facebook",
@@ -1660,6 +1652,14 @@
       "data": "18/12/2026 12:48",
       "timestamp": 1797608920,
       "politico": "Fabinho"
+    },
+    {
+      "titulo": "Denise Marques e Flávio Vigilante devem disputar a presidência da Câmara do Rio Grande Eleição da Mesa Diretora do Legislativo para 2027 ocorre na próxima terça-feira, 22, e movimenta as articulações políticas entre governistas e oposição. Disputa pod",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQlJEaHV6c0pmZUpoSmRrWWF5RnphT2Jia29uTWNCdmcxRHVYMncwN2JjTVcxU3FkSnpwX1Rxd1BnSXFCU0ZiYXkzaUQ1ajJwNmc?oc=5",
+      "fonte": "Instagram",
+      "data": "18/12/2026 11:19",
+      "timestamp": 1797603559,
+      "politico": "Professora Regininha"
     }
   ],
   "mural_bairros": [
