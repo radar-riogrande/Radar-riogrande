@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "26/12/2026 às 04:48",
+  "atualizado_em": "26/12/2026 às 05:37",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798271329,
+    "timestamp": 1798274256,
     "data_hora": "26/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798271329,
+      "ultima_noticia_ts": 1798274256,
       "ultima_noticia_data": "26/12/2026",
       "atividades": [
         {
@@ -191,14 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "26/12/2026",
-          "timestamp": 1798271329
-        },
-        {
-          "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16b1RoWm50bUtVMjlWZnNUUmJqYUhkejVMZEFUeWc2aHhaMUNqUU1NMm1GT1otOXFpaGRxUnhwaS1TTlVwRHNDTmtNblVhTjY0SGc?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 19:18",
-          "timestamp": 1797977914
+          "timestamp": 1798274256
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -206,6 +199,13 @@
           "fonte": "Instagram",
           "data": "22/12/2026 18:09",
           "timestamp": 1797973748
+        },
+        {
+          "titulo": "Denise Marques e Flávio Vigilante devem disputar a presidência da Câmara do Rio Grande Eleição da Mesa Diretora do Legislativo para 2027 ocorre na próxima terça-feira, 22, e movimenta as articulações políticas entre governistas e oposição. Disputa pod",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQlJEaHV6c0pmZUpoSmRrWWF5RnphT2Jia29uTWNCdmcxRHVYMncwN2JjTVcxU3FkSnpwX1Rxd1BnSXFCU0ZiYXkzaUQ1ajJwNmc?oc=5",
+          "fonte": "Instagram",
+          "data": "18/12/2026 11:19",
+          "timestamp": 1797603559
         },
         {
           "titulo": "Previrg homenageia servidores municipais que se aposentaram em 2026",
@@ -459,20 +459,6 @@
           "fonte": "GZH",
           "data": "23/12/2026 01:40",
           "timestamp": 1798000836
-        },
-        {
-          "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 19:13",
-          "timestamp": 1797977584
-        },
-        {
-          "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
-          "fonte": "Instagram",
-          "data": "30/11/2026 05:00",
-          "timestamp": 1796025600
         }
       ]
     },
@@ -1158,11 +1144,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/04/2026 04:00",
+          "timestamp": 1776495600
         }
       ]
     },
@@ -1229,11 +1215,11 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Qual o número de Luciano Figueiredo - Luka, que concorre a deputado estadual no Rio Grande do Sul em 2026",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF9WUUQzcGVlYlRDOFpYQXNLVkRlRWJzUm5oNkZoUkZBb25NaEEyZHBLa3NRY0hCVWcxSi1zR1Q2c1k5dnJ2U1pFb0VzbzJ0U0VWQ0N2eWFPQUZYVFJNY0x4LTdKRERKVktvUWhrdXhHeUdROFI1OVB3eVlsRDYyd2R0Mk9XNjdwaTdHYW1XRDRsWnhMd09TQ1RGc3VZWGJ2QkU3bW03Zm83bjI1eHhRYThtRUEzUml5aWVNcjRENmlSX1FPaXpaeE5uR1c?oc=5",
-          "fonte": "www.abcmais.com",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         }
       ]
     },
@@ -1556,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "26/12/2026",
-      "timestamp": 1798271329,
+      "timestamp": 1798274256,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1581,7 +1567,7 @@
       "fonte": "Instagram",
       "data": "22/12/2026 19:18",
       "timestamp": 1797977914,
-      "politico": "Professora Denise Marques"
+      "politico": "Repolhinho"
     },
     {
       "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
