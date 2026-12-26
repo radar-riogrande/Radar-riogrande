@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "25/12/2026 às 23:41",
+  "atualizado_em": "26/12/2026 às 00:39",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,8 +23,8 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798252888,
-    "data_hora": "25/12/2026",
+    "timestamp": 1798256346,
+    "data_hora": "26/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
     "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f"
@@ -183,15 +183,15 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798252888,
-      "ultima_noticia_data": "25/12/2026",
+      "ultima_noticia_ts": 1798256346,
+      "ultima_noticia_data": "26/12/2026",
       "atividades": [
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
-          "data": "25/12/2026",
-          "timestamp": 1798252888
+          "data": "26/12/2026",
+          "timestamp": 1798256346
         },
         {
           "titulo": "A vereadora Professora Denise, do PT, foi eleita presidente da Câmara Municipal do Rio Grande. A parlamentar recebeu 13 votos e estará à frente do Legislativo municipal. A mesa-diretora também será composta pelos vereadores Fabinho (PSD), Juquinha (",
@@ -220,6 +220,62 @@
           "fonte": "Rio Grande TEM",
           "data": "25/11/2026 05:00",
           "timestamp": 1795593600
+        }
+      ]
+    },
+    {
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Hidráulica"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1798046480,
+      "ultima_noticia_data": "23/12/2026",
+      "atividades": [
+        {
+          "titulo": "O Giro Oceano desta quarta-feira (23) recebeu o vereador Lary. Na oportunidade, Lary falou sobre o projeto para encerrar a concessão da Zona Azul em Rio Grande e quais ações já foram feitas.\n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemtobmNnSi14ak9HaXpqeDNvVDNjN0lIZjNzY1FJazd3eDhkMUdLM2txTHJGOWdkbWQ4RjlQa3BPQzlObGhKUXhxQmlsNTVoQllKa1oxLV9LOVVjdnBJQklkbjNHajY0ak9yUzBtU21GbDdLS29ZTUtYSXloVDdmV3pVRE52T0FabEFkSVJocTh4MGdBRXFmcTVMR0ViRVRNbTNxdVJGUmVPRVo4WVNUTVprcTdHQ20tUExjX3d2MWREM1I0aTNHUlotaGFRMXVtWHZ0YXA1ZllLMWs5NEE?oc=5",
+          "fonte": "Facebook",
+          "data": "23/12/2026 14:21",
+          "timestamp": 1798046480
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
+        },
+        {
+          "titulo": "Novo papai? Jornalista diz que está grávida de Memphis Depay, jogador do Corinthians",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0s4dy1mZk9pN2dJRDJzd1hMOVVyeHpxYjNoWV9QOXo0dDI2a0pYcWkxckRWa0VCQlhJQW5FaDNCRzRoWmZXaWRBMnlTcjJqTzNSdVczRzVQM3NZVUpfRllXTnp0X2E5OEpRUzRqRHItYTdMVk1LWUtuRXRFd21sR29tUQ?oc=5",
+          "fonte": "ND Mais",
+          "data": "31/10/2025 04:00",
+          "timestamp": 1761894000
         }
       ]
     },
@@ -341,18 +397,18 @@
           "timestamp": 1797977584
         },
         {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
+        },
+        {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWndlSDhjRC1KNFhRcVRvTFJ6dzc5QmQ2c2ZQWUpwVWxGeDdEWnpURVhkdUIyWnp6eHd3V256TFlhV0wxek5FcW9QODI2anBhcDhTNHg3ZkViaUtUWGwtUDlBTjQxUzFUcXUxeG5nRjhEdU8tYWNEMlNFS1phUVV5Q29qM1dKQVJuTGlUaHJvbmpBOGE3V0twVnJlRGhSMFUtWVd5X250b3NtbkMxcDQwY0N6UGJvbkNOak5OZWh1NmJiLTZxb3gtSnFMZUVEbW1pM1dVZEE5Wi1fZw?oc=5",
           "fonte": "O Litorâneo",
           "data": "22/12/2026 17:31",
           "timestamp": 1797971460
-        },
-        {
-          "titulo": "Denise Marques e Flávio Vigilante devem disputar a presidência da Câmara do Rio Grande Eleição da Mesa Diretora do Legislativo para 2027 ocorre na próxima terça-feira, 22, e movimenta as articulações políticas entre governistas e oposição. Disputa pod",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nQlJEaHV6c0pmZUpoSmRrWWF5RnphT2Jia29uTWNCdmcxRHVYMncwN2JjTVcxU3FkSnpwX1Rxd1BnSXFCU0ZiYXkzaUQ1ajJwNmc?oc=5",
-          "fonte": "Instagram",
-          "data": "18/12/2026 11:19",
-          "timestamp": 1797603559
         },
         {
           "titulo": "Povos de Terreiro temem retrocessos com avanço conservador no Congresso",
@@ -747,18 +803,18 @@
           "timestamp": 1793170800
         },
         {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
-          "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
-        },
-        {
           "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
           "fonte": "www.plural.jor.br",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
+        },
+        {
+          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/08/2026 04:00",
+          "timestamp": 1785740400
         }
       ]
     },
@@ -1109,11 +1165,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
+          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
+          "fonte": "Instagram",
+          "data": "18/04/2026 04:00",
+          "timestamp": 1776495600
         }
       ]
     },
@@ -1506,55 +1562,6 @@
           "timestamp": 1774335600
         }
       ]
-    },
-    {
-      "nome": "Jefferson Bonilha Mendes",
-      "nome_urna": "Lary",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Hidráulica"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1762156800,
-      "ultima_noticia_data": "03/11/2025",
-      "atividades": [
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
-        },
-        {
-          "titulo": "Novo papai? Jornalista diz que está grávida de Memphis Depay, jogador do Corinthians",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0s4dy1mZk9pN2dJRDJzd1hMOVVyeHpxYjNoWV9QOXo0dDI2a0pYcWkxckRWa0VCQlhJQW5FaDNCRzRoWmZXaWRBMnlTcjJqTzNSdVczRzVQM3NZVUpfRllXTnp0X2E5OEpRUzRqRHItYTdMVk1LWUtuRXRFd21sR29tUQ?oc=5",
-          "fonte": "ND Mais",
-          "data": "31/10/2025 04:00",
-          "timestamp": 1761894000
-        }
-      ]
     }
   ],
   "ultimas_movimentacoes": [
@@ -1562,9 +1569,17 @@
       "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
-      "data": "25/12/2026",
-      "timestamp": 1798252888,
+      "data": "26/12/2026",
+      "timestamp": 1798256346,
       "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "O Giro Oceano desta quarta-feira (23) recebeu o vereador Lary. Na oportunidade, Lary falou sobre o projeto para encerrar a concessão da Zona Azul em Rio Grande e quais ações já foram feitas.\n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemtobmNnSi14ak9HaXpqeDNvVDNjN0lIZjNzY1FJazd3eDhkMUdLM2txTHJGOWdkbWQ4RjlQa3BPQzlObGhKUXhxQmlsNTVoQllKa1oxLV9LOVVjdnBJQklkbjNHajY0ak9yUzBtU21GbDdLS29ZTUtYSXloVDdmV3pVRE52T0FabEFkSVJocTh4MGdBRXFmcTVMR0ViRVRNbTNxdVJGUmVPRVo4WVNUTVprcTdHQ20tUExjX3d2MWREM1I0aTNHUlotaGFRMXVtWHZ0YXA1ZllLMWs5NEE?oc=5",
+      "fonte": "Facebook",
+      "data": "23/12/2026 14:21",
+      "timestamp": 1798046480,
+      "politico": "Lary"
     },
     {
       "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
@@ -1604,7 +1619,7 @@
       "fonte": "Instagram",
       "data": "22/12/2026 18:02",
       "timestamp": 1797973357,
-      "politico": "Repolhinho"
+      "politico": "Flavio Maciel"
     },
     {
       "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
@@ -1644,15 +1659,7 @@
       "fonte": "Instagram",
       "data": "18/12/2026 11:19",
       "timestamp": 1797603559,
-      "politico": "Flavio Maciel"
-    },
-    {
-      "titulo": "Rio Grande inaugura o primeiro CRAS do Balneário Cassino",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWUtZTBmX1hFbE9rZkg1X2g1REMyaUZxc0lldG1UNld1NTdpa0NsNllyWjlNQU5Tb3RvNFMtcm91d1A4WFYwQUhmVXdkUFRqeTV1ckhDRFRybzhYdXl6Ml9BYVhMWUhweE1qc3NkNWc0c0ZObEFBdGJGa3h5SU5CQlkzcmozbkxJcE1hSHhwdzNRSkpIdDE0TzBLZUlBLUk4bjJKY0FCS1gwMjJna1VDUmlSb3Q?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "15/12/2026 23:14",
-      "timestamp": 1797387270,
-      "politico": "Nando Ribeiro"
+      "politico": "Professora Regininha"
     }
   ],
   "mural_bairros": [
