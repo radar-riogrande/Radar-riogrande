@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "27/12/2026 às 17:28",
+  "atualizado_em": "27/12/2026 às 18:27",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798403288,
+    "timestamp": 1798406879,
     "data_hora": "27/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798403288,
+      "ultima_noticia_ts": 1798406879,
       "ultima_noticia_data": "27/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "27/12/2026",
-          "timestamp": 1798403288
+          "timestamp": 1798406879
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -220,77 +220,6 @@
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "16/11/2026 05:00",
           "timestamp": 1794816000
-        }
-      ]
-    },
-    {
-      "nome": "Nilton Mendes Machado",
-      "nome_urna": "Nilton Machado",
-      "partido": "REPUBLICANOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Junção",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "17/12/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1798376409,
-      "ultima_noticia_data": "27/12/2026",
-      "atividades": [
-        {
-          "titulo": "Às vésperas de encerrar seu segundo ano à frente da prefeitura de Rio Grande, Darlene Pereira (PT) concedeu uma entrevista exclusiva ao Grupo A Hora, onde faz um balanço de meio de mandato e projeta os desafios para 2027 na gestão municipal. A rep",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43TTBQTlM0eUNtZFlUWE1lN2xYdEtoUk1aVkI2OW80cFQzR1dZeUF5YlpkVjh5UUlieXZDNXEycUl0OVpQbEswZXhVQWx2NUhhdXc?oc=5",
-          "fonte": "Instagram",
-          "data": "27/12/2026 10:00",
-          "timestamp": 1798376409
-        },
-        {
-          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 18:02",
-          "timestamp": 1797973357
-        },
-        {
-          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "29/10/2026 04:00",
-          "timestamp": 1793257200
-        },
-        {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 12:54",
-          "timestamp": 1786895664
         }
       ]
     },
@@ -324,22 +253,22 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798035621,
+      "ultima_noticia_ts": 1798046480,
       "ultima_noticia_data": "23/12/2026",
       "atividades": [
         {
           "titulo": "O Giro Oceano desta quarta-feira (23) recebeu o vereador Lary. Na oportunidade, Lary falou sobre o projeto para encerrar a concessão da Zona Azul em Rio Grande e quais ações já foram feitas.\n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemtobmNnSi14ak9HaXpqeDNvVDNjN0lIZjNzY1FJazd3eDhkMUdLM2txTHJGOWdkbWQ4RjlQa3BPQzlObGhKUXhxQmlsNTVoQllKa1oxLV9LOVVjdnBJQklkbjNHajY0ak9yUzBtU21GbDdLS29ZTUtYSXloVDdmV3pVRE52T0FabEFkSVJocTh4MGdBRXFmcTVMR0ViRVRNbTNxdVJGUmVPRVo4WVNUTVprcTdHQ20tUExjX3d2MWREM1I0aTNHUlotaGFRMXVtWHZ0YXA1ZllLMWs5NEE?oc=5",
           "fonte": "Facebook",
-          "data": "23/12/2026 11:20",
-          "timestamp": 1798035621
+          "data": "23/12/2026 14:21",
+          "timestamp": 1798046480
         },
         {
-          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
-          "fonte": "Instagram",
-          "data": "17/05/2026 04:00",
-          "timestamp": 1779001200
+          "titulo": "PROCESSO SELETIVO SIMPLIFICADO – SMED\n\nA Prefeitura Municipal do Rio Grande está com Processo Seletivo Simplificado aberto para contratação temporária de profissionais que atuarão na Secretaria de Município da Educação (SMED).\n\nInscrições: de 20 a 30 de julho de 2026.\n\nLocal: Secretaria de Município de Gestão Administrativa (Rua General Osório, 467 – Centro).\n\nAtendimento para inscrições: segundas, terças e quintas-feiras, das 12h30 às 17h30.\n\nAtenção: nas quartas e sextas-feiras o expediente é interno, sem atendimento ao público para inscrições.\n\nNo ato da inscrição é necessário apresentar:\n• Formulário de inscrição preenchido (disponível no site da Prefeitura);\n• Currículo acompanhado das cópias dos títulos e documentos comprobatórios;\n• Declaração de disponibilidade de carga horária.\n\nToda a documentação deve ser entregue em envelope identificado com nome e cargo, com todas as folhas numeradas e rubricadas.\n\n🔗 O edital completo e os anexos estão disponíveis no site da Prefeitura:\nww",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlRYaUE3dU9adXhtRnhDRE1ZUlBsRVN1WGlJZU4zMzJBTW93MW53ZFU5Q2pMSjJQVHNOWWh3UGE1LTJLUGZoNk9YSktVSS1zTHYyNmZfM2xnMDZ4QzRzLXdNT1QzTjE2b25TaVBXVkh4LTNQVUVGRHI0TXlBQUczZlBOaXROMEhuOE9nQTVnbmpJbWM3N1BZQXRrN2NWZ2VsUWQtTnFOaHBjVlJwSUNLVXJsSnRNYkgxc2h0eWVHdTdzdC15OC1NS0NpQkhUVjlRV3FuNTcwWFIzaWtTRTQ5RnRaVUdqOG8?oc=5",
+          "fonte": "Facebook",
+          "data": "22/07/2026 04:00",
+          "timestamp": 1784703600
         },
         {
           "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
@@ -672,6 +601,77 @@
           "fonte": "Instagram",
           "data": "08/07/2025 04:00",
           "timestamp": 1751958000
+        }
+      ]
+    },
+    {
+      "nome": "Nilton Mendes Machado",
+      "nome_urna": "Nilton Machado",
+      "partido": "REPUBLICANOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Junção",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "17/12/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797973357,
+      "ultima_noticia_data": "22/12/2026",
+      "atividades": [
+        {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
+        },
+        {
+          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "29/10/2026 04:00",
+          "timestamp": 1793257200
+        },
+        {
+          "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
+          "fonte": "Instagram",
+          "data": "21/08/2026 04:00",
+          "timestamp": 1787295600
+        },
+        {
+          "titulo": "candidato nilton machado | eleiçoes 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
+          "fonte": "GZH",
+          "data": "16/08/2026 12:54",
+          "timestamp": 1786895664
         }
       ]
     },
@@ -1577,16 +1577,8 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "27/12/2026",
-      "timestamp": 1798403288,
+      "timestamp": 1798406879,
       "politico": "Professora Denise Marques"
-    },
-    {
-      "titulo": "Às vésperas de encerrar seu segundo ano à frente da prefeitura de Rio Grande, Darlene Pereira (PT) concedeu uma entrevista exclusiva ao Grupo A Hora, onde faz um balanço de meio de mandato e projeta os desafios para 2027 na gestão municipal. A rep",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43TTBQTlM0eUNtZFlUWE1lN2xYdEtoUk1aVkI2OW80cFQzR1dZeUF5YlpkVjh5UUlieXZDNXEycUl0OVpQbEswZXhVQWx2NUhhdXc?oc=5",
-      "fonte": "Instagram",
-      "data": "27/12/2026 10:00",
-      "timestamp": 1798376409,
-      "politico": "Nilton Machado"
     },
     {
       "titulo": "Darlene Pereira projeta 45 novas obras para 2027 e aposta em novo ciclo de crescimento de Rio Grande",
@@ -1600,8 +1592,8 @@
       "titulo": "O Giro Oceano desta quarta-feira (23) recebeu o vereador Lary. Na oportunidade, Lary falou sobre o projeto para encerrar a concessão da Zona Azul em Rio Grande e quais ações já foram feitas.\n\nConfira a reportagem completa no Portal de Notícias, clicando no link da bio.\n#notícias #portaldenotícias\n#oceanofm #riogrande #zonasul",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNemtobmNnSi14ak9HaXpqeDNvVDNjN0lIZjNzY1FJazd3eDhkMUdLM2txTHJGOWdkbWQ4RjlQa3BPQzlObGhKUXhxQmlsNTVoQllKa1oxLV9LOVVjdnBJQklkbjNHajY0ak9yUzBtU21GbDdLS29ZTUtYSXloVDdmV3pVRE52T0FabEFkSVJocTh4MGdBRXFmcTVMR0ViRVRNbTNxdVJGUmVPRVo4WVNUTVprcTdHQ20tUExjX3d2MWREM1I0aTNHUlotaGFRMXVtWHZ0YXA1ZllLMWs5NEE?oc=5",
       "fonte": "Facebook",
-      "data": "23/12/2026 11:20",
-      "timestamp": 1798035621,
+      "data": "23/12/2026 14:21",
+      "timestamp": 1798046480,
       "politico": "Lary"
     },
     {
@@ -1667,6 +1659,14 @@
       "data": "18/12/2026 13:14",
       "timestamp": 1797610455,
       "politico": "Renatinho Gomes"
+    },
+    {
+      "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
+      "fonte": "Clube Notícia",
+      "data": "16/12/2026 05:00",
+      "timestamp": 1797408000,
+      "politico": "Juquinha"
     }
   ],
   "mural_bairros": [
