@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "27/12/2026 às 01:43",
+  "atualizado_em": "27/12/2026 às 02:38",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798346637,
+    "timestamp": 1798349915,
     "data_hora": "27/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -50,16 +50,9 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1797969064,
-      "ultima_noticia_data": "22/12/2026",
+      "ultima_noticia_ts": 1797863612,
+      "ultima_noticia_data": "21/12/2026",
       "atividades": [
-        {
-          "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "22/12/2026 16:51",
-          "timestamp": 1797969064
-        },
         {
           "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
@@ -82,11 +75,18 @@
           "timestamp": 1791529200
         },
         {
-          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
+          "titulo": "\"Cerca de 900 famílias ficaram em situação de risco\", diz prefeita sobre decreto de emergência em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUUNjZXVuRGN1c2pNUUplcVdzQXBSMjhuNjZoLWw0VmZ4Um5lVTlCUktOamR3b0FZRXJMSzNhN0dfc0dMZC00MVNvcmxGdDBZZjFNbWtUZTl0QlE0ZU5kYmt0NXAyaHBOXzJ3STZ2TWVSNjM1VnJBdTROX000NnNpYnlEWHc4QXp5SFFvLVcwbXlPOFY5M2d4ODBTTWdELWlzUXp0c1Z4UkdWamE0cGNZb0VLZ05HYjVfQVVlWXQ1V3J0M0tUc2tROENTMzNnN2YtcnBQQ0lxU3N4ZEJSdWtkSExPSUFjbXhIQkhjd2VkZmNwX3EtRndKWmMxYkxNR2FXZDdFVFNSMUF4V1lVLXdrdF9vdkRzUUd5TV9sQVhDd25NUzhHQkE?oc=5",
           "fonte": "GZH",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
+          "data": "14/08/2026 04:00",
+          "timestamp": 1786690800
+        },
+        {
+          "titulo": "🎙️ Diálogo sobre o futuro da nossa região.\n\nA prefeita do Rio Grande, Darlene Pereira, participou ao lado dos prefeitos de Pelotas e de São Lourenço do Sul, do Painel Liderança em Foco, promovido pela Rádio Cultura Zona Sul, com o tema \"As oportunidades da Bacia Pelotas: compreendendo o impacto nos municípios da Região Sul\".\n\nO encontro reuniu lideranças para debater o potencial da Bacia Pelotas e as oportunidades que a sua exploração poderá trazer para o desenvolvimento regional, com geração de empregos, fortalecimento da economia do mar, qualificação da mão de obra e compromisso com a sustentabilidade.\n\n🤝 Um diálogo importante para construir, desde agora, o futuro da nossa região.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo mostra a participação da prefeita Darlene Pereira no Painel Liderança em Foco. Também aparecem os prefeitos de Pelotas e de São Lourenço do Sul, além de imagens do debate, do público presente e dos participantes no palco, discutindo",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORjlNVmFOWHk3azN4T0VhLWlpNXowWUtTc253QU9MekhNZTl6Vk5vQ1hSZXJXU0dqdUlrZDZTWGZ1elJ3RDVpbGNWT2t4d19wQUI0OGZMTldON180aDhzVEhnWFkwd3VsQVRVMVlPblV2QUt0cTBsSWVqbngzbDBGeTQ2V1BSMFk4T2drQllmV1dSSGJZa1E4bEhScWtzdzN0MFZNcnNZdWVIWll2X1FKc1p2WTl6NHFwb0hlakZWZXR5LTB6YzJ2Z3laeU5WWHVxR05ra0lrWHZicFcxQkVnNjNkX1V4b3VEb1ZTbElVZUREX2c?oc=5",
+          "fonte": "Facebook",
+          "data": "24/07/2026 04:00",
+          "timestamp": 1784876400
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798346637,
+      "ultima_noticia_ts": 1798349915,
       "ultima_noticia_data": "27/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "27/12/2026",
-          "timestamp": 1798346637
+          "timestamp": 1798349915
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -276,6 +276,77 @@
           "fonte": "ND Mais",
           "data": "31/10/2025 04:00",
           "timestamp": 1761894000
+        }
+      ]
+    },
+    {
+      "nome": "Salomão Moraes",
+      "nome_urna": "Salomão Moraes",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Centro",
+        "Cidade Nova"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1798032580,
+      "ultima_noticia_data": "23/12/2026",
+      "atividades": [
+        {
+          "titulo": "O Grupamento de Operações com Cães da Guarda Municipal da Cidade do Rio de Janeiro deseja que a paz e o amor do Natal encham suas vidas de felicidades, e que 2027 chegue com saúde, prosperidade, coragem e novos começos para realizarmos o q",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTUEtbDVlb3RLZFhfLTJ0VVdDOGNmbndCY01Lb0ZPVXJnS2lIZ3ZVMmRSOW04czNCUlRJc1BpNHdIdU91Y2lMYkRlRmR3Q2oxaXc?oc=5",
+          "fonte": "Instagram",
+          "data": "23/12/2026 10:29",
+          "timestamp": 1798032580
+        },
+        {
+          "titulo": "🚔🎅 BRIGADA MILITAR LANÇA A OPERAÇÃO PAPAI NOEL 2026 EM RIO GRANDE\n\nA Brigada Militar, por meio do 6º Batalhão de Polícia Militar (6º BPM), realizou nesta quarta-feira (25/11), em Rio Grande, o lançamento da Operação Papai Noel 2026, que busca reforçar a segurança durante o período de compras de final de ano.\n\nO ato contou com a presença do Major PM Ederson dos Santos Garcia, respondendo pelo Comando do 6º BPM; do vice-prefeito de Rio Grande, Paulo Renato Mattos Gomes; do vereador Salomão Moraes, representando a Câmara Municipal; e de Flávio Bastos, diretor de Relações Institucionais da CDL Rio Grande.\n\n🚨 REFORÇO NO POLICIAMENTO\n\nA operação tem como objetivo ampliar a presença policial nas ruas, intensificando o policiamento ostensivo em áreas comerciais, centros de compras e locais com grande circulação de pessoas.\n\nAs ações terão atenção especial à prevenção e à repressão de delitos patrimoniais, considerando o aumento da movimentação de pessoas e financeira que antecede as festividad",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeFJKNVU3eVlWZFlleVBXdWNvRklDRUVjMS1FVkFpRTFDWGlvZ3ctMEc4WnE0SGZSRmNXX1BSM0RSMTFxWC1sM2F4SGRHNHZZLUl4cjhIeHdjS3NQS1U0ZlQwTUNSdGR5RnpJMllXeGNtQ0ZJS3I0MVZZa0FsUVFyRG9IVENaM0pJM0gyTE1ncTByZXJfTlJrQkRMbTFGTzFpMU0yOGhlNGcwcjg4YUpBZ2tKUEJrZ0dDV1NnVEk4MldXYVhUaC1tMThOY3RNTUNrekxNRmpPRFFTeHZyTnREZ19jbmRsR0JTWmRTNTlIWjJrcFhNQm40RA?oc=5",
+          "fonte": "Facebook",
+          "data": "25/11/2026 12:34",
+          "timestamp": 1795620897
+        },
+        {
+          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
+          "fonte": "JOTA Info",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Salomão Moraes — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "04/08/2026 04:00",
+          "timestamp": 1785826800
         }
       ]
     },
@@ -700,9 +771,16 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1797972438,
+      "ultima_noticia_ts": 1797973357,
       "ultima_noticia_data": "22/12/2026",
       "atividades": [
+        {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
+        },
         {
           "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQVViZE5kSWxxOTdTcnVrS2RudngySmdveFU1YmFuZUJwSHdqQ1JkakJZZG1RSVhDY1pubzVZLS12WllaS2loNHFMZmlLaTdUa1E?oc=5",
@@ -730,13 +808,6 @@
           "fonte": "A Hora do Sul",
           "data": "02/12/2025 05:00",
           "timestamp": 1764662400
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -1092,77 +1163,6 @@
           "fonte": "www.plural.jor.br",
           "data": "13/08/2026 04:00",
           "timestamp": 1786604400
-        }
-      ]
-    },
-    {
-      "nome": "Salomão Moraes",
-      "nome_urna": "Salomão Moraes",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Centro",
-        "Cidade Nova"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1795620897,
-      "ultima_noticia_data": "25/11/2026",
-      "atividades": [
-        {
-          "titulo": "🚔🎅 BRIGADA MILITAR LANÇA A OPERAÇÃO PAPAI NOEL 2026 EM RIO GRANDE\n\nA Brigada Militar, por meio do 6º Batalhão de Polícia Militar (6º BPM), realizou nesta quarta-feira (25/11), em Rio Grande, o lançamento da Operação Papai Noel 2026, que busca reforçar a segurança durante o período de compras de final de ano.\n\nO ato contou com a presença do Major PM Ederson dos Santos Garcia, respondendo pelo Comando do 6º BPM; do vice-prefeito de Rio Grande, Paulo Renato Mattos Gomes; do vereador Salomão Moraes, representando a Câmara Municipal; e de Flávio Bastos, diretor de Relações Institucionais da CDL Rio Grande.\n\n🚨 REFORÇO NO POLICIAMENTO\n\nA operação tem como objetivo ampliar a presença policial nas ruas, intensificando o policiamento ostensivo em áreas comerciais, centros de compras e locais com grande circulação de pessoas.\n\nAs ações terão atenção especial à prevenção e à repressão de delitos patrimoniais, considerando o aumento da movimentação de pessoas e financeira que antecede as festividad",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeFJKNVU3eVlWZFlleVBXdWNvRklDRUVjMS1FVkFpRTFDWGlvZ3ctMEc4WnE0SGZSRmNXX1BSM0RSMTFxWC1sM2F4SGRHNHZZLUl4cjhIeHdjS3NQS1U0ZlQwTUNSdGR5RnpJMllXeGNtQ0ZJS3I0MVZZa0FsUVFyRG9IVENaM0pJM0gyTE1ncTByZXJfTlJrQkRMbTFGTzFpMU0yOGhlNGcwcjg4YUpBZ2tKUEJrZ0dDV1NnVEk4MldXYVhUaC1tMThOY3RNTUNrekxNRmpPRFFTeHZyTnREZ19jbmRsR0JTWmRTNTlIWjJrcFhNQm40RA?oc=5",
-          "fonte": "Facebook",
-          "data": "25/11/2026 12:34",
-          "timestamp": 1795620897
-        },
-        {
-          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
-          "fonte": "JOTA Info",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Salomão Moraes — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "04/08/2026 04:00",
-          "timestamp": 1785826800
-        },
-        {
-          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
-          "fonte": "Instagram",
-          "data": "18/04/2026 04:00",
-          "timestamp": 1776495600
         }
       ]
     },
@@ -1570,7 +1570,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "27/12/2026",
-      "timestamp": 1798346637,
+      "timestamp": 1798349915,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1580,6 +1580,14 @@
       "data": "23/12/2026 14:21",
       "timestamp": 1798046480,
       "politico": "Lary"
+    },
+    {
+      "titulo": "O Grupamento de Operações com Cães da Guarda Municipal da Cidade do Rio de Janeiro deseja que a paz e o amor do Natal encham suas vidas de felicidades, e que 2027 chegue com saúde, prosperidade, coragem e novos começos para realizarmos o q",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyTUEtbDVlb3RLZFhfLTJ0VVdDOGNmbndCY01Lb0ZPVXJnS2lIZ3ZVMmRSOW04czNCUlRJc1BpNHdIdU91Y2lMYkRlRmR3Q2oxaXc?oc=5",
+      "fonte": "Instagram",
+      "data": "23/12/2026 10:29",
+      "timestamp": 1798032580,
+      "politico": "Salomão Moraes"
     },
     {
       "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
@@ -1620,14 +1628,6 @@
       "data": "22/12/2026 17:47",
       "timestamp": 1797972438,
       "politico": "Flavio Maciel"
-    },
-    {
-      "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
-      "fonte": "Rio Grande TEM",
-      "data": "22/12/2026 16:51",
-      "timestamp": 1797969064,
-      "politico": "Darlene Pereira"
     },
     {
       "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
