@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "27/12/2026 às 10:42",
+  "atualizado_em": "27/12/2026 às 11:28",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798378924,
+    "timestamp": 1798381722,
     "data_hora": "27/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798378924,
+      "ultima_noticia_ts": 1798381722,
       "ultima_noticia_data": "27/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "27/12/2026",
-          "timestamp": 1798378924
+          "timestamp": 1798381722
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -390,6 +390,20 @@
           "timestamp": 1798000836
         },
         {
+          "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 19:13",
+          "timestamp": 1797977584
+        },
+        {
+          "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQVViZE5kSWxxOTdTcnVrS2RudngySmdveFU1YmFuZUJwSHdqQ1JkakJZZG1RSVhDY1pubzVZLS12WllaS2loNHFMZmlLaTdUa1E?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 17:47",
+          "timestamp": 1797972438
+        },
+        {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWndlSDhjRC1KNFhRcVRvTFJ6dzc5QmQ2c2ZQWUpwVWxGeDdEWnpURVhkdUIyWnp6eHd3V256TFlhV0wxek5FcW9QODI2anBhcDhTNHg3ZkViaUtUWGwtUDlBTjQxUzFUcXUxeG5nRjhEdU8tYWNEMlNFS1phUVV5Q29qM1dKQVJuTGlUaHJvbmpBOGE3V0twVnJlRGhSMFUtWVd5X250b3NtbkMxcDQwY0N6UGJvbkNOak5OZWh1NmJiLTZxb3gtSnFMZUVEbW1pM1dVZEE5Wi1fZw?oc=5",
           "fonte": "O Litorâneo",
@@ -402,13 +416,6 @@
           "fonte": "Jornal Plural",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
-        },
-        {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
         }
       ]
     },
@@ -1130,16 +1137,16 @@
           "timestamp": 1795620897
         },
         {
-          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
-          "fonte": "JOTA Info",
+          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
+          "fonte": "GZH",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
+          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
+          "fonte": "JOTA Info",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
         },
@@ -1294,70 +1301,6 @@
       ]
     },
     {
-      "nome": "Giovani Bastos Moralles",
-      "nome_urna": "Giovani Moralles",
-      "partido": "PRD",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "São João",
-        "Santa Rosa",
-        "Barra"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "21/10/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
-      "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
-        }
-      ]
-    },
-    {
       "nome": "Rovam Simões Gonçalves de Castro",
       "nome_urna": "Rovam Castro",
       "partido": "PT",
@@ -1500,6 +1443,49 @@
       ]
     },
     {
+      "nome": "Giovani Bastos Moralles",
+      "nome_urna": "Giovani Moralles",
+      "partido": "PRD",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "São João",
+        "Santa Rosa",
+        "Barra"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "21/10/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1791097200,
+      "ultima_noticia_data": "04/10/2026",
+      "atividades": [
+        {
+          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        }
+      ]
+    },
+    {
       "nome": "Ênio Duarte Fernandez Júnior",
       "nome_urna": "Eninho",
       "partido": "MDB",
@@ -1563,7 +1549,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "27/12/2026",
-      "timestamp": 1798378924,
+      "timestamp": 1798381722,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1588,7 +1574,7 @@
       "fonte": "GZH",
       "data": "23/12/2026 01:40",
       "timestamp": 1798000836,
-      "politico": "Flavio Maciel"
+      "politico": "Juquinha"
     },
     {
       "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
@@ -1596,7 +1582,7 @@
       "fonte": "Instagram",
       "data": "22/12/2026 19:13",
       "timestamp": 1797977584,
-      "politico": "Glauber Pedroso"
+      "politico": "Flavio Maciel"
     },
     {
       "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -1620,7 +1606,7 @@
       "fonte": "Instagram",
       "data": "22/12/2026 17:47",
       "timestamp": 1797972438,
-      "politico": "Gaúcho dos Bairros"
+      "politico": "Flavio Maciel"
     },
     {
       "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
