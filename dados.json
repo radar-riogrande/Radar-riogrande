@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "28/12/2026 às 08:42",
+  "atualizado_em": "28/12/2026 às 09:49",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798458159,
+    "timestamp": 1798462201,
     "data_hora": "28/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798458159,
+      "ultima_noticia_ts": 1798462201,
       "ultima_noticia_data": "28/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "28/12/2026",
-          "timestamp": 1798458159
+          "timestamp": 1798462201
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -398,18 +398,18 @@
           "timestamp": 1797973748
         },
         {
-          "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
-          "fonte": "Clube Notícia",
-          "data": "16/12/2026 05:00",
-          "timestamp": 1797408000
-        },
-        {
           "titulo": "Eleições 2026: Ficha de Juquinha (PSB)",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC05VFc0Tkt0a09qY3NNZU5hdS1YU3pITmJzWE1kYzMwRHlFNmYyWVVlNWN0Q0h3bG1ERzBYR1o1Y0UtQmFvb21FV01jT2FHZWY0TWw1bTJBX0UtQmdyY1Vub3N0VUJLYTNpby1rLXE5RE9zYWxnekRhdVc5R2xwQWFKMlB5WjV6ZDVxREdYeFB3djVRYUhkeUR2QUdlZlN4M2FlVXJyNGY0NkYw?oc=5",
           "fonte": "Folha de S.Paulo",
           "data": "03/11/2026 05:00",
           "timestamp": 1793692800
+        },
+        {
+          "titulo": "Quem é Juquinha, candidato a deputado federal do RS pelo PSB",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdWJxaERhdlBJQ0ozU0xZblRYRzA1UjBoRUNSRF9sOVY3WVJmSlJ4YUxud1BLMXhwMEVYRTh5XzYtdDFnYmdHODhKZVlzRjEtNF9heWlsekVTVVZjSUg5bzdEY2xqUEdxS0hIYU53NkJBVlFBU3pwYTdkVjdYczU1Y2JVSUpFTFBuME5yOThlMTBFRHVOSW15Mjd1QzNhWFhiZ3hDcDNvaWQwX0xpQ2ZZSmw4Nno0SzAwVlVyRTdxMURocjB0U3lmSlBUUHBjazgtTGhBNUtDY09XZU1wQ3JFcTFkdFZ5eUNuNXdOdDFtNWlZQlgyMm5iUEFYY2FpaHJG?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
         },
         {
           "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
@@ -1274,16 +1274,9 @@
       "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1792998000,
-      "ultima_noticia_data": "26/10/2026",
+      "ultima_noticia_ts": 1792566000,
+      "ultima_noticia_data": "21/10/2026",
       "atividades": [
-        {
-          "titulo": "É AMANHÃ! O Bailando 60+ tá chegando com tudo! 💃🕺✨ Tudo pronto para um dia inesquecível de muita dança, animação e aquele modão sertanejo que a gente ama com o Trio Modão Sertanejo! 🎶🪗 Coloque o seu melhor calçado, chame os amigos e ven",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hQWRweDVCTjVzQms1MGNfTzBuMVRpbkUyeGw2TGRoWHpPYzV5Qm1zcVFKY215bF92RVRUa1RVVUNmSEhkOGJFQ040OG55VVE0RTRzemdR?oc=5",
-          "fonte": "Instagram",
-          "data": "26/10/2026 04:00",
-          "timestamp": 1792998000
-        },
         {
           "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
           "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
@@ -1297,6 +1290,13 @@
           "fonte": "O Litorâneo",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
+        },
+        {
+          "titulo": "SÃO BORJA ESTÁ COM A GENTE! 💙💛\n\nTiago Cadó, candidato a deputado estadual, pede o voto de São Borja para Afonso Motta: um deputado que ajudou a trazer muitos recursos para o município e toda a região.\n\nNeste domingo já sabe, né?! Um voto pela nossa região, um voto por São Borja, um voto pelo Rio Grande do Sul! Vamos juntos!\n\nInteiro pelo Rio Grande. Pelo Rio Grande inteiro.",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVkxSWGp0Tkthbm1xaFJ6R1NfWHlpSXZsV0pNRWtfc2FCY3ZYWk4td3VlV191NVZ3WTRkRTB3eHVOUWR4NGdWeGNlRHJIaXI1alAwYjdjOW1NdDdPNHlsMTN5V2ZaSW1pck1pckotTU1oUWF6MlVyQ1dQUDVpQTZEbnIycWVSd2Nqb2dEU0xnYWp0dDRCa0UybDhiSWdMNURneWtoLVFSY0NiTlJNUmhOV3g2dEROZjhmdDNpWEhsMDBLRkRfZENzc29RNjJmQUhNZ0F1cDJtREFzam9yNS1hM05EeGp6dnAzUHZxSWJ4bjZaSjQ?oc=5",
+          "fonte": "Facebook",
+          "data": "28/09/2026 04:00",
+          "timestamp": 1790578800
         },
         {
           "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
@@ -1577,7 +1577,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "28/12/2026",
-      "timestamp": 1798458159,
+      "timestamp": 1798462201,
       "politico": "Professora Denise Marques"
     },
     {
