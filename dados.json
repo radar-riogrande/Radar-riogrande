@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "29/12/2026 às 09:48",
+  "atualizado_em": "29/12/2026 às 10:54",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798548530,
+    "timestamp": 1798552488,
     "data_hora": "29/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798548530,
+      "ultima_noticia_ts": 1798552488,
       "ultima_noticia_data": "29/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "29/12/2026",
-          "timestamp": 1798548530
+          "timestamp": 1798552488
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -506,63 +506,6 @@
       ]
     },
     {
-      "nome": "Glauber Nunes Pedroso",
-      "nome_urna": "Glauber Pedroso",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Ilha dos Marinheiros",
-        "Ilha da Torotama",
-        "Rural"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042769_div.jpg?quality=80&auth=45ffdcc81c001fb5d3e07fe6e93bae400a8593c036cbc157b15eeabcdc1e1ea5&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1798000836,
-      "ultima_noticia_data": "23/12/2026",
-      "atividades": [
-        {
-          "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
-          "fonte": "GZH",
-          "data": "23/12/2026 01:40",
-          "timestamp": 1798000836
-        },
-        {
-          "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 17:40",
-          "timestamp": 1797972036
-        },
-        {
-          "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
-          "fonte": "Instagram",
-          "data": "30/11/2026 05:00",
-          "timestamp": 1796025600
-        }
-      ]
-    },
-    {
       "nome": "Maria Regina da Conceição Moraes",
       "nome_urna": "Professora Regininha",
       "partido": "PT",
@@ -827,6 +770,56 @@
       ]
     },
     {
+      "nome": "Glauber Nunes Pedroso",
+      "nome_urna": "Glauber Pedroso",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Ilha dos Marinheiros",
+        "Ilha da Torotama",
+        "Rural"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042769_div.jpg?quality=80&auth=45ffdcc81c001fb5d3e07fe6e93bae400a8593c036cbc157b15eeabcdc1e1ea5&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797972036,
+      "ultima_noticia_data": "22/12/2026",
+      "atividades": [
+        {
+          "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 17:40",
+          "timestamp": 1797972036
+        },
+        {
+          "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
+          "fonte": "Instagram",
+          "data": "30/11/2026 05:00",
+          "timestamp": 1796025600
+        }
+      ]
+    },
+    {
       "nome": "Paulo Rogério Mattos Gomes",
       "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
@@ -857,9 +850,16 @@
       "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1796342690,
-      "ultima_noticia_data": "03/12/2026",
+      "ultima_noticia_ts": 1796457600,
+      "ultima_noticia_data": "05/12/2026",
       "atividades": [
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 05:00",
+          "timestamp": 1796457600
+        },
         {
           "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
@@ -880,13 +880,6 @@
           "fonte": "Polícia Penal",
           "data": "22/10/2026 04:00",
           "timestamp": 1792652400
-        },
-        {
-          "titulo": "Sessão Especial da Câmara de Vereadores celebra os 60 anos do curso de Medicina - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaGVSdThXUi1pSmV2UTRlbmtBdHpCWk5YNzNVUWN6dmkxWERwZTRrOFZjcUxIRUFKd0xxanhabEhNLWxiSlQzdjJXeWpVbjdwekJwdHVjOUtWN09Rc2VkQUNSX3hacDYtVU5UQ0N0NHZXWHlLeldGcm9pUHdLY1VYSm9pangwWHZQRVR4OXY0ZVVZdXdDdWxLVW9zWnJ1aXN6VGhWTjk2cG5TX1FxSjF1WURHOU85NUljNFVVNHREWGVXN0NhZTNPdA?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "28/05/2026 04:00",
-          "timestamp": 1779951600
         },
         {
           "titulo": "Presidente da Câmara de Japeri é condenado por porte ilegal de arma e uso de documento falso",
@@ -1031,11 +1024,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "Parobé - Nesta tarde de quarta-feira (3), foi realizada a solenidade que oficializa, para toda a comunidade de Parobé, a Operação Papai Noel, da Brigada Militar. A cerimônia contou com a presença do capitão Rodolfo Petrus, comandante da BM, do prefeito",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUnNPYVVtWG5qRUI2cXg1MzhfYVk0Ymw5dW1rY0Ywb1prc3lQazF0Rm5TNUFkbnlSb2JGU2M3WVoxVnY5TzIycC1rdnhhT09iQ1hCb1ZB?oc=5",
+          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
           "fonte": "Instagram",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
+          "data": "18/04/2026 04:00",
+          "timestamp": 1776495600
         }
       ]
     },
@@ -1406,11 +1399,11 @@
           "timestamp": 1784703600
         },
         {
-          "titulo": "A cantora Lary Mendes (@eularymendes), ex-participante do The Voice, bateu um papo especial com o FlashPop e o Balada Entrevistas. Em uma conversa leve e descontraída, Lary falou sobre música, carreira, experiências no palco e momentos marcantes",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZnNlQlRnUWRxY1d2WXNoVEN0VjNVUFBVc3o1dFFLdlh6ZHlZRkY2LWlEUXRuMTNrLWVWX24tMFJMMjBaVVV0eU5YWVBCS0djNmRhTHdR?oc=5",
-          "fonte": "Instagram",
-          "data": "17/05/2026 04:00",
-          "timestamp": 1779001200
+          "titulo": "A saúde precisa dar retorno à comunidade.\n\nReforçamos o pedido para que a Secretária da Saúde responda às solicitações encaminhadas pelo nosso mandato.\n\nSão demandas importantes, que chegam até nós pelos moradores e precisam de atenção da pasta responsável.\n\nContinuamos cobrando respeito, resposta e compromisso com a população.",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWZtMTNBSl91bjdOVjJPeTNWendjU2ZsYjVWU3lWRXI0TURqcFdnYTZSZE8waEViaWYxZGV0S3dCVmhpYUYwZm5zMk54bklLTjdUZ1MyWS13M25ERHlxTWp6TVliWTlMUWFkc1RyX1QzSThKSzZ6bFViWGVtY1pBc0hVX1gtdUc1VHhBSC1HR0h6MmF6cVYweGs1RGE1YUhpdVdxZXpqM2ZJMkFhcG54dFNvQkdBdXdPQ0NLNFZJWGVob3FtRjBBYWdMRDc2NTlHLW9XOGl5VzM2YmJSRnl0eEd6NENaZkx2VnFsV241Qm5mMzJ0UHRxMEVqOUo?oc=5",
+          "fonte": "Facebook",
+          "data": "27/04/2026 04:00",
+          "timestamp": 1777273200
         },
         {
           "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
@@ -1549,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "29/12/2026",
-      "timestamp": 1798548530,
+      "timestamp": 1798552488,
       "politico": "Professora Denise Marques"
     },
     {
