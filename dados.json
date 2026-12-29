@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "29/12/2026 às 14:39",
+  "atualizado_em": "29/12/2026 às 15:44",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798565971,
+    "timestamp": 1798569848,
     "data_hora": "29/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -110,9 +110,16 @@
       "foto": "http://psbrs.com.br/arquivos/postagens/7e144299-44c5-488c-b8a3-3ccb007c30f5.jpeg",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/renatinhogomesrg/",
-      "ultima_noticia_ts": 1796284800,
-      "ultima_noticia_data": "03/12/2026",
+      "ultima_noticia_ts": 1797610455,
+      "ultima_noticia_data": "18/12/2026",
       "atividades": [
+        {
+          "titulo": "🤝 Vice-prefeito Renatinho Gomes recebe visita do coronel Facin Nesta semana, o vice-prefeito e coordenador da Defesa Civil Municipal, Renatinho Gomes, acompanhado do secretário executivo da Defesa Civil do Rio Grande, Anderson Montiel, e de sua ch",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FNjhRSW1Ib2MxcU01YjE1TkZYeEFpaGlRRmJDeUNYNEVvdzd3LWx3czBjZjF2SjF4REJZRTBmR1A1VlVFbUExZjJRcGRVbzU2Ync?oc=5",
+          "fonte": "Instagram",
+          "data": "18/12/2026 13:14",
+          "timestamp": 1797610455
+        },
         {
           "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3NRdGtMOUR0NVdUVEI2Vks0aGQyeHBzSVp1REY5VFZ4WE03ZEtRWXdIdWlMWjdqYk9RT2djX0dyRmUwczhOUnJES0RZTHJENFRQY3QtNU1lNE80MWNKeXpUOFJ0dWhHeldEYVEwRHUzQmlYMnp5RWZocFJmaGJfNFlmXzVhblVMVFVtQ2hPbDhsa29XSnJSbjhPWDQtOVZYbjNYeVhRM1JsZWtES29DVHk5c3JGZVktR0FZMnFuQ1YxSXBUZkNfb2xCVGcySW1jQV82elh3?oc=5",
@@ -140,13 +147,6 @@
           "fonte": "Rio Grande TEM",
           "data": "06/07/2026 04:00",
           "timestamp": 1783321200
-        },
-        {
-          "titulo": "Hoje é dia de celebrar a vida do vice-prefeito do Rio Grande, Renatinho Gomes. Uma liderança comprometida com a nossa cidade, que tem trabalhado com dedicação pelo desenvolvimento e pelo bem-estar da nossa gente. Desejo muita saúde, felicidade e",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pM2NlbmUzNEp2MlRORjBqUV9YSzNCeXV1cTFIclJJMXJ4ZjlHQnAtSU94QmFQcmV2OERmd09mQ2ZMOHdpendSN1ZfRkpUT0Nrdnc?oc=5",
-          "fonte": "Instagram",
-          "data": "11/04/2026 04:00",
-          "timestamp": 1775890800
         }
       ]
     }
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798565971,
+      "ultima_noticia_ts": 1798569848,
       "ultima_noticia_data": "29/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "29/12/2026",
-          "timestamp": 1798565971
+          "timestamp": 1798569848
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "29/12/2026",
-          "timestamp": 1798565971
+          "timestamp": 1798569848
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -220,6 +220,77 @@
           "fonte": "Rio Grande TEM",
           "data": "25/11/2026 05:00",
           "timestamp": 1795593600
+        }
+      ]
+    },
+    {
+      "nome": "Ângelo Fernando Silva Ribeiro",
+      "nome_urna": "Nando Ribeiro",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 4,53",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque São Pedro",
+        "Vila Maria",
+        "Getúlio Vargas"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1798567203,
+      "ultima_noticia_data": "29/12/2026",
+      "atividades": [
+        {
+          "titulo": "Emenda paga para a saúde de Rio Grande! \nOs R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. \n\nO recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a saúde da população local! \n\n#MãosÀObra",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORVV4NmQ4aE5WQ28tcjFnMmlVdUt1WTM0cVRsT3NFaHdrclNRbERta3h1c3Jmemw3SnVueVJjcVNCelFGVmtCVWY2aDJXMUN5Q0FadG9WdUdoeWdYT3RsUG8yNkl3cTBwZ0xKakM5T3BHMlJDcGFkX0xsZThaTGpKT1BiSDM5dlktRUFiOWo4TE5sNEUzQTVOQjZuRkE4cHNqUnhfTGd3RG1GOFFUSVNBRWphS1F0YWpFN0lkSFAyVUw0THZnbWVibi1adWE4b3F2ZUhIeE5IZUZPVWVLUXF2RUFEWXQ5eWp5dlpnV0VBWk9TQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "29/12/2026 15:00",
+          "timestamp": 1798567203
+        },
+        {
+          "titulo": "Rio Grande será cidade-piloto de acordo inédito no Brasil entre Prefeitura e Fiocruz para fortalecer a saúde das mulheres pescadoras",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVTdKbTFmdXNmampCTmZsRTc2d0NwaXVQTUdmMjUzaFg4QkdaRlpzMllFRnZzcVc4aE1SRFNCdmV2bTJqc1N5TnJaSnFnNVE4ZzNkOFNFU2h2anJ6aGs2QllWSkh1eTJFMVAwam42eWlZODMxZXlrNU5wQzdmb3NuS29rSFJnTVhsTndfZW1rbUQzbkNUTFdBQS1TanZtWUs2MHBSby1YVmFMbFNvdWladnhpS2N2b1JXNkpmUzcwNUQ2ZnJXRmVDcWQ2QTJXMXgwUWwxVk5XbEJZTEhsYjNnRzRHRFdjaW12UWp4WFVLVUNQUUFzbTZXNTlFRFBUVUtKZHlPYTNXZEE0aHVYdUVkR2lPUUxJUDZENm05RHlkbkZXenNRdkNN?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "12/11/2026 05:00",
+          "timestamp": 1794470400
+        },
+        {
+          "titulo": "Novembro Azul é lançado em Rio Grande com foco na saúde integral do homem e na prevenção",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHBnM2dUTWpPZW5QOGdERVpWcGEydy1FSVJ1VHA2dXYwOWxCYXB6QXdsUXBocFVBbWdKeDRvNkJYT1l4NEFtR2h5S1V2R002aFBneVY4ZDVvRWZCbFRqek14SXNJV3FRcmNVeEZDODFnelk1ZWVxWm85Ul9OYlgzem5neGI2UEF5OVFaTDBta0VuR3dTOVdCVXFOZjJ6N0dMZWRYVUpraXhXVm9wVTBqNXFoTVNIblJhTm5GQzkwSWVJUElmSktmS2tVa2dvbXg0aHdra0w5QnFxLTJYLXEwZk9fU3FCZ0c3QVJzQTJ0ZlQ?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "05/11/2026 05:00",
+          "timestamp": 1793865600
+        },
+        {
+          "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT0hSTktaRU53aDNTUGJOUDlOZWhuVXhuWGdpYkVWM0NDdk54UXI1SGZITDdkSGdhMnM2SWFSVWJiRGhucTh0VV9fM3hYX2tzNDR2TFFtcTR4bEpvUjA2S3dHbDlRWUNCY1FaTWZ5Vjd6cFhjOFlkWTROSDBJcWE2dk9SMUE3ZkZzdTQta0hoUnczeTV6a0Uwdjl3bmh5NlhDTU1ucmJPajNLV3JtWllUcVZCSEktNWNWTXllNi1NSGxCeGxKbjlXdUprdV9MMGVPb3Y5TG9QVzA0RGt4aEtrR3JOellkb3dfajlRcEtyUUZUQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "22/09/2026 04:00",
+          "timestamp": 1790060400
+        },
+        {
+          "titulo": "Corsan entrega obra histórica e leva água tratada ao Corredor do Mel, em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3g1VGMxSUV1X3FlWEdOOVZ4WWgzdEhGYVBpb2hPQ0thSDRyUEFaeHBNNXp1WXUxS1ZselQ4MHJyRkxMcVZESXNQSkJqVG5adm8tY0ZvNTVXR1ptSHlHZXJEQy1xTlFidXV0bkVQZVp2NzFRVzc5ZmJRdk1wb2cyb1Zsc3hSeU44c1UzWEU5OTBVTEZwUEZJNzY5amstb0xFR0xfYWkzajZMdzNTX1E?oc=5",
+          "fonte": "CORSAN",
+          "data": "15/06/2026 04:00",
+          "timestamp": 1781506800
         }
       ]
     },
@@ -294,6 +365,77 @@
       ]
     },
     {
+      "nome": "José Antônio da Silva",
+      "nome_urna": "Repolhinho",
+      "partido": "PSDB",
+      "cargo_mesa": "1º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 234.120,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Bolaxa",
+        "Senandes"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "08/07/2025"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002071160_div.jpg?quality=80&auth=b3c58c0633cd5b45485796e47bf19949dc1472c15a6b5bcf321e0294ee0d53ad&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1798559880,
+      "ultima_noticia_data": "29/12/2026",
+      "atividades": [
+        {
+          "titulo": "Professora Denise é empossada como presidente da Câmara Municipal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3o5SlduQk1NcDlaVTAwU2FkUlpfUFNGZjN0VHlmc1dyMkhzRGFoOE1BSFl6ZktxUE44WlRYb2NRaWxvLUpTOG5wX0g0c3ZuSGk5Umt6RjRYSVR4ai1Rb2hJMVYtOHdFakkzZHRiQndSZ2xDUm1OQWVqNmdhMXRhLUF1TmhzZ3ZKbXpuaWdNQ1ZpLU9yUXphWmphclZnT3pMcjhLSEtVcEpXNlhpU0xNSXhtcUZJTWFXVExKRmZEOU1YVC1ULWNFTDluLW5OalVZWHNTMEMyVWxjeVlMMFV2V3ltbE0?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "29/12/2026 12:58",
+          "timestamp": 1798559880
+        },
+        {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "14/12/2026 05:00",
+          "timestamp": 1797235200
+        },
+        {
+          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2025 05:00",
+          "timestamp": 1766390400
+        },
+        {
+          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
+          "fonte": "Instagram",
+          "data": "08/07/2025 04:00",
+          "timestamp": 1751958000
+        }
+      ]
+    },
+    {
       "nome": "Luiz Francisco Spotorno",
       "nome_urna": "Luiz Francisco Spotorno",
       "partido": "PT",
@@ -324,15 +466,15 @@
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002042773_div.jpg?quality=80&auth=496fdfd4d1e6140e84a6e79f5c916c007737147e8bcf292cb5ce336039e32589&width=1200&height=675&smart=true",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798552782,
+      "ultima_noticia_ts": 1798553760,
       "ultima_noticia_data": "29/12/2026",
       "atividades": [
         {
           "titulo": "Prefeitura premia vencedores do Brilha Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORk9TVGNPS2UtMW15VEhhNlI3OUhkeWU2dmluNXdPUDhRZlRGYk13cC1VZl94OVMtYXhwNkItMFo3RGF1bU84RVpMYTRkVkpPMWtXX0xGWTRLWERlTmhUSm9TdkFfLTVpR3ktVkQwdWZKN0hOSW9QQzZzdHhyVmZwY0hpdVNHdjZ2T1pUcjUxQ1JyaExReWlmOEtNYWQ2eEhibjBQYQ?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "29/12/2026 10:59",
-          "timestamp": 1798552782
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTg0TkZPQUJpNWU0MFRNUW1waWRQRmdlUnlqalVvU1JVajI1QldkUGJxRnk2bFpLTFFpdFFYNlR0UjBRVVNZeDhhcFNMMy1WeWNCVmplZXJoQUo3aERyZDU4VmdsVWVEU3dpNW15QWJiVlg4aTJpUHBLZWVDaW9RQ2xkR0JHVlZTZTNMUlc2TWlyRFM5RmN2MkhaOW1UVDM5d0p3RU94UklUOEh1OF9Pa1dIR09FcDB2bF9vZg?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "29/12/2026 11:16",
+          "timestamp": 1798553760
         },
         {
           "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
@@ -630,70 +772,6 @@
           "fonte": "Rio Grande TEM",
           "data": "02/01/2025 05:00",
           "timestamp": 1735804800
-        }
-      ]
-    },
-    {
-      "nome": "José Antônio da Silva",
-      "nome_urna": "Repolhinho",
-      "partido": "PSDB",
-      "cargo_mesa": "1º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 234.120,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Bolaxa",
-        "Senandes"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "08/07/2025"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210002071160_div.jpg?quality=80&auth=b3c58c0633cd5b45485796e47bf19949dc1472c15a6b5bcf321e0294ee0d53ad&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797973357,
-      "ultima_noticia_data": "22/12/2026",
-      "atividades": [
-        {
-          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 18:02",
-          "timestamp": 1797973357
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "14/12/2026 05:00",
-          "timestamp": 1797235200
-        },
-        {
-          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
-          "fonte": "GZH",
-          "data": "22/12/2025 05:00",
-          "timestamp": 1766390400
-        },
-        {
-          "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1USlJLYWVWb2Z1blpnWEVBNC1rNzQyWUpMUVA1Yk5xYTZkS3RwSTc1Um9UbEJfMk85cURrb3FWOG94N292SVZCTzJNZ0dvRVF4RWc?oc=5",
-          "fonte": "Instagram",
-          "data": "08/07/2025 04:00",
-          "timestamp": 1751958000
         }
       ]
     },
@@ -1181,77 +1259,6 @@
       ]
     },
     {
-      "nome": "Ângelo Fernando Silva Ribeiro",
-      "nome_urna": "Nando Ribeiro",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 4,53",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque São Pedro",
-        "Vila Maria",
-        "Getúlio Vargas"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1794470400,
-      "ultima_noticia_data": "12/11/2026",
-      "atividades": [
-        {
-          "titulo": "Rio Grande será cidade-piloto de acordo inédito no Brasil entre Prefeitura e Fiocruz para fortalecer a saúde das mulheres pescadoras",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVTdKbTFmdXNmampCTmZsRTc2d0NwaXVQTUdmMjUzaFg4QkdaRlpzMllFRnZzcVc4aE1SRFNCdmV2bTJqc1N5TnJaSnFnNVE4ZzNkOFNFU2h2anJ6aGs2QllWSkh1eTJFMVAwam42eWlZODMxZXlrNU5wQzdmb3NuS29rSFJnTVhsTndfZW1rbUQzbkNUTFdBQS1TanZtWUs2MHBSby1YVmFMbFNvdWladnhpS2N2b1JXNkpmUzcwNUQ2ZnJXRmVDcWQ2QTJXMXgwUWwxVk5XbEJZTEhsYjNnRzRHRFdjaW12UWp4WFVLVUNQUUFzbTZXNTlFRFBUVUtKZHlPYTNXZEE0aHVYdUVkR2lPUUxJUDZENm05RHlkbkZXenNRdkNN?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "12/11/2026 05:00",
-          "timestamp": 1794470400
-        },
-        {
-          "titulo": "Novembro Azul é lançado em Rio Grande com foco na saúde integral do homem e na prevenção",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSHBnM2dUTWpPZW5QOGdERVpWcGEydy1FSVJ1VHA2dXYwOWxCYXB6QXdsUXBocFVBbWdKeDRvNkJYT1l4NEFtR2h5S1V2R002aFBneVY4ZDVvRWZCbFRqek14SXNJV3FRcmNVeEZDODFnelk1ZWVxWm85Ul9OYlgzem5neGI2UEF5OVFaTDBta0VuR3dTOVdCVXFOZjJ6N0dMZWRYVUpraXhXVm9wVTBqNXFoTVNIblJhTm5GQzkwSWVJUElmSktmS2tVa2dvbXg0aHdra0w5QnFxLTJYLXEwZk9fU3FCZ0c3QVJzQTJ0ZlQ?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "05/11/2026 05:00",
-          "timestamp": 1793865600
-        },
-        {
-          "titulo": "NANDO RIBEIRO TÁ COM 🪗 ZÉ NUNES 13500!\n\nEm Rio Grande, o vereador Nando Ribeiro está sempre atento às necessidade da população e mantemos esse diálogo para seguir oferecendo apoio às demandas e recursos destinados ao Cassino.\n\nCom muito trabalho, respeito e compromisso, construímos relações que ajudam a fazer as demandas dos municípios chegarem à Assembleia Legislativa.\n\nDia 4 de outubro, é 13500!\n\nMãos à Obra! ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n131 Pimenta senador\n500 Manuela senadora\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #RioGrande #Cassino",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT0hSTktaRU53aDNTUGJOUDlOZWhuVXhuWGdpYkVWM0NDdk54UXI1SGZITDdkSGdhMnM2SWFSVWJiRGhucTh0VV9fM3hYX2tzNDR2TFFtcTR4bEpvUjA2S3dHbDlRWUNCY1FaTWZ5Vjd6cFhjOFlkWTROSDBJcWE2dk9SMUE3ZkZzdTQta0hoUnczeTV6a0Uwdjl3bmh5NlhDTU1ucmJPajNLV3JtWllUcVZCSEktNWNWTXllNi1NSGxCeGxKbjlXdUprdV9MMGVPb3Y5TG9QVzA0RGt4aEtrR3JOellkb3dfajlRcEtyUUZUQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "22/09/2026 04:00",
-          "timestamp": 1790060400
-        },
-        {
-          "titulo": "Corsan entrega obra histórica e leva água tratada ao Corredor do Mel, em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3g1VGMxSUV1X3FlWEdOOVZ4WWgzdEhGYVBpb2hPQ0thSDRyUEFaeHBNNXp1WXUxS1ZselQ4MHJyRkxMcVZESXNQSkJqVG5adm8tY0ZvNTVXR1ptSHlHZXJEQy1xTlFidXV0bkVQZVp2NzFRVzc5ZmJRdk1wb2cyb1Zsc3hSeU44c1UzWEU5OTBVTEZwUEZJNzY5amstb0xFR0xfYWkzajZMdzNTX1E?oc=5",
-          "fonte": "CORSAN",
-          "data": "15/06/2026 04:00",
-          "timestamp": 1781506800
-        },
-        {
-          "titulo": "RIO GRANDE CELEBRA OS 63 ANOS DO VEREADOR NANDO RIBEIRO Na sexta-feira, estivemos em Rio Grande para celebrar os 63 anos do nosso companheiro e amigo, o vereador Nando Ribeiro. Foi uma alegria reencontrar amigos e compartilhar esse",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85ckZWdlFXZ01iUXZZQW5JRTg0el9xeW9IZThENm1RQjNsbUxpWEl1Q3drRjlBMWNiNXZGRFJfeUk3ekdMLUl5NmM0WjNFUTdib1E?oc=5",
-          "fonte": "Instagram",
-          "data": "28/02/2026 05:00",
-          "timestamp": 1772265600
-        }
-      ]
-    },
-    {
       "nome": "Giovani Bastos Moralles",
       "nome_urna": "Giovani Moralles",
       "partido": "PRD",
@@ -1556,7 +1563,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "29/12/2026",
-      "timestamp": 1798565971,
+      "timestamp": 1798569848,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1564,8 +1571,16 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "29/12/2026",
-      "timestamp": 1798565971,
+      "timestamp": 1798569848,
       "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "Emenda paga para a saúde de Rio Grande! \nOs R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. \n\nO recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a saúde da população local! \n\n#MãosÀObra",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORVV4NmQ4aE5WQ28tcjFnMmlVdUt1WTM0cVRsT3NFaHdrclNRbERta3h1c3Jmemw3SnVueVJjcVNCelFGVmtCVWY2aDJXMUN5Q0FadG9WdUdoeWdYT3RsUG8yNkl3cTBwZ0xKakM5T3BHMlJDcGFkX0xsZThaTGpKT1BiSDM5dlktRUFiOWo4TE5sNEUzQTVOQjZuRkE4cHNqUnhfTGd3RG1GOFFUSVNBRWphS1F0YWpFN0lkSFAyVUw0THZnbWVibi1adWE4b3F2ZUhIeE5IZUZPVWVLUXF2RUFEWXQ5eWp5dlpnV0VBWk9TQQ?oc=5",
+      "fonte": "Facebook",
+      "data": "29/12/2026 15:00",
+      "timestamp": 1798567203,
+      "politico": "Nando Ribeiro"
     },
     {
       "titulo": "Professora Denise é empossada como presidente da Câmara Municipal do Rio Grande",
@@ -1585,10 +1600,10 @@
     },
     {
       "titulo": "Prefeitura premia vencedores do Brilha Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORk9TVGNPS2UtMW15VEhhNlI3OUhkeWU2dmluNXdPUDhRZlRGYk13cC1VZl94OVMtYXhwNkItMFo3RGF1bU84RVpMYTRkVkpPMWtXX0xGWTRLWERlTmhUSm9TdkFfLTVpR3ktVkQwdWZKN0hOSW9QQzZzdHhyVmZwY0hpdVNHdjZ2T1pUcjUxQ1JyaExReWlmOEtNYWQ2eEhibjBQYQ?oc=5",
-      "fonte": "Prefeitura Municipal de Rio Grande",
-      "data": "29/12/2026 10:59",
-      "timestamp": 1798552782,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTg0TkZPQUJpNWU0MFRNUW1waWRQRmdlUnlqalVvU1JVajI1QldkUGJxRnk2bFpLTFFpdFFYNlR0UjBRVVNZeDhhcFNMMy1WeWNCVmplZXJoQUo3aERyZDU4VmdsVWVEU3dpNW15QWJiVlg4aTJpUHBLZWVDaW9RQ2xkR0JHVlZTZTNMUlc2TWlyRFM5RmN2MkhaOW1UVDM5d0p3RU94UklUOEh1OF9Pa1dIR09FcDB2bF9vZg?oc=5",
+      "fonte": "O Litorâneo",
+      "data": "29/12/2026 11:16",
+      "timestamp": 1798553760,
       "politico": "Luiz Francisco Spotorno"
     },
     {
@@ -1638,14 +1653,6 @@
       "data": "22/12/2026 18:02",
       "timestamp": 1797973357,
       "politico": "Professora Denise Marques"
-    },
-    {
-      "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
-      "fonte": "Instagram",
-      "data": "22/12/2026 17:40",
-      "timestamp": 1797972036,
-      "politico": "Flavio Maciel"
     }
   ],
   "mural_bairros": [
