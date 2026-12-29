@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "29/12/2026 às 07:45",
+  "atualizado_em": "29/12/2026 às 08:41",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798541137,
+    "timestamp": 1798544496,
     "data_hora": "29/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
@@ -110,16 +110,9 @@
       "foto": "http://psbrs.com.br/arquivos/postagens/7e144299-44c5-488c-b8a3-3ccb007c30f5.jpeg",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/renatinhogomesrg/",
-      "ultima_noticia_ts": 1797610455,
-      "ultima_noticia_data": "18/12/2026",
+      "ultima_noticia_ts": 1796284800,
+      "ultima_noticia_data": "03/12/2026",
       "atividades": [
-        {
-          "titulo": "🤝 Vice-prefeito Renatinho Gomes recebe visita do coronel Facin Nesta semana, o vice-prefeito e coordenador da Defesa Civil Municipal, Renatinho Gomes, acompanhado do secretário executivo da Defesa Civil do Rio Grande, Anderson Montiel, e de sua ch",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FNjhRSW1Ib2MxcU01YjE1TkZYeEFpaGlRRmJDeUNYNEVvdzd3LWx3czBjZjF2SjF4REJZRTBmR1A1VlVFbUExZjJRcGRVbzU2Ync?oc=5",
-          "fonte": "Instagram",
-          "data": "18/12/2026 13:14",
-          "timestamp": 1797610455
-        },
         {
           "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT3NRdGtMOUR0NVdUVEI2Vks0aGQyeHBzSVp1REY5VFZ4WE03ZEtRWXdIdWlMWjdqYk9RT2djX0dyRmUwczhOUnJES0RZTHJENFRQY3QtNU1lNE80MWNKeXpUOFJ0dWhHeldEYVEwRHUzQmlYMnp5RWZocFJmaGJfNFlmXzVhblVMVFVtQ2hPbDhsa29XSnJSbjhPWDQtOVZYbjNYeVhRM1JsZWtES29DVHk5c3JGZVktR0FZMnFuQ1YxSXBUZkNfb2xCVGcySW1jQV82elh3?oc=5",
@@ -147,6 +140,13 @@
           "fonte": "Rio Grande TEM",
           "data": "06/07/2026 04:00",
           "timestamp": 1783321200
+        },
+        {
+          "titulo": "Hoje é dia de celebrar a vida do vice-prefeito do Rio Grande, Renatinho Gomes. Uma liderança comprometida com a nossa cidade, que tem trabalhado com dedicação pelo desenvolvimento e pelo bem-estar da nossa gente. Desejo muita saúde, felicidade e",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pM2NlbmUzNEp2MlRORjBqUV9YSzNCeXV1cTFIclJJMXJ4ZjlHQnAtSU94QmFQcmV2OERmd09mQ2ZMOHdpendSN1ZfRkpUT0Nrdnc?oc=5",
+          "fonte": "Instagram",
+          "data": "11/04/2026 04:00",
+          "timestamp": 1775890800
         }
       ]
     }
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798541137,
+      "ultima_noticia_ts": 1798544496,
       "ultima_noticia_data": "29/12/2026",
       "atividades": [
         {
@@ -191,7 +191,7 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "29/12/2026",
-          "timestamp": 1798541137
+          "timestamp": 1798544496
         },
         {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
@@ -559,13 +559,6 @@
           "fonte": "Instagram",
           "data": "30/11/2026 05:00",
           "timestamp": 1796025600
-        },
-        {
-          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
-          "fonte": "GZH",
-          "data": "22/05/2026 04:00",
-          "timestamp": 1779433200
         }
       ]
     },
@@ -666,20 +659,6 @@
           "fonte": "Instagram",
           "data": "22/12/2026 18:02",
           "timestamp": 1797973357
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Maurício Repolhinho (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMHhCTlg0ZmlBZWFhcXBWWGVwckpHNG0xSjJ2bG1rNnBlQ1JrcXZQdjJMUmJpcVNpUGV5Y1U3Q05oTDJLd0hjT1o0cmU5eUhwTFY4UnU3OWR3S1FsTENrNEk3RTFXaGJBWjFuMG9qWU92RXNoNjVpWndNa1BRS0NIMUtMMTFvdWdwaHBTcDRBejRlMUxDTGlncmVJcTAzZm1laW5sOVdVYncwQm5yNTJ5TGFScDN6SFcwa25r?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "14/12/2026 05:00",
-          "timestamp": 1797235200
-        },
-        {
-          "titulo": "Rogério Gomes é eleito presidente da Câmara de Vereadores de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW5xSmtFRnpFWmVTR0ZUYzhlWndPREltVHBtcmMzRnlDZnQ5b2JnWmF3cUVMN1lXbDFhVlF0Zk1SaS0zMjdYaklkQUdHcGxGeU05V2lRSy00TzU5UjlpVXhRU00tWE4zMFUzdHN1M2k4OXFjZm5SRGp0WDFGSTV3UWVoY3FOQ0dBcmlkUmxpV29FS1FHbkhEdFZrNmJVUVdPMlFxbzVfdnZHdnlLZGNITEtlNkhWdWFlc3FDX0d6bExSTmdxNXl0a3V4NmM2cEVJZWh5MnJmMU80d25WMXYybHFFQ1p1LU1GcXg1SDJ2TEZ2TzdUVjhMa3J4U3E?oc=5",
-          "fonte": "GZH",
-          "data": "22/12/2025 05:00",
-          "timestamp": 1766390400
         },
         {
           "titulo": "Hoje realizamos um passeio com as crianças da escola fundamental prof. Zelly Pereira Esmeraldo da cidade de Águeda para conhecer a câmara de vereadores e a prefeitura municipal. Agradeço minha assessoria, demais colegas vereadores e a prefeita po",
@@ -1017,6 +996,27 @@
           "timestamp": 1795620897
         },
         {
+          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
+          "fonte": "JOTA Info",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Quem é Salomão Noraes, candidato a deputado estadual do RS pelo PODE",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPazhTM1pySldtU05NMFg1UW14RGZVcG5ncnBVbU4xTHdBQlpYbE5rd3RCQkUtSHBqT25hRTBjalF6c3FSUXdCZl9pcTgxTU5zNk5iblo4THdCWHZMZUlvUHUyU3AwS0JaV0ZHbURVYTNtb24wbzdXTE5YcDJWZWhOenl1d0VZNk5TdFZuYVc5clMwTG1TYUZfanpzUW9qMnFUaVhWbkQ3UUsyN1BZLXJueHB1aVJKaDRlNm5BVjdjMW5qeTBudmZTTjBITE1aUzdMTXlxaERPLXFma0s4WXRHQ2w4NjZYVEI4LTI5Nzc4dHRLS1BLNnlwMHBnOHl3UXBYck80My1ZZm9RVjYyZ0E?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
+        },
+        {
+          "titulo": "Salomão Moraes — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "04/08/2026 04:00",
+          "timestamp": 1785826800
+        },
+        {
           "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
           "fonte": "Instagram",
@@ -1073,18 +1073,25 @@
           "timestamp": 1790289948
         },
         {
+          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
+          "fonte": "Facebook",
+          "data": "23/09/2026 04:00",
+          "timestamp": 1790146800
+        },
+        {
+          "titulo": "Julio Lamim faz parte do time União Brasil para construir um Rio Grande do Sul ainda melhor. Vamos juntos!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbWhYUEdIbV94MUFCamxNMjBSV1JRa2lYT1hhOTFENXhHcy1hVVdFRlJmckNZSDZfNEcweWtHNUlhYzg4QTg0Y1REUE5haUZnMUstSUh3?oc=5",
+          "fonte": "Instagram",
+          "data": "28/08/2026 04:00",
+          "timestamp": 1787900400
+        },
+        {
           "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
           "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
           "fonte": "GZH",
           "data": "16/08/2026 10:44",
           "timestamp": 1786887895
-        },
-        {
-          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "05/08/2026 04:00",
-          "timestamp": 1785913200
         }
       ]
     },
@@ -1521,7 +1528,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "29/12/2026",
-      "timestamp": 1798541137,
+      "timestamp": 1798544496,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1605,12 +1612,12 @@
       "politico": "Darlene Pereira"
     },
     {
-      "titulo": "🤝 Vice-prefeito Renatinho Gomes recebe visita do coronel Facin Nesta semana, o vice-prefeito e coordenador da Defesa Civil Municipal, Renatinho Gomes, acompanhado do secretário executivo da Defesa Civil do Rio Grande, Anderson Montiel, e de sua ch",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FNjhRSW1Ib2MxcU01YjE1TkZYeEFpaGlRRmJDeUNYNEVvdzd3LWx3czBjZjF2SjF4REJZRTBmR1A1VlVFbUExZjJRcGRVbzU2Ync?oc=5",
-      "fonte": "Instagram",
-      "data": "18/12/2026 13:14",
-      "timestamp": 1797610455,
-      "politico": "Renatinho Gomes"
+      "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+      "fonte": "Rio Grande TEM",
+      "data": "05/12/2026 05:00",
+      "timestamp": 1796457600,
+      "politico": "Laurinha"
     }
   ],
   "mural_bairros": [
