@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "30/12/2026 às 02:47",
+  "atualizado_em": "30/12/2026 às 03:55",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798609681,
+    "timestamp": 1798613760,
     "data_hora": "30/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -61,13 +61,6 @@
           "timestamp": 1798376400
         },
         {
-          "titulo": "🎄✨ Feliz Natal, Rio Grande!\n\nA Prefeitura deseja a todas as famílias rio-grandinas, aos servidores e servidoras municipais, um Natal de paz, amor, saúde e união. Que a noite de hoje seja de encontros, abraços e esperança, e que a solidariedade esteja presente em cada lar da nossa cidade. ❤️\n\nNeste momento tão especial, a prefeita Darlene Pereira deixa uma mensagem de carinho à nossa comunidade.\n\nFeliz Natal ❤️🎅🏻🎄✨️\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo apresenta a prefeita Darlene Pereira que, em meio a imagens da cidade e de atuações da Prefeitura durante o ano, deixa uma mensagem de Natal à comunidade rio-grandina, desejando paz, saúde, amor e união às famílias. Fim da descrição.",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSnZMYVBUdi1ZSVYtVUZWVFJZSF9tODFKZGJpc1k0SU1QYlo4LVJRLXNINnRWTWRHXzB2ck0xMHlWdVo5MUhhaXJVSlA5VW1lblRWRkYweVZKd09pV25CSS04Q083NWxXV0I0bldIQVdwbUJSYjFXTHZ3M1EzbXlrVTBYZllYNGd6VG5oVVFmRVJnb1dLY0RTRFl2V2tvbHlyZG9STDVEN3lxSWg2RVZPeW15LUIyRzM4aFpPbGVRTGFlMkdTdktYSTQxSWE4RHdHZ0dLRjhpWUNKRFBRMUtOVVRhbzlBMlYtVXdqLQ?oc=5",
-          "fonte": "Facebook",
-          "data": "24/12/2026 20:21",
-          "timestamp": 1798154472
-        },
-        {
           "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
           "fonte": "Facebook",
@@ -87,6 +80,13 @@
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
+        },
+        {
+          "titulo": "Rio Grande decreta situação de emergência após avanço das águas da Lagoa dos Patos",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWmZFenFBV2tDQzZCQWF2R2tFMFQxNTlJZ3RYdklQZXZ5aTFmMGc2T3ZUczV3MXgzUlBtajZLM0F1MENKXzNLZU5PVnRjV19JRXpjVXd2Y1k4dUgwcXFreHQ0cjY3TmZDWGZ0TWVHdUFxRDFKUVg2d3FReHR4RWJBLUZROHZpTktRQk40Ujk3TEt4N3NFeWU4Z2Qxc21uOWpVVk10SURHNEVrRzEtY0g3NEZjQy1qTlRSeHJkaEhRdnpzZEVRQWRDbmJGSTdTVkYtN2lRazhLWFVVWlhsX0llcjZjenRfckV1NjFXWWxFV21qXy1faTR0UC1ZbFllM280OXhBckx0WQ?oc=5",
+          "fonte": "GZH",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798609681,
+      "ultima_noticia_ts": 1798613760,
       "ultima_noticia_data": "30/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798609681
+          "timestamp": 1798613760
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798609681
+          "timestamp": 1798613760
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -215,11 +215,11 @@
           "timestamp": 1797973748
         },
         {
-          "titulo": "Semana dos Estomizados começa com anúncio de mutirão de exames",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUtfRUZiYngzMkJxbElGUFZvMEJ3WXR4eGh4UGE2OThXZGNtd0dfMUZ5Yk1JeHlmTkNJRjVRYUdzTU5ZVlBKSXR6TEF4MnFvVzY0TVNsXzJEWnY2OE9FRldUWlVqT3NfMW9fZHk5anhNSnRkc25sVmxLZlJ1dnJFcEY1S3NxVUJzVlkzTzJUTXBUSWJrSUxHakE4Zw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "25/11/2026 05:00",
-          "timestamp": 1795593600
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
         }
       ]
     },
@@ -507,77 +507,6 @@
       ]
     },
     {
-      "nome": "Laura Tais Machado Fagundes",
-      "nome_urna": "Laurinha",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1798251750,
-      "ultima_noticia_data": "25/12/2026",
-      "atividades": [
-        {
-          "titulo": "Dançando vaneira com a Laurinha #fyyy #vaneira #gaucho #futebol #bugio #danca",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzVhWEVpaUdIcEZlZE1oa1ZGTFlYQ2ZXWVdMUHRveFp4aTZtTTlqLUE4eDZQa29JM1BHMVBaUGZxNnhPckI5c0JRY2c1SFZhZGJmT1VNOTV1VExEUDA0SlZKOGw0c25zSjBOOFM4clgxMTRmYTN6VXdjc2gtMVdtdjJxbVVKVzhELVV6a1FkMlN3LUdqRjFQaHVQNHZ1RUVvY1RTd3FDNmRBS1VUakxfVl9RWVhVeDdpZFdUajl2X2FsR1NLMUxGcGtzUzNmUXBaRkk0T1BqaUM?oc=5",
-          "fonte": "Facebook",
-          "data": "25/12/2026 23:22",
-          "timestamp": 1798251750
-        },
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 05:00",
-          "timestamp": 1796371200
-        },
-        {
-          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
-          "fonte": "Gama Revista",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
-        }
-      ]
-    },
-    {
       "nome": "Flavio Veleda Maciel",
       "nome_urna": "Flavio Maciel",
       "partido": "PL",
@@ -694,13 +623,77 @@
           "fonte": "Instagram",
           "data": "22/12/2026 18:02",
           "timestamp": 1797973357
+        }
+      ]
+    },
+    {
+      "nome": "Nilton Mendes Machado",
+      "nome_urna": "Nilton Machado",
+      "partido": "REPUBLICANOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Junção",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "31/10/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1797973357,
+      "ultima_noticia_data": "22/12/2026",
+      "atividades": [
+        {
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
         },
         {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
+          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "29/10/2026 04:00",
+          "timestamp": 1793257200
+        },
+        {
+          "titulo": "ZÉ GUIMARÃES TÁ COM 🪗 ZÉ NUNES 13500!\n\nO Zé tá com o Zé. 😀 Lá da Colônia Z-3, em Pelotas, Zé Guimarães reconhece o trabalho de quem está presente e atua de verdade em defesa da pesca artesanal.\n\nMãos à Obra ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n500 Manuela senadora\n131 Pimenta senador\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #Pelotas",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbHNzTEl3UHBkR1pwUWljUnl5c29ldm9fOGJWVmFjX01zbzNSVlBBLWp6TkdVYXdxYjNScTg0Mjd2eUNPdGltd2pSY2tVWi1yc3RYd1RiaXZySEQxWm96RkM2TkZOaW5iT0pTUnc4Y1owU1pnOElkS2RRaW0zTHpKeWFUVHlkTGZpaXRGaHZ0UFZOQ1RVd1pmUG1EWkppcW1OS0dxSVA1RmU4RGdhT3JVejNFb3I4V09VRDZONHU0LXZ4WmNsQUtESEVOS0tjVVRvV1ZDTjBSbGNmX1hWQk9hMlNqQTBWbmhFYURqbTluVVVtaVRfSFM4YW44U1BrdEd5cDdZb0hpR3dyVV9DT01Id2tCN1FrNVJKQVBXdg?oc=5",
+          "fonte": "Facebook",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
+        },
+        {
+          "titulo": "Quem é Nilton Machado, candidato a deputado federal do RS pelo REPUBLICANOS",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcTc3WDZGMUhXbHFtOU0yWExKLW0xandkWWRaLVdKYWFmU2FyYk5MUU02ZVYza2Z6VVhQTUFjdU5aVWQ2ZjNFeWJuTjFNLUxxNGptOFNyc1lHMkItRFFXYjRFTEtVQ2ZCMEVQTkVpSHhJN1dqSk1Ibm9ZUklSSFhtZS1IbkpzUWdfbzFFRk5xWkZ0cVNLbzhITE5jZTEyQnRUNHVrbS1CUVR5VnlkSTlYWk5fU212MEo5Rm9nNmxrd0dEWUllUXFlSWFGT3I0MkYxYnAwb2I3VnRFLTlxV3ZVR0swUnJtcUFjUndfX3V6ZTVpUVJGaXk1ZjZJdEZpVVdzc21CdWJYeGFGUGlLRmVPNlcwdmM?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
         }
       ]
     },
@@ -905,6 +898,70 @@
       ]
     },
     {
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Profilurb",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796457600,
+      "ultima_noticia_data": "05/12/2026",
+      "atividades": [
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 05:00",
+          "timestamp": 1796457600
+        },
+        {
+          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
+          "fonte": "GZH",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
+        },
+        {
+          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
+          "fonte": "Gama Revista",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
+        },
+        {
+          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
+          "fonte": "BBC",
+          "data": "18/08/2026 04:00",
+          "timestamp": 1787036400
+        }
+      ]
+    },
+    {
       "nome": "Fábio de Oliveira Domingues",
       "nome_urna": "Fabinho",
       "partido": "PSD",
@@ -1038,11 +1095,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
+          "titulo": "Parobé - Nesta tarde de quarta-feira (3), foi realizada a solenidade que oficializa, para toda a comunidade de Parobé, a Operação Papai Noel, da Brigada Militar. A cerimônia contou com a presença do capitão Rodolfo Petrus, comandante da BM, do prefeito",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUnNPYVVtWG5qRUI2cXg1MzhfYVk0Ymw5dW1rY0Ywb1prc3lQazF0Rm5TNUFkbnlSb2JGU2M3WVoxVnY5TzIycC1rdnhhT09iQ1hCb1ZB?oc=5",
           "fonte": "Instagram",
-          "data": "18/04/2026 04:00",
-          "timestamp": 1776495600
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
         }
       ]
     },
@@ -1114,77 +1171,6 @@
           "fonte": "força do vale",
           "data": "19/08/2026 04:00",
           "timestamp": 1787122800
-        }
-      ]
-    },
-    {
-      "nome": "Nilton Mendes Machado",
-      "nome_urna": "Nilton Machado",
-      "partido": "REPUBLICANOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Junção",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "31/10/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1794556800,
-      "ultima_noticia_data": "13/11/2026",
-      "atividades": [
-        {
-          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "29/10/2026 04:00",
-          "timestamp": 1793257200
-        },
-        {
-          "titulo": "ZÉ GUIMARÃES TÁ COM 🪗 ZÉ NUNES 13500!\n\nO Zé tá com o Zé. 😀 Lá da Colônia Z-3, em Pelotas, Zé Guimarães reconhece o trabalho de quem está presente e atua de verdade em defesa da pesca artesanal.\n\nMãos à Obra ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n500 Manuela senadora\n131 Pimenta senador\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #Pelotas",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbHNzTEl3UHBkR1pwUWljUnl5c29ldm9fOGJWVmFjX01zbzNSVlBBLWp6TkdVYXdxYjNScTg0Mjd2eUNPdGltd2pSY2tVWi1yc3RYd1RiaXZySEQxWm96RkM2TkZOaW5iT0pTUnc4Y1owU1pnOElkS2RRaW0zTHpKeWFUVHlkTGZpaXRGaHZ0UFZOQ1RVd1pmUG1EWkppcW1OS0dxSVA1RmU4RGdhT3JVejNFb3I4V09VRDZONHU0LXZ4WmNsQUtESEVOS0tjVVRvV1ZDTjBSbGNmX1hWQk9hMlNqQTBWbmhFYURqbTluVVVtaVRfSFM4YW44U1BrdEd5cDdZb0hpR3dyVV9DT01Id2tCN1FrNVJKQVBXdg?oc=5",
-          "fonte": "Facebook",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
-        },
-        {
-          "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Ynk2MWdGR1o0M2VTal8tU1NiaGhtal9MOEhfVTA5dnlyM21INEYycEhBZkZjdWdNeklqNFlhQXRkYXJPTjRoNlpLc2hxQjlIdWc?oc=5",
-          "fonte": "Instagram",
-          "data": "12/09/2026 04:00",
-          "timestamp": 1789196400
-        },
-        {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 12:54",
-          "timestamp": 1786895664
         }
       ]
     },
@@ -1556,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798609681,
+      "timestamp": 1798613760,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1564,7 +1550,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798609681,
+      "timestamp": 1798613760,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1616,22 +1602,6 @@
       "politico": "Darlene Pereira"
     },
     {
-      "titulo": "Dançando vaneira com a Laurinha #fyyy #vaneira #gaucho #futebol #bugio #danca",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzVhWEVpaUdIcEZlZE1oa1ZGTFlYQ2ZXWVdMUHRveFp4aTZtTTlqLUE4eDZQa29JM1BHMVBaUGZxNnhPckI5c0JRY2c1SFZhZGJmT1VNOTV1VExEUDA0SlZKOGw0c25zSjBOOFM4clgxMTRmYTN6VXdjc2gtMVdtdjJxbVVKVzhELVV6a1FkMlN3LUdqRjFQaHVQNHZ1RUVvY1RTd3FDNmRBS1VUakxfVl9RWVhVeDdpZFdUajl2X2FsR1NLMUxGcGtzUzNmUXBaRkk0T1BqaUM?oc=5",
-      "fonte": "Facebook",
-      "data": "25/12/2026 23:22",
-      "timestamp": 1798251750,
-      "politico": "Laurinha"
-    },
-    {
-      "titulo": "🎄✨ Feliz Natal, Rio Grande!\n\nA Prefeitura deseja a todas as famílias rio-grandinas, aos servidores e servidoras municipais, um Natal de paz, amor, saúde e união. Que a noite de hoje seja de encontros, abraços e esperança, e que a solidariedade esteja presente em cada lar da nossa cidade. ❤️\n\nNeste momento tão especial, a prefeita Darlene Pereira deixa uma mensagem de carinho à nossa comunidade.\n\nFeliz Natal ❤️🎅🏻🎄✨️\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição da imagem: O vídeo apresenta a prefeita Darlene Pereira que, em meio a imagens da cidade e de atuações da Prefeitura durante o ano, deixa uma mensagem de Natal à comunidade rio-grandina, desejando paz, saúde, amor e união às famílias. Fim da descrição.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSnZMYVBUdi1ZSVYtVUZWVFJZSF9tODFKZGJpc1k0SU1QYlo4LVJRLXNINnRWTWRHXzB2ck0xMHlWdVo5MUhhaXJVSlA5VW1lblRWRkYweVZKd09pV25CSS04Q083NWxXV0I0bldIQVdwbUJSYjFXTHZ3M1EzbXlrVTBYZllYNGd6VG5oVVFmRVJnb1dLY0RTRFl2V2tvbHlyZG9STDVEN3lxSWg2RVZPeW15LUIyRzM4aFpPbGVRTGFlMkdTdktYSTQxSWE4RHdHZ0dLRjhpWUNKRFBRMUtOVVRhbzlBMlYtVXdqLQ?oc=5",
-      "fonte": "Facebook",
-      "data": "24/12/2026 20:21",
-      "timestamp": 1798154472,
-      "politico": "Darlene Pereira"
-    },
-    {
       "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
       "fonte": "GZH",
@@ -1646,6 +1616,22 @@
       "data": "22/12/2026 18:09",
       "timestamp": 1797973748,
       "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+      "fonte": "Instagram",
+      "data": "22/12/2026 18:02",
+      "timestamp": 1797973357,
+      "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "Denise Marques (PT) foi eleita presidente da Câmara de Vereadores de Rio Grande para 2027, em votação realizada nesta terça-feira (22). Com 13 votos, a vereadora venceu Flávio Maciel (PL) e destacou propostas de acolhimento, transparência e participa",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZ0plUjNuaWZBQjF2eE1zNE41dzdXSXljLXJfQ3A0dmt2YndIeVo2TjUwUmVxclZNZTdmamZQME5DSlI4YllmODBUNW5RZlVVZ3c?oc=5",
+      "fonte": "Instagram",
+      "data": "22/12/2026 17:40",
+      "timestamp": 1797972036,
+      "politico": "Flavio Maciel"
     }
   ],
   "mural_bairros": [
