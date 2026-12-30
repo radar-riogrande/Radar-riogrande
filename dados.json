@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "30/12/2026 às 00:47",
+  "atualizado_em": "30/12/2026 às 01:50",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798602467,
+    "timestamp": 1798606233,
     "data_hora": "30/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -68,13 +68,6 @@
           "timestamp": 1798154472
         },
         {
-          "titulo": "Governo do Estado anuncia licitação de R$ 144,7 milhões para recuperação do Distrito Industrial do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc1JNYVZ1RkxnaFZyWFhNN0d2RjU3UnFjYVJRTE5MSURKbVUxWlhtTk5LYkpoWngyRU96ckRrNk94U1ViSm5QNDRuSXgzYjF4ZjZJYWRnc0xfYmFJNlBzOHFyb1lPdHhhVmFvMEZuVUVmSkNkZzhTWUxheUc1eTB4REMtLUtYb2dycWs3eWVKdF9TTVg1WHluMzZXUDl5MldackE0T2xkNFZEVWZzTkFSVGlkZGp3bFZnVWtMczh3LVBpMWdQazVnMW1TNFlMOTJsQk90eEs3aw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "22/12/2026 16:51",
-          "timestamp": 1797969064
-        },
-        {
           "titulo": "Grupo Oceano. . O Giro Oceano desta segunda-feira recebeu a prefeita de Rio Grande, Darlene Pereira, para uma conversa sobre a avaliação da gestão municipal em 2026, as principais ações realizadas ao longo do ano e as perspectivas para 2027. \n\nConfira a reportagem completa em nosso portal de notícias clicando no link da bio.\n\n#noticias #portaldenoticias #oceanopelotas #pelotas #zonasul",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkE2Qjl0LVpkRzZsNF92OVpWTEpzeDFyVFN1Z2lLWEg0bUt2MnRTLWFCbWl6N0EwaEp5OW51QlN6OS1YRGYwWUViNXpfR010U1c5QTBvNThIa25sTzRlSGxKUWdrVnJQY1hBLWtHbGFTUmlJQzhDak0xMmlsTGFhNXNDX3pDS2dTS3RON0loa1FaalRrSzUzLWstaDFuZFBLLXNNVl9YN3lERXc4Z0xTNDhEbVlkZ2syNVVabnVxTlZscW03Rk14RDJjSnY5Y3d1bU9TQ3BKd21iREJ6cXFV?oc=5",
           "fonte": "Facebook",
@@ -87,6 +80,13 @@
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "22/10/2026 04:00",
           "timestamp": 1792652400
+        },
+        {
+          "titulo": "Prefeita sanciona leis que autorizam mais de R$ 167 milhões em investimentos no Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb3d2em84YTdxaFdES1pXTjM2bFpiLVhTR2VSLVd5cU0weXpYQ2tVNWtBZVNvd1pQU0hRM004WHc1U05SQmJjVkhYbm1oWTZ2MkM4dnlkMXBTRm9IY1J0QWpGZGlHWk9FUEx0cmV4QzNWRjJFbzZYbS1SZ2EzOFJRZkhRZ1BYbmZ1ZFNqVF9BWjZ4bHF2a24yYWlSd3BRSWhjdE9FSjNFMHk5TjJtRVpKNTU5bEVOMkdEWUd4RkdpWmVydGNBYUFoM2tkaGtJZVV6QTZrbGdCRjlkMms4eWo4eVZvaWIzS1djZ0k1Nw?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798602467,
+      "ultima_noticia_ts": 1798606233,
       "ultima_noticia_data": "30/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798602467
+          "timestamp": 1798606233
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798602467
+          "timestamp": 1798606233
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -215,11 +215,11 @@
           "timestamp": 1797973748
         },
         {
-          "titulo": "Semana dos Estomizados começa com anúncio de mutirão de exames",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUtfRUZiYngzMkJxbElGUFZvMEJ3WXR4eGh4UGE2OThXZGNtd0dfMUZ5Yk1JeHlmTkNJRjVRYUdzTU5ZVlBKSXR6TEF4MnFvVzY0TVNsXzJEWnY2OE9FRldUWlVqT3NfMW9fZHk5anhNSnRkc25sVmxLZlJ1dnJFcEY1S3NxVUJzVlkzTzJUTXBUSWJrSUxHakE4Zw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "25/11/2026 05:00",
-          "timestamp": 1795593600
+          "titulo": "Parabéns, @vereadora.profadenise! Primeira mulher do PT eleita presidenta da Câmara de Vereadores da cidade do Rio Grande! Tenho orgulho de ter estado contigo desde os teu primeiros passos professora, gestora, líder sindical, Vereadora com 4 mand",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41eXZHanNSamo4OFoycmtscE1OX1I1ZXBSakFrSlE3YjgzNllCY2N3QjVCSXFqV3JkSFlVSWVpeVVNdXg0eFRHRVBtSS01V21NRFE?oc=5",
+          "fonte": "Instagram",
+          "data": "22/12/2026 18:02",
+          "timestamp": 1797973357
         }
       ]
     },
@@ -254,15 +254,15 @@
       "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798567203,
+      "ultima_noticia_ts": 1798567208,
       "ultima_noticia_data": "29/12/2026",
       "atividades": [
         {
-          "titulo": "Emenda paga para a saúde de Rio Grande! \nOs R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. \n\nO recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a saúde da população local! \n\n#MãosÀObra",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORVV4NmQ4aE5WQ28tcjFnMmlVdUt1WTM0cVRsT3NFaHdrclNRbERta3h1c3Jmemw3SnVueVJjcVNCelFGVmtCVWY2aDJXMUN5Q0FadG9WdUdoeWdYT3RsUG8yNkl3cTBwZ0xKakM5T3BHMlJDcGFkX0xsZThaTGpKT1BiSDM5dlktRUFiOWo4TE5sNEUzQTVOQjZuRkE4cHNqUnhfTGd3RG1GOFFUSVNBRWphS1F0YWpFN0lkSFAyVUw0THZnbWVibi1adWE4b3F2ZUhIeE5IZUZPVWVLUXF2RUFEWXQ5eWp5dlpnV0VBWk9TQQ?oc=5",
-          "fonte": "Facebook",
+          "titulo": "Emenda paga para a saúde de Rio Grande! Os R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. O recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a sa",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MUlQzU3Z6U2hYc0NHYlpIWUUyalN2Y3BLdUFjTURQZjlhM25qcG11Nkx2SDN6TTNqN244YUkzOGRtWGdDY0VvNzJYRmZZWEk4b3c?oc=5",
+          "fonte": "Instagram",
           "data": "29/12/2026 15:00",
-          "timestamp": 1798567203
+          "timestamp": 1798567208
         },
         {
           "titulo": "Rio Grande será cidade-piloto de acordo inédito no Brasil entre Prefeitura e Fiocruz para fortalecer a saúde das mulheres pescadoras",
@@ -286,11 +286,11 @@
           "timestamp": 1790060400
         },
         {
-          "titulo": "Corsan entrega obra histórica e leva água tratada ao Corredor do Mel, em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa3g1VGMxSUV1X3FlWEdOOVZ4WWgzdEhGYVBpb2hPQ0thSDRyUEFaeHBNNXp1WXUxS1ZselQ4MHJyRkxMcVZESXNQSkJqVG5adm8tY0ZvNTVXR1ptSHlHZXJEQy1xTlFidXV0bkVQZVp2NzFRVzc5ZmJRdk1wb2cyb1Zsc3hSeU44c1UzWEU5OTBVTEZwUEZJNzY5amstb0xFR0xfYWkzajZMdzNTX1E?oc=5",
-          "fonte": "CORSAN",
-          "data": "15/06/2026 04:00",
-          "timestamp": 1781506800
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
         }
       ]
     },
@@ -491,89 +491,18 @@
           "timestamp": 1797973748
         },
         {
-          "titulo": "Eleições 2026: Ficha de Juquinha (PSB)",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRC05VFc0Tkt0a09qY3NNZU5hdS1YU3pITmJzWE1kYzMwRHlFNmYyWVVlNWN0Q0h3bG1ERzBYR1o1Y0UtQmFvb21FV01jT2FHZWY0TWw1bTJBX0UtQmdyY1Vub3N0VUJLYTNpby1rLXE5RE9zYWxnekRhdVc5R2xwQWFKMlB5WjV6ZDVxREdYeFB3djVRYUhkeUR2QUdlZlN4M2FlVXJyNGY0NkYw?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
-        },
-        {
           "titulo": "Quem é Juquinha, candidato a deputado federal do RS pelo PSB",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdWJxaERhdlBJQ0ozU0xZblRYRzA1UjBoRUNSRF9sOVY3WVJmSlJ4YUxud1BLMXhwMEVYRTh5XzYtdDFnYmdHODhKZVlzRjEtNF9heWlsekVTVVZjSUg5bzdEY2xqUEdxS0hIYU53NkJBVlFBU3pwYTdkVjdYczU1Y2JVSUpFTFBuME5yOThlMTBFRHVOSW15Mjd1QzNhWFhiZ3hDcDNvaWQwX0xpQ2ZZSmw4Nno0SzAwVlVyRTdxMURocjB0U3lmSlBUUHBjazgtTGhBNUtDY09XZU1wQ3JFcTFkdFZ5eUNuNXdOdDFtNWlZQlgyMm5iUEFYY2FpaHJG?oc=5",
           "fonte": "força do vale",
           "data": "19/08/2026 04:00",
           "timestamp": 1787122800
-        }
-      ]
-    },
-    {
-      "nome": "Luciano da Silva Figueiredo",
-      "nome_urna": "Luka",
-      "partido": "PSDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 439.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Cassino",
-        "Querência",
-        "Bolaxa"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1798412822,
-      "ultima_noticia_data": "27/12/2026",
-      "atividades": [
+        },
         {
-          "titulo": "O Alto Oeste Divulgações conversou com o cantor Luka Bass nos bastidores da FECAN 2026, em Água Nova, no Rio Grande do Norte, na noite de encerramento da festa, neste sábado (26). Ele foi uma das atrações que fecharam as comemorações dos 63 a",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVTXJaeGNqdjh0THBPLVFId3RfNl9wZWFXV2ZBWjRPTG4tLTE3NmpKbkRtTThRalc5eWZxLVhtRmhFTDJ4RXZvQnpPVlVVS0RJZk9HUzJn?oc=5",
+          "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NDItUFZGY1psNTZZRlhyMlNFUkRpQndvRDhfS0R5b0RFNGNGc3d5S2k3dld1cEEtUmFCQS1RaXo4MWgtQ0RzWWN0NTQ0cG9xXzlpWXFn?oc=5",
           "fonte": "Instagram",
-          "data": "27/12/2026 20:07",
-          "timestamp": 1798412822
-        },
-        {
-          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
-          "fonte": "Instagram",
-          "data": "24/11/2026 05:00",
-          "timestamp": 1795507200
-        },
-        {
-          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/11/2026 05:00",
-          "timestamp": 1793692800
-        },
-        {
-          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
-          "fonte": "JOTA Info",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
+          "data": "16/08/2026 04:00",
+          "timestamp": 1786863600
         }
       ]
     },
@@ -838,11 +767,11 @@
           "timestamp": 1790665200
         },
         {
-          "titulo": "candidato nilton machado | eleiçoes 2026",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFBtT3hrczN2bm03a0p5ekVxaWt4R2NOdGotREJuY0NrRHlRandxQUNzVUNJV3RDRmJXYUZKaHhhOTYtMHNha1JEUzJHZ2h6WThJQjV6WWJyV2ZkVGVDaFJWLS04VEJWeGhlTW5HMUlvN2dQZ3FKcUpXalM3TGFVc1Z1THdDVzVRNVBWaTduRFQzc1E2a0FGVHBTaFB5SXB4Qmc?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 12:54",
-          "timestamp": 1786895664
+          "titulo": "Quem é Nilton Machado, candidato a deputado federal do RS pelo REPUBLICANOS",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcTc3WDZGMUhXbHFtOU0yWExKLW0xandkWWRaLVdKYWFmU2FyYk5MUU02ZVYza2Z6VVhQTUFjdU5aVWQ2ZjNFeWJuTjFNLUxxNGptOFNyc1lHMkItRFFXYjRFTEtVQ2ZCMEVQTkVpSHhJN1dqSk1Ibm9ZUklSSFhtZS1IbkpzUWdfbzFFRk5xWkZ0cVNLbzhITE5jZTEyQnRUNHVrbS1CUVR5VnlkSTlYWk5fU212MEo5Rm9nNmxrd0dEWUllUXFlSWFGT3I0MkYxYnAwb2I3VnRFLTlxV3ZVR0swUnJtcUFjUndfX3V6ZTVpUVJGaXk1ZjZJdEZpVVdzc21CdWJYeGFGUGlLRmVPNlcwdmM?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
         }
       ]
     },
@@ -946,11 +875,11 @@
           "timestamp": 1797971460
         },
         {
-          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "titulo": "Em sessão tumultuada, Câmara aprova empréstimo de 167,9 milhões",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbVJPZ2Z2VEt2M2xER3VQQlgzNVcwUlJkSk1JTkhNaUExWENXX09KUWdhMWZYNlh1aHJpM1k1UUhKcHo3dHRnSjJMMUR6aDNRcGZiMnlwdlZYaUxTNjdtVzRGaEtFNVFjX3BxUGo1RkJQbW9idWIxMlpyeXhFLWVjakxDb1Vzc01aODB3VW1OeXVwdUQzMDE3dGp4eXAwRlBNTEdQUnE0WVNsaFQ1dHZmTUF2VmVXQVNTQ0tQMmZRZEQ1b3djZW9GQzV4SFpZMWZrRnBkbWl1OHpZUnp5bHc?oc=5",
           "fonte": "O Litorâneo",
-          "data": "20/10/2026 04:00",
-          "timestamp": 1792479600
+          "data": "21/10/2026 04:00",
+          "timestamp": 1792566000
         },
         {
           "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
@@ -1118,17 +1047,17 @@
       ]
     },
     {
-      "nome": "Salomão Moraes",
-      "nome_urna": "Salomão Moraes",
-      "partido": "PODEMOS",
+      "nome": "Luciano da Silva Figueiredo",
+      "nome_urna": "Luka",
+      "partido": "PSDB",
       "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
+      "bens_declarados": "R$ 439.000,00",
       "telefone_gabinete": "(53) 3233-8500",
       "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
       "bairros_atuacao": [
         "Cassino",
-        "Centro",
-        "Cidade Nova"
+        "Querência",
+        "Bolaxa"
       ],
       "presenca": {
         "presentes": "A conferir",
@@ -1145,18 +1074,32 @@
         "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
       },
       "assessores": [],
-      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
+      "foto": "",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1795620897,
-      "ultima_noticia_data": "25/11/2026",
+      "ultima_noticia_ts": 1795507200,
+      "ultima_noticia_data": "24/11/2026",
       "atividades": [
         {
-          "titulo": "🚔🎅 BRIGADA MILITAR LANÇA A OPERAÇÃO PAPAI NOEL 2026 EM RIO GRANDE\n\nA Brigada Militar, por meio do 6º Batalhão de Polícia Militar (6º BPM), realizou nesta quarta-feira (25/11), em Rio Grande, o lançamento da Operação Papai Noel 2026, que busca reforçar a segurança durante o período de compras de final de ano.\n\nO ato contou com a presença do Major PM Ederson dos Santos Garcia, respondendo pelo Comando do 6º BPM; do vice-prefeito de Rio Grande, Paulo Renato Mattos Gomes; do vereador Salomão Moraes, representando a Câmara Municipal; e de Flávio Bastos, diretor de Relações Institucionais da CDL Rio Grande.\n\n🚨 REFORÇO NO POLICIAMENTO\n\nA operação tem como objetivo ampliar a presença policial nas ruas, intensificando o policiamento ostensivo em áreas comerciais, centros de compras e locais com grande circulação de pessoas.\n\nAs ações terão atenção especial à prevenção e à repressão de delitos patrimoniais, considerando o aumento da movimentação de pessoas e financeira que antecede as festividad",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeFJKNVU3eVlWZFlleVBXdWNvRklDRUVjMS1FVkFpRTFDWGlvZ3ctMEc4WnE0SGZSRmNXX1BSM0RSMTFxWC1sM2F4SGRHNHZZLUl4cjhIeHdjS3NQS1U0ZlQwTUNSdGR5RnpJMllXeGNtQ0ZJS3I0MVZZa0FsUVFyRG9IVENaM0pJM0gyTE1ncTByZXJfTlJrQkRMbTFGTzFpMU0yOGhlNGcwcjg4YUpBZ2tKUEJrZ0dDV1NnVEk4MldXYVhUaC1tMThOY3RNTUNrekxNRmpPRFFTeHZyTnREZ19jbmRsR0JTWmRTNTlIWjJrcFhNQm40RA?oc=5",
-          "fonte": "Facebook",
-          "data": "25/11/2026 12:34",
-          "timestamp": 1795620897
+          "titulo": "Agradecemos ao legislativo de Rio Grande, em especial ao vereador Luka, o reconhecimento pelo esforço dedicado em realizar esse evento na maior praia do mundo. Não é uma missão fácil viabilizar essa travessia e todo apoio é de grande importância par",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wV2puS3Btems2TE4tamNSQVZCMEd5MjhubHZmRnBnSURSMWx4MTNOWWl1V245LUJEQm8ydzZLOXZ6TjFjMVY0SElnNm40THdkWVJrelpR?oc=5",
+          "fonte": "Instagram",
+          "data": "24/11/2026 05:00",
+          "timestamp": 1795507200
+        },
+        {
+          "titulo": "Luciano Figueiredo - Luka Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV2dsQnc1cEk3NUpfdUgzUmhFZE9nLVEzSTdYOU8yWF9tWnNVUlQxNElhU0hQeXFkelI3NFlIajZFU2lSZWs3UXJGQkFRN0ZOLTVWcDhTVlY1dWpsWHJaWDc2cjJqWXZYa1RIX2k1Nm1LdmdybTFOWEROSjdTVmFIOEVaMVhnZ1c5VzRRd29JOUJaUTQxbWkxREF1YXNaZm1iUTZqcFlFLVhkUQ?oc=5",
+          "fonte": "G1",
+          "data": "13/11/2026 05:00",
+          "timestamp": 1794556800
+        },
+        {
+          "titulo": "Eleições 2026: Ficha de Luciano Figueiredo - Luka (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPclk0dWZueV9RSVhvX0V3amlTYUJ3b19QZnNWY2s1TkEyN3dRdGJ2MkZPSm9RMTlrMWxvMVVmQkdnZVJjR0E4ekpLbGd1Y1diamZnQW55T0JGZmYwOWh4TWRmazE4MGFjblZrRzF6VC1sNUVYU3phRVc0TDFLeDU0Rm1BVENRd1lYcExxSk00bXpRQ2N2QzFBblF3aDYxb0pfWU0zR01zc3dURkNNejAyYXZLN3kyY1ptNUVMTjFhLUJ1Zw?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/11/2026 05:00",
+          "timestamp": 1793692800
         },
         {
           "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
@@ -1166,25 +1109,11 @@
           "timestamp": 1791097200
         },
         {
-          "titulo": "Quem é Salomão Noraes, candidato a deputado estadual do RS pelo PODE",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPazhTM1pySldtU05NMFg1UW14RGZVcG5ncnBVbU4xTHdBQlpYbE5rd3RCQkUtSHBqT25hRTBjalF6c3FSUXdCZl9pcTgxTU5zNk5iblo4THdCWHZMZUlvUHUyU3AwS0JaV0ZHbURVYTNtb24wbzdXTE5YcDJWZWhOenl1d0VZNk5TdFZuYVc5clMwTG1TYUZfanpzUW9qMnFUaVhWbkQ3UUsyN1BZLXJueHB1aVJKaDRlNm5BVjdjMW5qeTBudmZTTjBITE1aUzdMTXlxaERPLXFma0s4WXRHQ2w4NjZYVEI4LTI5Nzc4dHRLS1BLNnlwMHBnOHl3UXBYck80My1ZZm9RVjYyZ0E?oc=5",
+          "titulo": "Quem é Luciano Figueiredo – Luka, candidato a deputado estadual do RS pelo PSDB",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQMEEyVXlPT2hkUTBicjVtNFJsZmhiMGJrZ3Rkc0FNd1J3c3NMbTVBWTktVXdKXzFuU0hKdmJxQmx3dWc1dk1fTE8tOXgyQ05GX3JEZ21fZTZ0SERoRE9QT21Gb3VXVHV3RXFCTkplalB2TmtUc0h1ODJWczJMWHVRamVYcDZaZVExRlpfT3RBcmJFTk1JSk9wVUFOYUhEMThGcFZkdDYxcjhGODBfc3VUZE9XcTVCXzc1UEZMTzNVdFc3SjQ1U3pNNHZsd0tDTkdtYWVuSy1OVWhZUHlBRzBtMU5tcnFFOFU2VkFxcWpLa0ZyeWx5VGxidnBGbHdCaFNDV3VGWFNDM3R4NVhoSHhWTkhWaDhVRHRyb1E?oc=5",
           "fonte": "força do vale",
           "data": "19/08/2026 04:00",
           "timestamp": 1787122800
-        },
-        {
-          "titulo": "Salomão Moraes — dep. estadual RS 2026",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "04/08/2026 04:00",
-          "timestamp": 1785826800
-        },
-        {
-          "titulo": "43 se inscreveram. 33 tiveram coragem de iniciar. Apenas 16 suportaram o processo e cruzaram a linha final. Entre eles, dois Raios pertencem à nossa abençoada Guarda Municipal de Fazenda Rio Grande. Hoje não celebramos apenas uma formatura. Cel",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IV1Z5RFJlTHJDakVWZF9FMnA2d0h2Vlc5SUktQ3BBalBjMzZnNVFMSHJKa1BFMkJsMFhiTy1paDljUE1qV0laSnBWZGhCNGd3M1ZSX0pn?oc=5",
-          "fonte": "Instagram",
-          "data": "18/04/2026 04:00",
-          "timestamp": 1776495600
         }
       ]
     },
@@ -1236,25 +1165,82 @@
           "timestamp": 1790289948
         },
         {
-          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
-          "fonte": "Facebook",
-          "data": "23/09/2026 04:00",
-          "timestamp": 1790146800
-        },
-        {
-          "titulo": "Julio Lamim faz parte do time União Brasil para construir um Rio Grande do Sul ainda melhor. Vamos juntos!",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbWhYUEdIbV94MUFCamxNMjBSV1JRa2lYT1hhOTFENXhHcy1hVVdFRlJmckNZSDZfNEcweWtHNUlhYzg4QTg0Y1REUE5haUZnMUstSUh3?oc=5",
-          "fonte": "Instagram",
-          "data": "28/08/2026 04:00",
-          "timestamp": 1787900400
-        },
-        {
           "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
           "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
           "fonte": "GZH",
           "data": "16/08/2026 10:44",
           "timestamp": 1786887895
+        },
+        {
+          "titulo": "Julio Cesar Lamim Martins de Oliveira — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wNTJGd0NqRlhvNk9OZWNrbHVTMVFmVVpJaFluRWZVZHI3ek1QeHdUajlQWUpQZ0pZZC0wV0NvSG1XODdUMEQzNkI5TXFLTzlaVUhBQXh5ZXEwU2FnZEhUbGxPT3VITWEzeGNSQVdodFpjQQ?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "05/08/2026 04:00",
+          "timestamp": 1785913200
+        }
+      ]
+    },
+    {
+      "nome": "Salomão Moraes",
+      "nome_urna": "Salomão Moraes",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Cassino",
+        "Centro",
+        "Cidade Nova"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://jornalforcadovale.com.br/wp-content/uploads/2026/08/atti-1787143896871.jpg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1791097200,
+      "ultima_noticia_data": "04/10/2026",
+      "atividades": [
+        {
+          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
+          "fonte": "JOTA Info",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
+        },
+        {
+          "titulo": "Quem é Salomão Noraes, candidato a deputado estadual do RS pelo PODE",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPazhTM1pySldtU05NMFg1UW14RGZVcG5ncnBVbU4xTHdBQlpYbE5rd3RCQkUtSHBqT25hRTBjalF6c3FSUXdCZl9pcTgxTU5zNk5iblo4THdCWHZMZUlvUHUyU3AwS0JaV0ZHbURVYTNtb24wbzdXTE5YcDJWZWhOenl1d0VZNk5TdFZuYVc5clMwTG1TYUZfanpzUW9qMnFUaVhWbkQ3UUsyN1BZLXJueHB1aVJKaDRlNm5BVjdjMW5qeTBudmZTTjBITE1aUzdMTXlxaERPLXFma0s4WXRHQ2w4NjZYVEI4LTI5Nzc4dHRLS1BLNnlwMHBnOHl3UXBYck80My1ZZm9RVjYyZ0E?oc=5",
+          "fonte": "força do vale",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
+        },
+        {
+          "titulo": "Salomão Moraes — dep. estadual RS 2026",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzbnBQSnNlczhJSjJBTERqUExRdFJ5Zm4yd214WXRWZjd2Xzh3Rmx1NlVzTVZ1VHNQYzJ4UE05ZHFlaUROZ3VqcERYczI3cVc5MndV?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "04/08/2026 04:00",
+          "timestamp": 1785826800
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
         }
       ]
     },
@@ -1312,77 +1298,6 @@
           "fonte": "A Hora do Sul",
           "data": "02/12/2025 05:00",
           "timestamp": 1764662400
-        }
-      ]
-    },
-    {
-      "nome": "Rovam Simões Gonçalves de Castro",
-      "nome_urna": "Rovam Castro",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Trevo",
-        "Vila Maria"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/07/2025"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1787295600,
-      "ultima_noticia_data": "21/08/2026",
-      "atividades": [
-        {
-          "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
-          "fonte": "Instagram",
-          "data": "21/08/2026 04:00",
-          "timestamp": 1787295600
-        },
-        {
-          "titulo": "Câmara de Vereadores lança livros de duas servidoras da FURG - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0VtaVFyb2FIVWhKQTFJSi1yd3dteVR6MUNOQWRsam9DOFpfdTNnWFBRZGFBbjRldUxoODlua3RvYlFmMm4xaGg5WjQxRjJBeXNMRnJpeng5NjA3RnFxZ2wzRDlMdmx2Q0xNUjhfWXczMVRGXy1oMktFSWVLTkJaUUtBUGd6S3NteWZCaUlORm0zUVFQQ2JRSkFlX1V2NUpybTVwaUVZVlBGZw?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "08/12/2025 05:00",
-          "timestamp": 1765180800
-        },
-        {
-          "titulo": "Sexta feira é dia de Resumo Semanal ✅ Nossa semana começou com uma Sessão pra lá de Especial. A inauguração da galeria de acesso à câmara municipal com nome da Maria de Lourdes Lose, uma mulher inspiradora 💜 👉🏻 Ao longo da semana além d",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sRlVuTXRSUU5FS1ZvcTI3c3NXQm5DYzlNb0IwcWVWX2lwTWsyOU4xTWdwUjRpR2NLa3pUc2VVR3lsOXh6Ql9qY0RKRUgzWVJ5RGVzQ1dB?oc=5",
-          "fonte": "Instagram",
-          "data": "11/07/2025 04:00",
-          "timestamp": 1752217200
-        },
-        {
-          "titulo": "Vereador protocola projeto que visa instituir o mês Maio Fruta-Cor na cidade do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ0w5YXJBRlY0d2ZLaGFIMXVhbTNPWmdTSXlUMWgzMTlHRzZheWpOajNZcTE5Xzc1dEFXdmhNQjdnbXc1WUg4MVA3S0E2UmZRcEJFdHU4R0k3bW1kTjlvZ2F3T05PbFJ3OC1LVjZ3RElBV19nT0FjWjNZRjVPSmRVN1BQZEVaUm1OdzdDWkN3UkdTWjlqTFltS0NoWnFQMC1yeXBsLV82RWpORTBmem5aMkpCdVJGWDBPbl9Yc0tSR01kSzNlWV9GNUxfbk5zZkExZG9DMXl5WFRnWU5oX3ZKZ2wybFJMV1FNMlZPcmEzMTVJNmc?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "01/04/2025 04:00",
-          "timestamp": 1743490800
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -1489,13 +1404,6 @@
           "fonte": "Instagram",
           "data": "24/03/2026 04:00",
           "timestamp": 1774335600
-        },
-        {
-          "titulo": "BEAT! chega grande e promete movimentar o mercado de música & eventos do RN",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXNpLW5sM0pjSXl0eU1EOVJGaFFpRHdSdjc2UVZWYndDbjdjNnUwTkVUTDlTVkltLWJiOVlLZW1GX0JFSVV5Vy1fWFl3NWJzZnJQaktEcmdDM0kxbnVuYk1VcVBHZVBZd2hEODBGVDBRRk9oekNiTXpPNnlqNlhhY1pmYkJXLXE4N2lhbnFKNzR0SDRxV3BrR0FNeHlmazBVRWVRcDMyN043QVNMdVlKcUhwY2dfQkFIckhxMHllSl9zUQ?oc=5",
-          "fonte": "Tribuna do Norte",
-          "data": "03/12/2025 05:00",
-          "timestamp": 1764748800
         }
       ]
     },
@@ -1548,6 +1456,56 @@
           "timestamp": 1764662400
         }
       ]
+    },
+    {
+      "nome": "Rovam Simões Gonçalves de Castro",
+      "nome_urna": "Rovam Castro",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Trevo",
+        "Vila Maria"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/07/2025"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1765180800,
+      "ultima_noticia_data": "08/12/2025",
+      "atividades": [
+        {
+          "titulo": "Câmara de Vereadores lança livros de duas servidoras da FURG - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0VtaVFyb2FIVWhKQTFJSi1yd3dteVR6MUNOQWRsam9DOFpfdTNnWFBRZGFBbjRldUxoODlua3RvYlFmMm4xaGg5WjQxRjJBeXNMRnJpeng5NjA3RnFxZ2wzRDlMdmx2Q0xNUjhfWXczMVRGXy1oMktFSWVLTkJaUUtBUGd6S3NteWZCaUlORm0zUVFQQ2JRSkFlX1V2NUpybTVwaUVZVlBGZw?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "08/12/2025 05:00",
+          "timestamp": 1765180800
+        },
+        {
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
+        }
+      ]
     }
   ],
   "ultimas_movimentacoes": [
@@ -1556,7 +1514,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798602467,
+      "timestamp": 1798606233,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1564,7 +1522,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798602467,
+      "timestamp": 1798606233,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1576,11 +1534,11 @@
       "politico": "Professora Denise Marques"
     },
     {
-      "titulo": "Emenda paga para a saúde de Rio Grande! \nOs R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. \n\nO recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a saúde da população local! \n\n#MãosÀObra",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORVV4NmQ4aE5WQ28tcjFnMmlVdUt1WTM0cVRsT3NFaHdrclNRbERta3h1c3Jmemw3SnVueVJjcVNCelFGVmtCVWY2aDJXMUN5Q0FadG9WdUdoeWdYT3RsUG8yNkl3cTBwZ0xKakM5T3BHMlJDcGFkX0xsZThaTGpKT1BiSDM5dlktRUFiOWo4TE5sNEUzQTVOQjZuRkE4cHNqUnhfTGd3RG1GOFFUSVNBRWphS1F0YWpFN0lkSFAyVUw0THZnbWVibi1adWE4b3F2ZUhIeE5IZUZPVWVLUXF2RUFEWXQ5eWp5dlpnV0VBWk9TQQ?oc=5",
-      "fonte": "Facebook",
+      "titulo": "Emenda paga para a saúde de Rio Grande! Os R$ 100 mil que destinamos para a Atenção Básica de Saúde, a pedido do vereador Nando Ribeiro, já estão em Rio Grande. O recurso é para a UBSF Dr. Newton Azevedo, no Cassino. MMaiscuidado com a sa",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MUlQzU3Z6U2hYc0NHYlpIWUUyalN2Y3BLdUFjTURQZjlhM25qcG11Nkx2SDN6TTNqN244YUkzOGRtWGdDY0VvNzJYRmZZWEk4b3c?oc=5",
+      "fonte": "Instagram",
       "data": "29/12/2026 15:00",
-      "timestamp": 1798567203,
+      "timestamp": 1798567208,
       "politico": "Nando Ribeiro"
     },
     {
@@ -1606,14 +1564,6 @@
       "data": "29/12/2026 10:59",
       "timestamp": 1798552782,
       "politico": "Luiz Francisco Spotorno"
-    },
-    {
-      "titulo": "O Alto Oeste Divulgações conversou com o cantor Luka Bass nos bastidores da FECAN 2026, em Água Nova, no Rio Grande do Norte, na noite de encerramento da festa, neste sábado (26). Ele foi uma das atrações que fecharam as comemorações dos 63 a",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVTXJaeGNqdjh0THBPLVFId3RfNl9wZWFXV2ZBWjRPTG4tLTE3NmpKbkRtTThRalc5eWZxLVhtRmhFTDJ4RXZvQnpPVlVVS0RJZk9HUzJn?oc=5",
-      "fonte": "Instagram",
-      "data": "27/12/2026 20:07",
-      "timestamp": 1798412822,
-      "politico": "Luka"
     },
     {
       "titulo": "Darlene Pereira projeta 45 novas obras para 2027 e aposta em novo ciclo de crescimento de Rio Grande",
@@ -1646,6 +1596,14 @@
       "data": "23/12/2026 01:40",
       "timestamp": 1798000836,
       "politico": "Juquinha"
+    },
+    {
+      "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SS2t1RGpTdXVBUE54b2ZzUlNTNXZYbjFXN3RPQlZxSGhXbGwzd3o5YmpCWUcxRUtVSFBOZTFDSXJ2b1JKdExrbmNNUG1CZmozLWtaOFVn?oc=5",
+      "fonte": "Instagram",
+      "data": "22/12/2026 18:09",
+      "timestamp": 1797973748,
+      "politico": "Professora Denise Marques"
     }
   ],
   "mural_bairros": [
