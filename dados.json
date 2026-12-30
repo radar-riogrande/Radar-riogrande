@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "30/12/2026 às 12:43",
+  "atualizado_em": "30/12/2026 às 13:40",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798645399,
+    "timestamp": 1798648858,
     "data_hora": "30/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798645399,
+      "ultima_noticia_ts": 1798648858,
       "ultima_noticia_data": "30/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798645399
+          "timestamp": 1798648858
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798645399
+          "timestamp": 1798648858
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -619,32 +619,11 @@
           "timestamp": 1798251750
         },
         {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 05:00",
-          "timestamp": 1796371200
-        },
-        {
-          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
-          "fonte": "Gama Revista",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
-        },
-        {
-          "titulo": "Glória Menezes: relembre papéis marcantes da 'primeira-dama' que comoveu gerações e ajudou a escrever a história da TV brasileira",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JcmlIREJHNVRsOEVmVVUyNUE0Z3BLNzVfYmtCS1ZxUjBWR013VjJaV2FPYkNiV0hqY292LU1UaXJ5c180dGx1Y0VQTWMyUUNtOEp0ZU9yMmFJcnBoVFdsa0dR0gFnQVVfeXFMTTVpVXl6anBYQXV6Rkp6R2d2dGpHYjd5QmNyWWdibEVPOHZGMFgyeTZUZ083REhBTEJNY0JnaVBzVTg3bS1XNVVaTWFjM0wxT05iMEMxQzZiYTZfeS1GeHdyOTZaVktXZw?oc=5",
-          "fonte": "BBC",
-          "data": "18/08/2026 04:00",
-          "timestamp": 1787036400
+          "titulo": "Os influenciadores Waguinho e Laurinha fazem o maior sucesso nas redes sociais. Naturais do Rio Grande do Norte, os papais do pequeno Nicolas Levi conquistaram, juntos, quase 8 milhões de seguidores ao compartilhar a rotina divertida da família. O pe",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqSzlpcjgwbC1kUEdoNTBMWkR0TE5BLWs5Z3RkQVZDWnRGaVJjSVJQZmFfVk1yYUpmUm81eTU1bmJEaXF0RDh6REtHOTBuc0sydklXM1Nn?oc=5",
+          "fonte": "Instagram",
+          "data": "26/05/2026 04:00",
+          "timestamp": 1779778800
         }
       ]
     },
@@ -912,77 +891,6 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Junção",
-        "São Miguel",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796716800,
-      "ultima_noticia_data": "08/12/2026",
-      "atividades": [
-        {
-          "titulo": "Zé Domingos assume presidência da Câmara de Itaguaí",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ1RsZTN4Wkk2bmk0US1ZX25ka3oxdG1SZ1A3SHhTSUVnQzAwSlpEVGFzWFVMaTljZk9RX1dnZ191dFp1TUdVMUF6c0Nib192SHlpaEVJTnV5djRiVzNDQ3FCdWo3ak52X1VpTGRfRHQzM1dNOUJZTEhoTWdKLXJRdUo3QUF0QQ?oc=5",
-          "fonte": "Jornal Atual",
-          "data": "08/12/2026 05:00",
-          "timestamp": 1796716800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
-          "fonte": "Prefeitura de Iguaba Grande",
-          "data": "28/10/2026 04:00",
-          "timestamp": 1793170800
-        },
-        {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
-          "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
-        },
-        {
-          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        }
-      ]
-    },
-    {
       "nome": "Paulo Rogério Mattos Gomes",
       "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
@@ -1054,6 +962,77 @@
       ]
     },
     {
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796284800,
+      "ultima_noticia_data": "03/12/2026",
+      "atividades": [
+        {
+          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
+          "fonte": "Folha de S.Paulo",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
+        },
+        {
+          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
+          "fonte": "Jornal Atual",
+          "data": "27/11/2026 05:00",
+          "timestamp": 1795766400
+        },
+        {
+          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
+          "fonte": "Prefeitura de Iguaba Grande",
+          "data": "28/10/2026 04:00",
+          "timestamp": 1793170800
+        },
+        {
+          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/10/2026 04:00",
+          "timestamp": 1791615600
+        },
+        {
+          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "13/08/2026 04:00",
+          "timestamp": 1786604400
+        }
+      ]
+    },
+    {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PODEMOS",
@@ -1116,11 +1095,11 @@
           "timestamp": 1785826800
         },
         {
-          "titulo": "6º Grupo de Artilharia de Campanha passa por troca de comando Coronel de Artilharia Rafael Augusto da Cunha Bonato assumiu o comando da unidade 🔗 Leia a matéria completa em: www.olitoraneo.com.br",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9STThiLXpFQTAyNTBhODdoTGlRLXJmMzc5VEFIcXFsLVNxNUowaDZzcXE4ekszUmQtcHVQb0V1SDRKQUlfd3VnYzFPdkctNkxSUEE?oc=5",
+          "titulo": "Parobé - Nesta tarde de quarta-feira (3), foi realizada a solenidade que oficializa, para toda a comunidade de Parobé, a Operação Papai Noel, da Brigada Militar. A cerimônia contou com a presença do capitão Rodolfo Petrus, comandante da BM, do prefeito",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUnNPYVVtWG5qRUI2cXg1MzhfYVk0Ymw5dW1rY0Ywb1prc3lQazF0Rm5TNUFkbnlSb2JGU2M3WVoxVnY5TzIycC1rdnhhT09iQ1hCb1ZB?oc=5",
           "fonte": "Instagram",
-          "data": "12/01/2026 05:00",
-          "timestamp": 1768204800
+          "data": "03/12/2025 05:00",
+          "timestamp": 1764748800
         }
       ]
     },
@@ -1323,6 +1302,77 @@
       ]
     },
     {
+      "nome": "Rovam Simões Gonçalves de Castro",
+      "nome_urna": "Rovam Castro",
+      "partido": "PT",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Trevo",
+        "Vila Maria"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "11/07/2025"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1787295600,
+      "ultima_noticia_data": "21/08/2026",
+      "atividades": [
+        {
+          "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
+          "fonte": "Instagram",
+          "data": "21/08/2026 04:00",
+          "timestamp": 1787295600
+        },
+        {
+          "titulo": "Câmara de Vereadores lança livros de duas servidoras da FURG - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0VtaVFyb2FIVWhKQTFJSi1yd3dteVR6MUNOQWRsam9DOFpfdTNnWFBRZGFBbjRldUxoODlua3RvYlFmMm4xaGg5WjQxRjJBeXNMRnJpeng5NjA3RnFxZ2wzRDlMdmx2Q0xNUjhfWXczMVRGXy1oMktFSWVLTkJaUUtBUGd6S3NteWZCaUlORm0zUVFQQ2JRSkFlX1V2NUpybTVwaUVZVlBGZw?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "08/12/2025 05:00",
+          "timestamp": 1765180800
+        },
+        {
+          "titulo": "Sexta feira é dia de Resumo Semanal ✅ Nossa semana começou com uma Sessão pra lá de Especial. A inauguração da galeria de acesso à câmara municipal com nome da Maria de Lourdes Lose, uma mulher inspiradora 💜 👉🏻 Ao longo da semana além d",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sRlVuTXRSUU5FS1ZvcTI3c3NXQm5DYzlNb0IwcWVWX2lwTWsyOU4xTWdwUjRpR2NLa3pUc2VVR3lsOXh6Ql9qY0RKRUgzWVJ5RGVzQ1dB?oc=5",
+          "fonte": "Instagram",
+          "data": "11/07/2025 04:00",
+          "timestamp": 1752217200
+        },
+        {
+          "titulo": "Vereador protocola projeto que visa instituir o mês Maio Fruta-Cor na cidade do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ0w5YXJBRlY0d2ZLaGFIMXVhbTNPWmdTSXlUMWgzMTlHRzZheWpOajNZcTE5Xzc1dEFXdmhNQjdnbXc1WUg4MVA3S0E2UmZRcEJFdHU4R0k3bW1kTjlvZ2F3T05PbFJ3OC1LVjZ3RElBV19nT0FjWjNZRjVPSmRVN1BQZEVaUm1OdzdDWkN3UkdTWjlqTFltS0NoWnFQMC1yeXBsLV82RWpORTBmem5aMkpCdVJGWDBPbl9Yc0tSR01kSzNlWV9GNUxfbk5zZkExZG9DMXl5WFRnWU5oX3ZKZ2wybFJMV1FNMlZPcmEzMTVJNmc?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "01/04/2025 04:00",
+          "timestamp": 1743490800
+        },
+        {
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
+        }
+      ]
+    },
+    {
       "nome": "Jefferson Bonilha Mendes",
       "nome_urna": "Lary",
       "partido": "PODEMOS",
@@ -1484,77 +1534,6 @@
           "timestamp": 1764662400
         }
       ]
-    },
-    {
-      "nome": "Rovam Simões Gonçalves de Castro",
-      "nome_urna": "Rovam Castro",
-      "partido": "PT",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Trevo",
-        "Vila Maria"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "11/07/2025"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTI4MjE=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1765180800,
-      "ultima_noticia_data": "08/12/2025",
-      "atividades": [
-        {
-          "titulo": "Câmara de Vereadores lança livros de duas servidoras da FURG - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0VtaVFyb2FIVWhKQTFJSi1yd3dteVR6MUNOQWRsam9DOFpfdTNnWFBRZGFBbjRldUxoODlua3RvYlFmMm4xaGg5WjQxRjJBeXNMRnJpeng5NjA3RnFxZ2wzRDlMdmx2Q0xNUjhfWXczMVRGXy1oMktFSWVLTkJaUUtBUGd6S3NteWZCaUlORm0zUVFQQ2JRSkFlX1V2NUpybTVwaUVZVlBGZw?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "08/12/2025 05:00",
-          "timestamp": 1765180800
-        },
-        {
-          "titulo": "Começaram as obras na rua 122, que liga o Bolaxa ao Cassino 🚀 Essa é uma conquista e tanto para os moradores da região e pra cidade num todo, já que o trecho liga dois importantes bairros! 👉🏻Fica aqui o meu agradecimento ao Deputado @alexandre.li",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FXzh3SXkwT1VLTlViaG1fVzdEd3lUby02dTcwMUwyc29xWmZZR2IxOWRyZGdYQVZGOHRMV2J1WmZzbjRNU3ZHeDhKSEg5clVkdE04azJB?oc=5",
-          "fonte": "Instagram",
-          "data": "24/09/2025 04:00",
-          "timestamp": 1758697200
-        },
-        {
-          "titulo": "Sexta feira é dia de Resumo Semanal ✅ Nossa semana começou com uma Sessão pra lá de Especial. A inauguração da galeria de acesso à câmara municipal com nome da Maria de Lourdes Lose, uma mulher inspiradora 💜 👉🏻 Ao longo da semana além d",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sRlVuTXRSUU5FS1ZvcTI3c3NXQm5DYzlNb0IwcWVWX2lwTWsyOU4xTWdwUjRpR2NLa3pUc2VVR3lsOXh6Ql9qY0RKRUgzWVJ5RGVzQ1dB?oc=5",
-          "fonte": "Instagram",
-          "data": "11/07/2025 04:00",
-          "timestamp": 1752217200
-        },
-        {
-          "titulo": "Vereador protocola projeto que visa instituir o mês Maio Fruta-Cor na cidade do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZ0w5YXJBRlY0d2ZLaGFIMXVhbTNPWmdTSXlUMWgzMTlHRzZheWpOajNZcTE5Xzc1dEFXdmhNQjdnbXc1WUg4MVA3S0E2UmZRcEJFdHU4R0k3bW1kTjlvZ2F3T05PbFJ3OC1LVjZ3RElBV19nT0FjWjNZRjVPSmRVN1BQZEVaUm1OdzdDWkN3UkdTWjlqTFltS0NoWnFQMC1yeXBsLV82RWpORTBmem5aMkpCdVJGWDBPbl9Yc0tSR01kSzNlWV9GNUxfbk5zZkExZG9DMXl5WFRnWU5oX3ZKZ2wybFJMV1FNMlZPcmEzMTVJNmc?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "01/04/2025 04:00",
-          "timestamp": 1743490800
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
-        }
-      ]
     }
   ],
   "ultimas_movimentacoes": [
@@ -1563,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798645399,
+      "timestamp": 1798648858,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1571,7 +1550,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798645399,
+      "timestamp": 1798648858,
       "politico": "Professora Denise Marques"
     },
     {
