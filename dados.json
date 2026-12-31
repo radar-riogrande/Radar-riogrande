@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "30/12/2026 às 22:53",
+  "atualizado_em": "30/12/2026 às 23:45",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798682007,
+    "timestamp": 1798685112,
     "data_hora": "30/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798682007,
+      "ultima_noticia_ts": 1798685112,
       "ultima_noticia_data": "30/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798682007
+          "timestamp": 1798685112
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "30/12/2026",
-          "timestamp": 1798682007
+          "timestamp": 1798685112
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -208,18 +208,18 @@
           "timestamp": 1798581584
         },
         {
+          "titulo": "A vereadora professora Denise (PT) foi, oficialmente, empossada como presidente da Câmara Municipal do Rio Grande para o ano de 2027. A posse ocorreu na manhã desta terça-feira, 29, e marcou o retorno de uma mulher ao cargo máximo do legislativo",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ublN6ZjZiSFhqYWNGb3lxTUY0ZDFhTnlyT1FFajZSa0hXeDRTaVF0bmZ0RzZULXlRYkJXN0ZpYklyMTRKSVE1ZU9oQmdEZlR0QVE?oc=5",
+          "fonte": "Instagram",
+          "data": "29/12/2026 13:02",
+          "timestamp": 1798560167
+        },
+        {
           "titulo": "Professora Denise é eleita presidente da Câmara Municipal do Rio Grande Vereadora do PT foi eleita com 13 votos; Compõem a mesa-diretora os vereadores Fabinho (PSD), Juquinha (PSB), Glauber (PT) e Repolhinho (PSDB) 🔗Para saber mais, baixe o ap",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SS2t1RGpTdXVBUE54b2ZzUlNTNXZYbjFXN3RPQlZxSGhXbGwzd3o5YmpCWUcxRUtVSFBOZTFDSXJ2b1JKdExrbmNNUG1CZmozLWtaOFVn?oc=5",
           "fonte": "Instagram",
           "data": "22/12/2026 18:09",
           "timestamp": 1797973748
-        },
-        {
-          "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQVViZE5kSWxxOTdTcnVrS2RudngySmdveFU1YmFuZUJwSHdqQ1JkakJZZG1RSVhDY1pubzVZLS12WllaS2loNHFMZmlLaTdUa1E?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 17:47",
-          "timestamp": 1797972438
         }
       ]
     },
@@ -334,13 +334,6 @@
           "fonte": "Instagram",
           "data": "29/12/2026 14:00",
           "timestamp": 1798563621
-        },
-        {
-          "titulo": "Prefeitura premia vencedores do Brilha Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTg0TkZPQUJpNWU0MFRNUW1waWRQRmdlUnlqalVvU1JVajI1QldkUGJxRnk2bFpLTFFpdFFYNlR0UjBRVVNZeDhhcFNMMy1WeWNCVmplZXJoQUo3aERyZDU4VmdsVWVEU3dpNW15QWJiVlg4aTJpUHBLZWVDaW9RQ2xkR0JHVlZTZTNMUlc2TWlyRFM5RmN2MkhaOW1UVDM5d0p3RU94UklUOEh1OF9Pa1dIR09FcDB2bF9vZg?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "29/12/2026 11:16",
-          "timestamp": 1798553760
         },
         {
           "titulo": "Distrito Industrial do Rio Grande terá investimento de R$ 130 milhões para recuperação das vias",
@@ -484,11 +477,11 @@
           "timestamp": 1797973748
         },
         {
-          "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
-          "fonte": "Clube Notícia",
-          "data": "16/12/2026 05:00",
-          "timestamp": 1797408000
+          "titulo": "Incêndio atinge Monte do Galo, em Carnaúba dos Dantas",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFhOQTNyaFl2SlN4VEtEUk5YMXc0WFQydmIzYmZWRU9vc2lpMFlQbHQtUkdQaXNKNlJ4Qi10a0xsR1NKU011dkUxR2l4Y0VUV0ZoQWNWenY2aXZkUDE2blJBVmFiazdBc0xuVGZrOXd6bTZGbmtkQ1J4X1ZCS0tDaml5N0hoQWFKTzZyYnZsOFZCZV8yM1F5cDllblZnNVZuQ2FydzFJcWNVM3BFNVdDQUhPRXhBTmhfMGd6Y2Rn0gHMAUFVX3lxTFBMNUpuZnV0Y3M0RmNHcTg0d2R2alpERkFRVWRkaFhteXhVNktMRUZLc185VUt5c3hYX1EzdnNZUUxUcUNmcTNOT0dYYTZadzdyUnJ3Q09lWFZyTEtTM3A3Z0ZLYWlIUTh0b3VGQU8yRWF0ZFVWSVFfTXlMQ1RfMGt3VUJKd2JjRUxhcF9ENTBTb0hjaG5BWEhuTFRYcFlQVnJxdjl0TTRHY2NibS04ZGNNVkV6ODk1SVhzNkVBaU0xMmJDbHhHOENSQnRTdg?oc=5",
+          "fonte": "G1",
+          "data": "18/10/2026 04:00",
+          "timestamp": 1792306800
         },
         {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
@@ -882,8 +875,8 @@
           "timestamp": 1789196400
         },
         {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
+          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
@@ -1151,11 +1144,11 @@
           "timestamp": 1794556800
         },
         {
-          "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
-          "fonte": "CNN Brasil",
-          "data": "24/09/2026 19:45",
-          "timestamp": 1790289948
+          "titulo": "Qual o número de Júlio Lamim, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmxCOTNEcjRtRGk4dlB1cVNaMUVNTDRrdXdYZTRDeW1sYXNSV3RZeTAzTkR2QkpkRWZlVjZlS2F1YUZpbHBrVUZ3c1F3OEZNVElZaGdGMDVwWnNHUVFaQV9OTUJtbzRtd1AyendUdUtiVWw2NG00cEVuX3Zfdk81RndseHJZZWNOXzJmUi1ISDlVcm1DUFM4U0h1TjRHUmdmVmpPQ19jaG1aTVlSMWJTMEU5Z1BtTVI4alljOQ?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
         },
         {
           "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
@@ -1549,7 +1542,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798682007,
+      "timestamp": 1798685112,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1557,7 +1550,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "30/12/2026",
-      "timestamp": 1798682007,
+      "timestamp": 1798685112,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1593,20 +1586,20 @@
       "politico": "Luiz Francisco Spotorno"
     },
     {
+      "titulo": "A vereadora professora Denise (PT) foi, oficialmente, empossada como presidente da Câmara Municipal do Rio Grande para o ano de 2027. A posse ocorreu na manhã desta terça-feira, 29, e marcou o retorno de uma mulher ao cargo máximo do legislativo",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ublN6ZjZiSFhqYWNGb3lxTUY0ZDFhTnlyT1FFajZSa0hXeDRTaVF0bmZ0RzZULXlRYkJXN0ZpYklyMTRKSVE1ZU9oQmdEZlR0QVE?oc=5",
+      "fonte": "Instagram",
+      "data": "29/12/2026 13:02",
+      "timestamp": 1798560167,
+      "politico": "Professora Denise Marques"
+    },
+    {
       "titulo": "Professora Denise é empossada como presidente da Câmara Municipal do Rio Grande",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM3o5SlduQk1NcDlaVTAwU2FkUlpfUFNGZjN0VHlmc1dyMkhzRGFoOE1BSFl6ZktxUE44WlRYb2NRaWxvLUpTOG5wX0g0c3ZuSGk5Umt6RjRYSVR4ai1Rb2hJMVYtOHdFakkzZHRiQndSZ2xDUm1OQWVqNmdhMXRhLUF1TmhzZ3ZKbXpuaWdNQ1ZpLU9yUXphWmphclZnT3pMcjhLSEtVcEpXNlhpU0xNSXhtcUZJTWFXVExKRmZEOU1YVC1ULWNFTDluLW5OalVZWHNTMEMyVWxjeVlMMFV2V3ltbE0?oc=5",
       "fonte": "O Litorâneo",
       "data": "29/12/2026 12:58",
       "timestamp": 1798559880,
       "politico": "Repolhinho"
-    },
-    {
-      "titulo": "Prefeitura premia vencedores do Brilha Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTg0TkZPQUJpNWU0MFRNUW1waWRQRmdlUnlqalVvU1JVajI1QldkUGJxRnk2bFpLTFFpdFFYNlR0UjBRVVNZeDhhcFNMMy1WeWNCVmplZXJoQUo3aERyZDU4VmdsVWVEU3dpNW15QWJiVlg4aTJpUHBLZWVDaW9RQ2xkR0JHVlZTZTNMUlc2TWlyRFM5RmN2MkhaOW1UVDM5d0p3RU94UklUOEh1OF9Pa1dIR09FcDB2bF9vZg?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "29/12/2026 11:16",
-      "timestamp": 1798553760,
-      "politico": "Luiz Francisco Spotorno"
     },
     {
       "titulo": "O Alto Oeste Divulgações conversou com o cantor Luka Bass nos bastidores da FECAN 2026, em Água Nova, no Rio Grande do Norte, na noite de encerramento da festa, neste sábado (26). Ele foi uma das atrações que fecharam as comemorações dos 63 a",
