@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "31/12/2026 às 11:47",
+  "atualizado_em": "31/12/2026 às 12:42",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798728458,
+    "timestamp": 1798731754,
     "data_hora": "31/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798728458,
+      "ultima_noticia_ts": 1798731754,
       "ultima_noticia_data": "31/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "31/12/2026",
-          "timestamp": 1798728458
+          "timestamp": 1798731754
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "31/12/2026",
-          "timestamp": 1798728458
+          "timestamp": 1798731754
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -477,11 +477,11 @@
           "timestamp": 1798559880
         },
         {
-          "titulo": "Gilson de Souza Braga “Gilsão” é eleito presidente da Câmara Municipal de Lagoa Formosa para o biênio 2027/28",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMG1ScmhtUG5RdVhzSnpIOFB6SjVINkpGT2JsQ0dzX29kZGxETFo4YUZoMnRwYzJCS1A1SVFLc2lqLU15d1poSTVHQmFndkJ3bDRodWtYRFhMYTNmNkNVTGY0ZkFXdWlDMTlxNUIzOUllcFJPdmVmazJnWk84UG8zN0t6MGFuVmZoWTJ1SlhoeUdsNkg0eUgzT1FiU2FiMkctMW04UVFLa1JXY3dXbWZCbnAyWUJPYm5EYktUTzI4R194OEZXTDFXdDZZdlB4NVRsWUE?oc=5",
-          "fonte": "Clube Notícia",
-          "data": "16/12/2026 05:00",
-          "timestamp": 1797408000
+          "titulo": "Incêndio atinge Monte do Galo, em Carnaúba dos Dantas",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFhOQTNyaFl2SlN4VEtEUk5YMXc0WFQydmIzYmZWRU9vc2lpMFlQbHQtUkdQaXNKNlJ4Qi10a0xsR1NKU011dkUxR2l4Y0VUV0ZoQWNWenY2aXZkUDE2blJBVmFiazdBc0xuVGZrOXd6bTZGbmtkQ1J4X1ZCS0tDaml5N0hoQWFKTzZyYnZsOFZCZV8yM1F5cDllblZnNVZuQ2FydzFJcWNVM3BFNVdDQUhPRXhBTmhfMGd6Y2Rn0gHMAUFVX3lxTFBMNUpuZnV0Y3M0RmNHcTg0d2R2alpERkFRVWRkaFhteXhVNktMRUZLc185VUt5c3hYX1EzdnNZUUxUcUNmcTNOT0dYYTZadzdyUnJ3Q09lWFZyTEtTM3A3Z0ZLYWlIUTh0b3VGQU8yRWF0ZFVWSVFfTXlMQ1RfMGt3VUJKd2JjRUxhcF9ENTBTb0hjaG5BWEhuTFRYcFlQVnJxdjl0TTRHY2NibS04ZGNNVkV6ODk1SVhzNkVBaU0xMmJDbHhHOENSQnRTdg?oc=5",
+          "fonte": "G1",
+          "data": "18/10/2026 04:00",
+          "timestamp": 1792306800
         },
         {
           "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
@@ -684,6 +684,13 @@
           "timestamp": 1792479600
         },
         {
+          "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Ynk2MWdGR1o0M2VTal8tU1NiaGhtal9MOEhfVTA5dnlyM21INEYycEhBZkZjdWdNeklqNFlhQXRkYXJPTjRoNlpLc2hxQjlIdWc?oc=5",
+          "fonte": "Instagram",
+          "data": "12/09/2026 04:00",
+          "timestamp": 1789196400
+        },
+        {
           "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
           "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
           "fonte": "GZH",
@@ -696,13 +703,6 @@
           "fonte": "A Hora do Sul",
           "data": "02/12/2025 05:00",
           "timestamp": 1764662400
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -897,77 +897,6 @@
       ]
     },
     {
-      "nome": "Paulo Rogério Mattos Gomes",
-      "nome_urna": "Rogério Gomes",
-      "partido": "CIDADANIA",
-      "cargo_mesa": "Presidente da Câmara (2026)",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Cidade Nova",
-        "Vila Militar"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "28/05/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 17112.4,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796457600,
-      "ultima_noticia_data": "05/12/2026",
-      "atividades": [
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "03/12/2026 21:04",
-          "timestamp": 1796342690
-        },
-        {
-          "titulo": "🏛️ Prefeito em exercício debate pagamento de retroativos do Descongela Municipal com sindicatos\n\nO prefeito em exercício, Rogério Gomes, reuniu-se com representantes do Sismurg e do Sinterg, por solicitação da prefeita Darlene Pereira e do vice-prefeito Renatinho Gomes, para dar continuidade às tratativas sobre o pagamento dos valores retroativos previstos na lei do Descongela Municipal, aprovada em 31 de março deste ano.\n\nConforme informado pela Secretaria de Município de Gestão Administrativa, a empresa responsável pelos cálculos deverá apresentar um retorno até o dia 11 de dezembro. Após a análise da Administração Municipal, a previsão é de que o resultado seja encaminhado à comissão instituída por lei até o dia 29 deste mês.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição do vídeo: O vídeo mostra a reunião realizada na sala de reuniões da Prefeitura Municipal, com a presença do prefeito em exercício, Rogério Gomes, representantes dos sindicatos dos servidores públicos munic",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanZJeUEza3phbVNaOGl3T3IyV2ZJUi1XekNkUmxKZVpTUmVKbEJaZ0NEa09ORllMalRGclZqNEZKbWlmOVR2eGpxV0xiTmxFdVRpVjZ6SGJvZUpfNWVnMVlwNkNUbG1PYlRidmQ4YlVHMk9lRVBfUzJGUFg4cjVFN0dKTEIwdzc0SDBlQlkzWlFwV21MOVQyeTBtMmgyYjJKTnZMMnZMRGtqSjVIMGdVZUxwbUljNzBYcUtsbEprQW96UkEwekN4bWpya3E3UGZOQUtnR0RiWlNWODk4Mld2N3gtRWlaa3M0OG9Wb0xR?oc=5",
-          "fonte": "Facebook",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
-          "fonte": "Polícia Penal",
-          "data": "22/10/2026 04:00",
-          "timestamp": 1792652400
-        },
-        {
-          "titulo": "Presidente da Câmara de Japeri é condenado por porte ilegal de arma e uso de documento falso",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSXhIWElmYVVTclVaQ2dMbUlOTVB3UVRXSlVkZVRfaU04MVlRWFVXR2ZVRUotU1QxY2djcThaVTM3UElfS28ydmt6d0prdEpoYjhDaTBNZkxiaE1RMjdiRFV6ZGFTSUtrTDBsN1U3eWVUbjl6TFZ1WVd1VWM2SjB6VUFEejFRWkNyN2NDT3JTRFk5Z2l2V2hBdWJWY01yclVCaFNjQ3BoZzF2VjRnT2dZTVBDOVJWUWxrZVYtX2dkT0xCNERJaTJRM1pGS05McGE5MUNsWUlKUTJXbHdKTmdMWnVuV1JoOHJOSWJLONIB-wFBVV95cUxOVXVGZklWUThJMkdrYmtQeEVJV1dGZnROSFp5MC1NVE51akl4bVlidnZ4dlBfWDYtdVQwTnozbm1CWDVTdHZUSmVtMEtaM1R3UzJlM1ZzRmJ3Q2FSejNtNUNDVkU5TlVlY0NNamdFMkFCQkVBWTl2WXZHWkhLd2dKUENyRklROFhaeTI3dE9qNVl2bkZKQjQyeGQwMWxLT0xUTWdiODBSdlZ0bHRkQkFQeFhEVllDVXZITlhXdGZwZ1RtWURfSW5SYkdMNUNJZEJ2VXI3U3NSX3RYSklqYnpxczdJMHBWNFkzdENIc2Y3LUtpSXVnSzAxZWZrQQ?oc=5",
-          "fonte": "G1",
-          "data": "01/04/2026 04:00",
-          "timestamp": 1775026800
-        }
-      ]
-    },
-    {
       "nome": "Laura Tais Machado Fagundes",
       "nome_urna": "Laurinha",
       "partido": "MDB",
@@ -1035,6 +964,77 @@
           "fonte": "Correio Braziliense",
           "data": "20/07/2026 04:00",
           "timestamp": 1784530800
+        }
+      ]
+    },
+    {
+      "nome": "Paulo Rogério Mattos Gomes",
+      "nome_urna": "Rogério Gomes",
+      "partido": "CIDADANIA",
+      "cargo_mesa": "Presidente da Câmara (2026)",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Cidade Nova",
+        "Vila Militar"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "28/05/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 17112.4,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://i0.wp.com/www.riograndetem.com.br/wp-content/uploads/2026/01/Design-sem-nome-2026-01-02T131927.453.png?fit=800%2C460&ssl=1",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796342690,
+      "ultima_noticia_data": "03/12/2026",
+      "atividades": [
+        {
+          "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "03/12/2026 21:04",
+          "timestamp": 1796342690
+        },
+        {
+          "titulo": "🏛️ Prefeito em exercício debate pagamento de retroativos do Descongela Municipal com sindicatos\n\nO prefeito em exercício, Rogério Gomes, reuniu-se com representantes do Sismurg e do Sinterg, por solicitação da prefeita Darlene Pereira e do vice-prefeito Renatinho Gomes, para dar continuidade às tratativas sobre o pagamento dos valores retroativos previstos na lei do Descongela Municipal, aprovada em 31 de março deste ano.\n\nConforme informado pela Secretaria de Município de Gestão Administrativa, a empresa responsável pelos cálculos deverá apresentar um retorno até o dia 11 de dezembro. Após a análise da Administração Municipal, a previsão é de que o resultado seja encaminhado à comissão instituída por lei até o dia 29 deste mês.\n\n#pracegover #pratodosverem #pratodomundover\n\nDescrição do vídeo: O vídeo mostra a reunião realizada na sala de reuniões da Prefeitura Municipal, com a presença do prefeito em exercício, Rogério Gomes, representantes dos sindicatos dos servidores públicos munic",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNanZJeUEza3phbVNaOGl3T3IyV2ZJUi1XekNkUmxKZVpTUmVKbEJaZ0NEa09ORllMalRGclZqNEZKbWlmOVR2eGpxV0xiTmxFdVRpVjZ6SGJvZUpfNWVnMVlwNkNUbG1PYlRidmQ4YlVHMk9lRVBfUzJGUFg4cjVFN0dKTEIwdzc0SDBlQlkzWlFwV21MOVQyeTBtMmgyYjJKTnZMMnZMRGtqSjVIMGdVZUxwbUljNzBYcUtsbEprQW96UkEwekN4bWpya3E3UGZOQUtnR0RiWlNWODk4Mld2N3gtRWlaa3M0OG9Wb0xR?oc=5",
+          "fonte": "Facebook",
+          "data": "03/12/2026 05:00",
+          "timestamp": 1796284800
+        },
+        {
+          "titulo": "Servidores da Polícia Penal recebem homenagem da Câmara de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMDJYMGNBTXVwVW1CZ1hVOXFaalhnQmdRSkg2bk84bnpCZkNLUlkzSEVSd2VtZENENVRKZGlrMTgzeWd2VGgtZGpoTTZaNm1fcmNCdGVObDloRGt2d09mdl94aGt0dmZzR0x1MXhocEJ6bkREdktBZ3BhTVRySkl2MUxoMVdOaGtreUJsN1lxbi00TFp3d3pyUk41MlUyWXBXS1E?oc=5",
+          "fonte": "Polícia Penal",
+          "data": "22/10/2026 04:00",
+          "timestamp": 1792652400
+        },
+        {
+          "titulo": "Rogerio do Sacolão — dep. estadual MG 2026",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1QWFlamZBZlFfU2xwc3I0ZmhJdS1JRGpoeWJIb19VM2ExbUpWUl9CLUdZMF9ycFl0S29vZlJLdlhuc2ZZMlZEM0hFOUtqYTRPb1N2ZE9EeVkxMTNs?oc=5",
+          "fonte": "www.plural.jor.br",
+          "data": "15/08/2026 04:00",
+          "timestamp": 1786777200
+        },
+        {
+          "titulo": "Presidente da Câmara de Japeri é condenado por porte ilegal de arma e uso de documento falso",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSXhIWElmYVVTclVaQ2dMbUlOTVB3UVRXSlVkZVRfaU04MVlRWFVXR2ZVRUotU1QxY2djcThaVTM3UElfS28ydmt6d0prdEpoYjhDaTBNZkxiaE1RMjdiRFV6ZGFTSUtrTDBsN1U3eWVUbjl6TFZ1WVd1VWM2SjB6VUFEejFRWkNyN2NDT3JTRFk5Z2l2V2hBdWJWY01yclVCaFNjQ3BoZzF2VjRnT2dZTVBDOVJWUWxrZVYtX2dkT0xCNERJaTJRM1pGS05McGE5MUNsWUlKUTJXbHdKTmdMWnVuV1JoOHJOSWJLONIB-wFBVV95cUxOVXVGZklWUThJMkdrYmtQeEVJV1dGZnROSFp5MC1NVE51akl4bVlidnZ4dlBfWDYtdVQwTnozbm1CWDVTdHZUSmVtMEtaM1R3UzJlM1ZzRmJ3Q2FSejNtNUNDVkU5TlVlY0NNamdFMkFCQkVBWTl2WXZHWkhLd2dKUENyRklROFhaeTI3dE9qNVl2bkZKQjQyeGQwMWxLT0xUTWdiODBSdlZ0bHRkQkFQeFhEVllDVXZITlhXdGZwZ1RtWURfSW5SYkdMNUNJZEJ2VXI3U3NSX3RYSklqYnpxczdJMHBWNFkzdENIc2Y3LUtpSXVnSzAxZWZrQQ?oc=5",
+          "fonte": "G1",
+          "data": "01/04/2026 04:00",
+          "timestamp": 1775026800
         }
       ]
     },
@@ -1393,63 +1393,6 @@
       ]
     },
     {
-      "nome": "Giovani Bastos Moralles",
-      "nome_urna": "Giovani Moralles",
-      "partido": "PRD",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "São João",
-        "Santa Rosa",
-        "Barra"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "21/10/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
-      "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
-        }
-      ]
-    },
-    {
       "nome": "Filipe de Oliveira Branco",
       "nome_urna": "Filipe Branco",
       "partido": "MDB",
@@ -1503,6 +1446,49 @@
           "fonte": "A Hora do Sul",
           "data": "02/12/2025 05:00",
           "timestamp": 1764662400
+        }
+      ]
+    },
+    {
+      "nome": "Giovani Bastos Moralles",
+      "nome_urna": "Giovani Moralles",
+      "partido": "PRD",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "São João",
+        "Santa Rosa",
+        "Barra"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "21/10/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1791097200,
+      "ultima_noticia_data": "04/10/2026",
+      "atividades": [
+        {
+          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
+          "fonte": "Facebook",
+          "data": "04/10/2026 04:00",
+          "timestamp": 1791097200
         }
       ]
     },
@@ -1570,7 +1556,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "31/12/2026",
-      "timestamp": 1798728458,
+      "timestamp": 1798731754,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1578,7 +1564,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "31/12/2026",
-      "timestamp": 1798728458,
+      "timestamp": 1798731754,
       "politico": "Professora Denise Marques"
     },
     {
