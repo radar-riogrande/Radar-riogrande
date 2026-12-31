@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "31/12/2026 às 01:50",
+  "atualizado_em": "31/12/2026 às 02:48",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798692631,
+    "timestamp": 1798696109,
     "data_hora": "31/12/2026",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798692631,
+      "ultima_noticia_ts": 1798696109,
       "ultima_noticia_data": "31/12/2026",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "31/12/2026",
-          "timestamp": 1798692631
+          "timestamp": 1798696109
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "31/12/2026",
-          "timestamp": 1798692631
+          "timestamp": 1798696109
         },
         {
           "titulo": "Professora Denise Marques toma posse como presidenta da Câmara do Rio Grande",
@@ -882,6 +882,13 @@
           "timestamp": 1797972036
         },
         {
+          "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2026 05:00",
+          "timestamp": 1797926400
+        },
+        {
           "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
           "fonte": "Instagram",
@@ -889,11 +896,74 @@
           "timestamp": 1796025600
         },
         {
-          "titulo": "CPI aponta omissão de médicos e pede anulação de sindicância sobre morte de menino em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQOFg2ck9fZUs3U3UycWVfZnRVMjQ1dENSai1fZzBJSFVqYkRFVlRQdS0yeVlaTlNrTmE5SUpITGF2c3d6a2V5WUJUM0ZyRVlFclBjQ3RwRGdfektST0h6TlFDemZtNGNVTXBuOUNxVDBxYWxYNWRZZEVZQnBPVWcyQjZ6VzQ5aGdfbVdVV1FDT3NDekhKMzc3TVk3azc4OWhoY3Z6TV9QTW81MG9sYnFYaTI2VTVRUEEwZE1uSjVXNlNfMnBiNDl6U1dWb0ZGVXpkTVlTQnQzbmlZVVNCaDZiX3ZvVzNTZnNNczdya0huV0lhYVNBb3Nrd3cwUTRPX3RQWnkxU1FvOWI2T09Kam1UVU9WM3p0Njd5d0E?oc=5",
+          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
           "fonte": "GZH",
           "data": "22/05/2026 04:00",
           "timestamp": 1779433200
+        }
+      ]
+    },
+    {
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Hidráulica"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796889600,
+      "ultima_noticia_data": "10/12/2026",
+      "atividades": [
+        {
+          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "10/12/2026 05:00",
+          "timestamp": 1796889600
+        },
+        {
+          "titulo": "PROCESSO SELETIVO SIMPLIFICADO – SMED\n\nA Prefeitura Municipal do Rio Grande está com Processo Seletivo Simplificado aberto para contratação temporária de profissionais que atuarão na Secretaria de Município da Educação (SMED).\n\nInscrições: de 20 a 30 de julho de 2026.\n\nLocal: Secretaria de Município de Gestão Administrativa (Rua General Osório, 467 – Centro).\n\nAtendimento para inscrições: segundas, terças e quintas-feiras, das 12h30 às 17h30.\n\nAtenção: nas quartas e sextas-feiras o expediente é interno, sem atendimento ao público para inscrições.\n\nNo ato da inscrição é necessário apresentar:\n• Formulário de inscrição preenchido (disponível no site da Prefeitura);\n• Currículo acompanhado das cópias dos títulos e documentos comprobatórios;\n• Declaração de disponibilidade de carga horária.\n\nToda a documentação deve ser entregue em envelope identificado com nome e cargo, com todas as folhas numeradas e rubricadas.\n\n🔗 O edital completo e os anexos estão disponíveis no site da Prefeitura:\nww",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlRYaUE3dU9adXhtRnhDRE1ZUlBsRVN1WGlJZU4zMzJBTW93MW53ZFU5Q2pMSjJQVHNOWWh3UGE1LTJLUGZoNk9YSktVSS1zTHYyNmZfM2xnMDZ4QzRzLXdNT1QzTjE2b25TaVBXVkh4LTNQVUVGRHI0TXlBQUczZlBOaXROMEhuOE9nQTVnbmpJbWM3N1BZQXRrN2NWZ2VsUWQtTnFOaHBjVlJwSUNLVXJsSnRNYkgxc2h0eWVHdTdzdC15OC1NS0NpQkhUVjlRV3FuNTcwWFIzaWtTRTQ5RnRaVUdqOG8?oc=5",
+          "fonte": "Facebook",
+          "data": "22/07/2026 04:00",
+          "timestamp": 1784703600
+        },
+        {
+          "titulo": "A saúde precisa dar retorno à comunidade.\n\nReforçamos o pedido para que a Secretária da Saúde responda às solicitações encaminhadas pelo nosso mandato.\n\nSão demandas importantes, que chegam até nós pelos moradores e precisam de atenção da pasta responsável.\n\nContinuamos cobrando respeito, resposta e compromisso com a população.",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWZtMTNBSl91bjdOVjJPeTNWendjU2ZsYjVWU3lWRXI0TURqcFdnYTZSZE8waEViaWYxZGV0S3dCVmhpYUYwZm5zMk54bklLTjdUZ1MyWS13M25ERHlxTWp6TVliWTlMUWFkc1RyX1QzSThKSzZ6bFViWGVtY1pBc0hVX1gtdUc1VHhBSC1HR0h6MmF6cVYweGs1RGE1YUhpdVdxZXpqM2ZJMkFhcG54dFNvQkdBdXdPQ0NLNFZJWGVob3FtRjBBYWdMRDc2NTlHLW9XOGl5VzM2YmJSRnl0eEd6NENaZkx2VnFsV241Qm5mMzJ0UHRxMEVqOUo?oc=5",
+          "fonte": "Facebook",
+          "data": "27/04/2026 04:00",
+          "timestamp": 1777273200
+        },
+        {
+          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
+          "fonte": "Universidade Federal do Rio Grande - FURG",
+          "data": "03/11/2025 05:00",
+          "timestamp": 1762156800
         }
       ]
     },
@@ -1222,11 +1292,11 @@
           "timestamp": 1794556800
         },
         {
-          "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
-          "fonte": "CNN Brasil",
-          "data": "24/09/2026 19:45",
-          "timestamp": 1790289948
+          "titulo": "Qual o número de Júlio Lamim, que concorre a deputado estadual no Rio Grande do Sul em 2026",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmxCOTNEcjRtRGk4dlB1cVNaMUVNTDRrdXdYZTRDeW1sYXNSV3RZeTAzTkR2QkpkRWZlVjZlS2F1YUZpbHBrVUZ3c1F3OEZNVElZaGdGMDVwWnNHUVFaQV9OTUJtbzRtd1AyendUdUtiVWw2NG00cEVuX3Zfdk81RndseHJZZWNOXzJmUi1ISDlVcm1DUFM4U0h1TjRHUmdmVmpPQ19jaG1aTVlSMWJTMEU5Z1BtTVI4alljOQ?oc=5",
+          "fonte": "www.abcmais.com",
+          "data": "29/09/2026 04:00",
+          "timestamp": 1790665200
         },
         {
           "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
@@ -1248,63 +1318,6 @@
           "fonte": "GZH",
           "data": "16/08/2026 10:44",
           "timestamp": 1786887895
-        }
-      ]
-    },
-    {
-      "nome": "Filipe de Oliveira Branco",
-      "nome_urna": "Filipe Branco",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 360.007,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Quinta",
-        "Povo Novo",
-        "Taim"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "21/10/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1792566000,
-      "ultima_noticia_data": "21/10/2026",
-      "atividades": [
-        {
-          "titulo": "Câmara autoriza empréstimos de R$ 167,9 milhões para obras em Rio Grande; oposição critica tramitação",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVjY3WnFlaHVHWlBRZERjSkRPU1dpUmVzZGFOejRqcVYxZE9mV1RaSDUtUXV1Ukxqemtsd3g1VWtEUWQ4SHMtNDVMUVZVdUZLS19LN1NvMEhNdFBNeFhZLWg4S2hMTWVwNnZmSHZGZk4xN3h6NUZpTmtMTVIxSGJiY2pxZlBzQnl2eGs4X3dWZXpJUUJZSFJKMnZ6bmh0VWJ2UVA5aU9RSTZoRXR2NDVzTTg3R3ZjZUJ5bUNEUTBHeTVUWVh0ejBzOTVzOWhqdEN4ZXlwR2dRR0RVZ0ZnSEwtSnFkNi02QWVuZlYyM2dBdDNGaWozNm9fTVBFbVdRLU5XSEVuWW5KcW4zbTVYQ3Z5eGlSR0Zta2ZnVVRBY0pOZkY?oc=5",
-          "fonte": "GZH",
-          "data": "21/10/2026 04:00",
-          "timestamp": 1792566000
-        },
-        {
-          "titulo": "No terceiro episódio da série A Jornada de Busato, compartilho um dos momentos mais decisivos da minha trajetória: a minha primeira eleição para vereador em Canoas, em 2004, e como, em pouco tempo, me tornei deputado federal.\n\nUm salto importante, cheio de aprendizados, representando a nossa gente no Congresso Nacional, em Brasília.\n\nDá o play para acompanhar este novo capítulo da minha história.",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcXhLLS0yUDNaYkxsLV9peEJCd3VrM3JYS1gtdjk4YWNhaXRGd0ZLSmFDMjB1QTY2NkpUbzNTUHcwbDNudUR6VGhVa1hweFd1bm83WUl2WlpsV2VSRnlTelJNcWhMRUhib1FrUVRPVWozX0JnU3IzaE1BUVY4aVUtSm5kWFlJSkZlS1FpcF9PNVMtRVZPR0Y2XzhxcWJtRkFRSjlyZzBuSDNrRnFsZ1VnSUVKbHUtTWFCSXAzcE9xZElmZjczS25BRnlCRUtBSDFKRzFtQmlrNUsxSHFtc0VaaTl3?oc=5",
-          "fonte": "Facebook",
-          "data": "29/03/2026 04:00",
-          "timestamp": 1774767600
-        },
-        {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
         }
       ]
     },
@@ -1437,62 +1450,6 @@
       ]
     },
     {
-      "nome": "Jefferson Bonilha Mendes",
-      "nome_urna": "Lary",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Hidráulica"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1784703600,
-      "ultima_noticia_data": "22/07/2026",
-      "atividades": [
-        {
-          "titulo": "PROCESSO SELETIVO SIMPLIFICADO – SMED\n\nA Prefeitura Municipal do Rio Grande está com Processo Seletivo Simplificado aberto para contratação temporária de profissionais que atuarão na Secretaria de Município da Educação (SMED).\n\nInscrições: de 20 a 30 de julho de 2026.\n\nLocal: Secretaria de Município de Gestão Administrativa (Rua General Osório, 467 – Centro).\n\nAtendimento para inscrições: segundas, terças e quintas-feiras, das 12h30 às 17h30.\n\nAtenção: nas quartas e sextas-feiras o expediente é interno, sem atendimento ao público para inscrições.\n\nNo ato da inscrição é necessário apresentar:\n• Formulário de inscrição preenchido (disponível no site da Prefeitura);\n• Currículo acompanhado das cópias dos títulos e documentos comprobatórios;\n• Declaração de disponibilidade de carga horária.\n\nToda a documentação deve ser entregue em envelope identificado com nome e cargo, com todas as folhas numeradas e rubricadas.\n\n🔗 O edital completo e os anexos estão disponíveis no site da Prefeitura:\nww",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlRYaUE3dU9adXhtRnhDRE1ZUlBsRVN1WGlJZU4zMzJBTW93MW53ZFU5Q2pMSjJQVHNOWWh3UGE1LTJLUGZoNk9YSktVSS1zTHYyNmZfM2xnMDZ4QzRzLXdNT1QzTjE2b25TaVBXVkh4LTNQVUVGRHI0TXlBQUczZlBOaXROMEhuOE9nQTVnbmpJbWM3N1BZQXRrN2NWZ2VsUWQtTnFOaHBjVlJwSUNLVXJsSnRNYkgxc2h0eWVHdTdzdC15OC1NS0NpQkhUVjlRV3FuNTcwWFIzaWtTRTQ5RnRaVUdqOG8?oc=5",
-          "fonte": "Facebook",
-          "data": "22/07/2026 04:00",
-          "timestamp": 1784703600
-        },
-        {
-          "titulo": "A saúde precisa dar retorno à comunidade.\n\nReforçamos o pedido para que a Secretária da Saúde responda às solicitações encaminhadas pelo nosso mandato.\n\nSão demandas importantes, que chegam até nós pelos moradores e precisam de atenção da pasta responsável.\n\nContinuamos cobrando respeito, resposta e compromisso com a população.",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWZtMTNBSl91bjdOVjJPeTNWendjU2ZsYjVWU3lWRXI0TURqcFdnYTZSZE8waEViaWYxZGV0S3dCVmhpYUYwZm5zMk54bklLTjdUZ1MyWS13M25ERHlxTWp6TVliWTlMUWFkc1RyX1QzSThKSzZ6bFViWGVtY1pBc0hVX1gtdUc1VHhBSC1HR0h6MmF6cVYweGs1RGE1YUhpdVdxZXpqM2ZJMkFhcG54dFNvQkdBdXdPQ0NLNFZJWGVob3FtRjBBYWdMRDc2NTlHLW9XOGl5VzM2YmJSRnl0eEd6NENaZkx2VnFsV241Qm5mMzJ0UHRxMEVqOUo?oc=5",
-          "fonte": "Facebook",
-          "data": "27/04/2026 04:00",
-          "timestamp": 1777273200
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
-        }
-      ]
-    },
-    {
       "nome": "Ênio Duarte Fernandez Júnior",
       "nome_urna": "Eninho",
       "partido": "MDB",
@@ -1548,6 +1505,56 @@
           "timestamp": 1764748800
         }
       ]
+    },
+    {
+      "nome": "Filipe de Oliveira Branco",
+      "nome_urna": "Filipe Branco",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 360.007,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Quinta",
+        "Povo Novo",
+        "Taim"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "21/10/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=NjYxOTk=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1774767600,
+      "ultima_noticia_data": "29/03/2026",
+      "atividades": [
+        {
+          "titulo": "No terceiro episódio da série A Jornada de Busato, compartilho um dos momentos mais decisivos da minha trajetória: a minha primeira eleição para vereador em Canoas, em 2004, e como, em pouco tempo, me tornei deputado federal.\n\nUm salto importante, cheio de aprendizados, representando a nossa gente no Congresso Nacional, em Brasília.\n\nDá o play para acompanhar este novo capítulo da minha história.",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcXhLLS0yUDNaYkxsLV9peEJCd3VrM3JYS1gtdjk4YWNhaXRGd0ZLSmFDMjB1QTY2NkpUbzNTUHcwbDNudUR6VGhVa1hweFd1bm83WUl2WlpsV2VSRnlTelJNcWhMRUhib1FrUVRPVWozX0JnU3IzaE1BUVY4aVUtSm5kWFlJSkZlS1FpcF9PNVMtRVZPR0Y2XzhxcWJtRkFRSjlyZzBuSDNrRnFsZ1VnSUVKbHUtTWFCSXAzcE9xZElmZjczS25BRnlCRUtBSDFKRzFtQmlrNUsxSHFtc0VaaTl3?oc=5",
+          "fonte": "Facebook",
+          "data": "29/03/2026 04:00",
+          "timestamp": 1774767600
+        },
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
+        }
+      ]
     }
   ],
   "ultimas_movimentacoes": [
@@ -1556,7 +1563,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "31/12/2026",
-      "timestamp": 1798692631,
+      "timestamp": 1798696109,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1564,7 +1571,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "31/12/2026",
-      "timestamp": 1798692631,
+      "timestamp": 1798696109,
       "politico": "Professora Denise Marques"
     },
     {
