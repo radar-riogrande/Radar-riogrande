@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "01/01/2027 às 03:59",
+  "atualizado_em": "01/01/2027 às 05:13",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798786757,
+    "timestamp": 1798791182,
     "data_hora": "01/01/2027",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -126,27 +126,6 @@
           "fonte": "Instagram",
           "data": "30/12/2026 14:17",
           "timestamp": 1798651021
-        },
-        {
-          "titulo": "Projeto Identidade Gastronômica apresenta resultados e plano de futuro para a Praia do Cassino",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWlPVUdZc210dGs5R0dqTG0yandzbF9PZXhJVTJkSkVNYTlFUnRLdzdHZXNJeTVLRDVyWEI3UEFENlBMWUwwdl96VUMxMHIyZU9KS0xjQktMNHc4V1lNZTVBX0ZIZWtQMGFtdHlZbF9VWG9iRGpGQ3c4bklpTkN6czVncU1WN28zOEo2WGFyS1hNRFhiZzFaYXRPZWRnclRjc1NtX2FUMG84VG1ZQ1B2bTlocnZDcW9ONUxfNjRKM1QtbHN0c3ZCRG1HQXNPMDhobHdkQzhNZXZFeFBWSTFSWVdzSHNPWDhiRDd4YzRndw?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "08/12/2026 17:29",
-          "timestamp": 1796761754
-        },
-        {
-          "titulo": "Presidente da Câmara, Rogério Gomes assume como prefeito em exercício até sexta-feira (4)",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMUVua25XMVd3NnZxcTBYUUk4QjFoaTJ1THBoVkZHcF9qbHZoMmpLOTFmQXBCQTVMbTdxQXFPelJsaFZHMVNRak5iNko3SXNWRFA1MXd3bDZYZGNzdWRWb1VrMmtMNTJucW81SEtLRWpWbFY5ZEFuWUZVRlJlSndBSlNWQTFpMTRBYlpkSmszYmRzdHJrRi1ReFAyVllEUUdoZHBRMEdyVXRMeUZ2THEzYVJnUUpFNGpaWVBibTdjRlFhYnVwNGVySllYMzRiS3N6Y0hNeUtDMXFnRmZtQWdCX01BNmxnRkdhVTE2bEgtR1VUQTBUaGtYMm1nSW8?oc=5",
-          "fonte": "Prefeitura Municipal de Rio Grande",
-          "data": "03/12/2026 21:04",
-          "timestamp": 1796342690
-        },
-        {
-          "titulo": "Rio Grande terá simulado sobre inundações e chuvas intensas nesta quarta-feira (9)",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHV0UUFURXhMajI3UndlbzZpX3Rzd2cybmU5OTdDc3ViS1hna0VQenY4R0tybU9kcm56QVJ0cE9Vd05UWTdGdkJoY3NFeXAwUjIxb3RncHk3akFLeVZBNnBQS2drWUM3c1NWY3JFeDJKdGFyUlNaUnBtbFlNbkxLV1RRMzk3S3RuWnQtbWgwZXYwMnV5eEdTSHdiQlk1d2FJYUoyMWgyenRkeDZRSm8wU2czZw?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "08/09/2026 04:00",
-          "timestamp": 1788850800
         }
       ]
     }
@@ -183,7 +162,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798786757,
+      "ultima_noticia_ts": 1798791182,
       "ultima_noticia_data": "01/01/2027",
       "atividades": [
         {
@@ -191,14 +170,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798786757
+          "timestamp": 1798791182
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798786757
+          "timestamp": 1798791182
         },
         {
           "titulo": "A vereadora Professora Denise Marques (PT) tomou posse, nesta terça-feira, 29, como presidenta da Câmara de Vereadores do Rio Grande para o ano de 2027. Eleita no dia 22 deste mês com 13 votos, a parlamentar assumiu o comando da Casa ao lado d",
@@ -574,77 +553,6 @@
           "fonte": "G1",
           "data": "01/09/2026 04:00",
           "timestamp": 1788246000
-        }
-      ]
-    },
-    {
-      "nome": "Laura Tais Machado Fagundes",
-      "nome_urna": "Laurinha",
-      "partido": "MDB",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Profilurb",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1798251750,
-      "ultima_noticia_data": "25/12/2026",
-      "atividades": [
-        {
-          "titulo": "Dançando vaneira com a Laurinha #fyyy #vaneira #gaucho #futebol #bugio #danca",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzVhWEVpaUdIcEZlZE1oa1ZGTFlYQ2ZXWVdMUHRveFp4aTZtTTlqLUE4eDZQa29JM1BHMVBaUGZxNnhPckI5c0JRY2c1SFZhZGJmT1VNOTV1VExEUDA0SlZKOGw0c25zSjBOOFM4clgxMTRmYTN6VXdjc2gtMVdtdjJxbVVKVzhELVV6a1FkMlN3LUdqRjFQaHVQNHZ1RUVvY1RTd3FDNmRBS1VUakxfVl9RWVhVeDdpZFdUajl2X2FsR1NLMUxGcGtzUzNmUXBaRkk0T1BqaUM?oc=5",
-          "fonte": "Facebook",
-          "data": "25/12/2026 23:22",
-          "timestamp": 1798251750
-        },
-        {
-          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "05/12/2026 05:00",
-          "timestamp": 1796457600
-        },
-        {
-          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
-          "fonte": "GZH",
-          "data": "04/12/2026 05:00",
-          "timestamp": 1796371200
-        },
-        {
-          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
-          "fonte": "Gama Revista",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
-        },
-        {
-          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
-          "fonte": "Correio Braziliense",
-          "data": "20/07/2026 04:00",
-          "timestamp": 1784530800
         }
       ]
     },
@@ -1039,6 +947,77 @@
       ]
     },
     {
+      "nome": "Laura Tais Machado Fagundes",
+      "nome_urna": "Laurinha",
+      "partido": "MDB",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Profilurb",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.grupooceano.com.br/wdframe//index.php?type=img&id=OTIwNzY=&cache=sim",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1796457600,
+      "ultima_noticia_data": "05/12/2026",
+      "atividades": [
+        {
+          "titulo": "Praça no Cassino eterniza o nome e a memória de Joca",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR3BxYkZzbW5jMjN3Nm5WVHRqbUVBNElacmRaemxTMnZXUU9kSWJjOWpsa0JMaWxScDBmTFJNbHl3Wlhlc2YweXZUSXUwSFdteDBuV1Ixa0dOV2hQazc2dGpycWgtenRTUHRORTYyMmRqeGNTTWl2bl9peFN5SmQ2N1FId05jOHFGemhCZ2dn?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "05/12/2026 05:00",
+          "timestamp": 1796457600
+        },
+        {
+          "titulo": "\"Ele dizia que era o campo dele\": praça no Cassino ganha nome de Joaquim Klinger",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUk95YjhHVzZqeU12b1Q2X2RRZ2c4WTIzd2lfTXF2RG8yeVR4S29tT1BTZGtuZGN6blFoMjQtLVpyX2l2bk9lWGRYd3drS0Z5VnloSFRMaklJSzJLUWNES1FKTWRpeWoxcEFUUkpnenJTVDVNNXBiSl9KeDhWTUVpZ0RlU2E4cFI4d29QdUZXMXBOSTZsdV9lWmRJbktibXdzeVhYR2lFTkRVVEQ0NG9FcDczdlA2bGVrR3FReEhwYTRVb3Y2UmJ5bkNPTm1jd01lbklrWWpHVFJNVzNSbW5OYTRDNDU4OVJNSDhkaXJuYUk2T1ZtRXJucEpCY3BMQTdr?oc=5",
+          "fonte": "GZH",
+          "data": "04/12/2026 05:00",
+          "timestamp": 1796371200
+        },
+        {
+          "titulo": "Laura, Laurinha. ❤️ Eu conheço essa mulher há muito tempo (não tanto assim, porque ela ainda é jovem kkkk), mas tempo suficiente para ter acompanhado uma caminhada que me emociona profundamente. Eu estava lá quando a Laura se apresentou pel",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VazE3bmVmUGszTE8wVWc2a2lBRExlNWZtLXZSRFpwUUZucWZoZ2lNZEZtZV9BSERBTFNPcmVTMkRMZE16YktVMWRqdDJrOGVIZmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
+        },
+        {
+          "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRTkxcXJORHR4S2NQYW5aZWIwU1BXdEYzSEpVa0d1QWpyWmZHSEdVRkV6cUlpYkZSbWNGOUxmSmtDVmVRQWdRMVJHZ1ZsS1ZDdGZyemZrWDVVOE9MSlN0ZWlmemhhZw?oc=5",
+          "fonte": "Gama Revista",
+          "data": "19/08/2026 04:00",
+          "timestamp": 1787122800
+        },
+        {
+          "titulo": "PCdoB aprova apoio a Leandro Grass e Erika Kokay e dois nomes para federal",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVhjSzlWV0JNaXBUMzhmUVdVdldiWWszZ0RNRmQ4aUV5eC1JMVhSby1BeGkyeVNkV1JyNnpZUTZZWTRHc2c3NjBlMWo0RGQyWTRUSE9BV2N2cU1YY0FrUTRPd0ZTMWUySnRQczBPOU1XbVBmSXZoZkxKQ3ctdmtpWmFrQUZXZDRIUDhzOGVXeUZTeTFwanhtY3o5VElTQ3hsTWx3T0tUZkVfOTZfdXJuZmFwZEtySVRibUYwc3lrYXA?oc=5",
+          "fonte": "Correio Braziliense",
+          "data": "20/07/2026 04:00",
+          "timestamp": 1784530800
+        }
+      ]
+    },
+    {
       "nome": "Fábio de Oliveira Domingues",
       "nome_urna": "Fabinho",
       "partido": "PSD",
@@ -1158,9 +1137,9 @@
           "timestamp": 1793084400
         },
         {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
+          "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
+          "fonte": "JOTA Info",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
         },
@@ -1229,18 +1208,18 @@
           "timestamp": 1793257200
         },
         {
-          "titulo": "ZÉ GUIMARÃES TÁ COM 🪗 ZÉ NUNES 13500!\n\nO Zé tá com o Zé. 😀 Lá da Colônia Z-3, em Pelotas, Zé Guimarães reconhece o trabalho de quem está presente e atua de verdade em defesa da pesca artesanal.\n\nMãos à Obra ⭐\n\nDia 4 de outubro,\né Zé Nunes 🪗 13500 para deputado estadual.\n\n500 Manuela senadora\n131 Pimenta senador\n12 Juliana e Edegar pro governo do RS\n13 Lula presidente\n\n#MãosÀObra #Pelotas",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNbHNzTEl3UHBkR1pwUWljUnl5c29ldm9fOGJWVmFjX01zbzNSVlBBLWp6TkdVYXdxYjNScTg0Mjd2eUNPdGltd2pSY2tVWi1yc3RYd1RiaXZySEQxWm96RkM2TkZOaW5iT0pTUnc4Y1owU1pnOElkS2RRaW0zTHpKeWFUVHlkTGZpaXRGaHZ0UFZOQ1RVd1pmUG1EWkppcW1OS0dxSVA1RmU4RGdhT3JVejNFb3I4V09VRDZONHU0LXZ4WmNsQUtESEVOS0tjVVRvV1ZDTjBSbGNmX1hWQk9hMlNqQTBWbmhFYURqbTluVVVtaVRfSFM4YW44U1BrdEd5cDdZb0hpR3dyVV9DT01Id2tCN1FrNVJKQVBXdg?oc=5",
-          "fonte": "Facebook",
-          "data": "29/09/2026 04:00",
-          "timestamp": 1790665200
-        },
-        {
           "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Ynk2MWdGR1o0M2VTal8tU1NiaGhtal9MOEhfVTA5dnlyM21INEYycEhBZkZjdWdNeklqNFlhQXRkYXJPTjRoNlpLc2hxQjlIdWc?oc=5",
           "fonte": "Instagram",
           "data": "12/09/2026 04:00",
           "timestamp": 1789196400
+        },
+        {
+          "titulo": "O Rio Grande é 12120! O trabalhismo atravessando gerações. Deputado Estadual Pompeo Filho 12120!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xRFMwdGJTZnpFN1MzRWJTQTNSZUJIb1M0NDFkTEtDQkdVdE1TZVFNMUxoclFoM3lBVExUcFBnVXFhb003VzNOMWdTTkRhR2loZU5yMnpn?oc=5",
+          "fonte": "Instagram",
+          "data": "21/08/2026 04:00",
+          "timestamp": 1787295600
         },
         {
           "titulo": "Quem é Nilton Machado, candidato a deputado federal do RS pelo REPUBLICANOS",
@@ -1570,7 +1549,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798786757,
+      "timestamp": 1798791182,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1578,7 +1557,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798786757,
+      "timestamp": 1798791182,
       "politico": "Professora Denise Marques"
     },
     {
