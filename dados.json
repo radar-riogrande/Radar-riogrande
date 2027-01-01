@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "01/01/2027 às 19:30",
+  "atualizado_em": "01/01/2027 às 20:28",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798842606,
+    "timestamp": 1798846113,
     "data_hora": "01/01/2027",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798842606,
+      "ultima_noticia_ts": 1798846113,
       "ultima_noticia_data": "01/01/2027",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798842606
+          "timestamp": 1798846113
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798842606
+          "timestamp": 1798846113
         },
         {
           "titulo": "A vereadora Professora Denise Marques (PT) tomou posse, nesta terça-feira, 29, como presidenta da Câmara de Vereadores do Rio Grande para o ano de 2027. Eleita no dia 22 deste mês com 13 votos, a parlamentar assumiu o comando da Casa ao lado d",
@@ -470,6 +470,13 @@
           "timestamp": 1798559880
         },
         {
+          "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2026 05:00",
+          "timestamp": 1797926400
+        },
+        {
           "titulo": "Em discurso na tribuna da Câmara Municipal de Lagarto, o vereador Hamilton Fontes fez um pronunciamento forte contra a atual gestão e defendeu uma união da oposição para as próximas eleições. Durante a fala, Hamilton citou nomes que, segundo ele, p",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3dGstMzluQ2VTYTB0U19SZ1BycGdveGJPS2tDcUx4VUdtWWdaNEdtWkVnbjF5T0JWWE04WDA4QlpUb0dnSDk1cHNlc3pUcmc3WHFlNHBn?oc=5",
           "fonte": "Instagram",
@@ -482,13 +489,6 @@
           "fonte": "G1",
           "data": "18/10/2026 04:00",
           "timestamp": 1792306800
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
         },
         {
           "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
@@ -567,63 +567,6 @@
           "fonte": "G1",
           "data": "01/09/2026 04:00",
           "timestamp": 1788246000
-        }
-      ]
-    },
-    {
-      "nome": "Maria Regina da Conceição Moraes",
-      "nome_urna": "Professora Regininha",
-      "partido": "PT",
-      "cargo_mesa": "1ª Secretária (2026)",
-      "bens_declarados": "R$ 59.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Lar Gaúcho",
-        "Navegantes"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://s2-g1.glbimg.com/q43a_mJqrYyFe54ivOG0FyBlwWc=/0x96:724x639/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/9/J/BbNHZMTBu2hkMeLGr8vg/regininha.jpeg",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1797972438,
-      "ultima_noticia_data": "22/12/2026",
-      "atividades": [
-        {
-          "titulo": "🏛️ 𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗢𝗥𝗔 𝗗𝗘𝗡𝗜𝗦𝗘 É 𝗘𝗟𝗘𝗜𝗧𝗔 𝗣𝗥𝗘𝗦𝗜𝗗𝗘𝗡𝗧𝗘 𝗗𝗔 𝗖Â𝗠𝗔𝗥𝗔 𝗠𝗨𝗡𝗜𝗖𝗜𝗣𝗔𝗟 𝗗𝗢 𝗥𝗜𝗢 𝗚𝗥𝗔𝗡𝗗𝗘 𝗣𝗔𝗥𝗔 𝟮𝟬𝟮𝟳 A vereadora Professora Denise (PT) foi escolhida para presidir a Câmara Municipal do Rio Grande durante o ano de 2027. A eleição",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrQVViZE5kSWxxOTdTcnVrS2RudngySmdveFU1YmFuZUJwSHdqQ1JkakJZZG1RSVhDY1pubzVZLS12WllaS2loNHFMZmlLaTdUa1E?oc=5",
-          "fonte": "Instagram",
-          "data": "22/12/2026 17:47",
-          "timestamp": 1797972438
-        },
-        {
-          "titulo": "Nota de pesar! A Câmara Municipal de Rio Grande manifesta profundo pesar pelo falecimento de Eduardo Trindade Anderson, ocorrido nesta sexta-feira (19). Eduardo dedicou mais de 25 anos de sua vida à atividade da pesca, profissão que exerceu com d",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaSU5xc0didkF2MkduV2NVUWNFWnJweHBLbnJkQlh1WXRtVW90WEpnUzdwWnRsbXFDSnYtc21ZUUtxNUNfa1kyUmtESWNjQUNfZ3c?oc=5",
-          "fonte": "Instagram",
-          "data": "19/09/2025 04:00",
-          "timestamp": 1758265200
-        },
-        {
-          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
-          "fonte": "Rio Grande TEM",
-          "data": "02/01/2025 05:00",
-          "timestamp": 1735804800
         }
       ]
     },
@@ -811,6 +754,13 @@
           "timestamp": 1797972036
         },
         {
+          "titulo": "Denise Marques é eleita presidente da Câmara de Rio Grande para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWDhxcXRZZnd4M01fTHc5WUlUN3hsR3BYdVdKeTJXNElWOW5PSXI1dUdwWW55dGFURWpObjBab2xIcmw3eG1XT2JYNzhLbS14SEpmeXk0RzBoU0Y0SGZ4cU93V1BpOTZUQ0xIWXR0NFE4c3RmcnhDYzZyaVF4S2hqTm55bjhDR25uUkYtMk54aEVZXzlnc01DN2FsU2RMOThkVXBrTzg4LTdfX0FfWHJBR3QzYl9xZGw0d2ZEYm1hZHJ1dVhoRTNOcDhLTHBlQ3R3STJPQUxtU2VfM1l5WDc1Sl9BMmNEOGU4YjBHVEtBTzBTU3hESFRFQQ?oc=5",
+          "fonte": "GZH",
+          "data": "22/12/2026 05:00",
+          "timestamp": 1797926400
+        },
+        {
           "titulo": "Nesta eleição, tive a alegria de ser a candidata mais votada ao Senado em Rio Grande. Uma cidade onde morei por tantos anos, onde estudei na Joana D’Arc e com a qual tenho uma história e um carinho enormes. Durante meus mandatos sempre estive ao",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JVGVMcERyeWFTRjVlR1JtSVlldzRsc1JsWmVGRXpGUW5jWURmODhlYmNVbnJDcTZFR3JkdDdIZ201aEt1RUZ3bFIyMVFPUVQyd0E?oc=5",
           "fonte": "Instagram",
@@ -952,11 +902,11 @@
           "timestamp": 1792652400
         },
         {
-          "titulo": "Presidente da Câmara de Japeri é condenado por porte ilegal de arma e uso de documento falso",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSXhIWElmYVVTclVaQ2dMbUlOTVB3UVRXSlVkZVRfaU04MVlRWFVXR2ZVRUotU1QxY2djcThaVTM3UElfS28ydmt6d0prdEpoYjhDaTBNZkxiaE1RMjdiRFV6ZGFTSUtrTDBsN1U3eWVUbjl6TFZ1WVd1VWM2SjB6VUFEejFRWkNyN2NDT3JTRFk5Z2l2V2hBdWJWY01yclVCaFNjQ3BoZzF2VjRnT2dZTVBDOVJWUWxrZVYtX2dkT0xCNERJaTJRM1pGS05McGE5MUNsWUlKUTJXbHdKTmdMWnVuV1JoOHJOSWJLONIB-wFBVV95cUxOVXVGZklWUThJMkdrYmtQeEVJV1dGZnROSFp5MC1NVE51akl4bVlidnZ4dlBfWDYtdVQwTnozbm1CWDVTdHZUSmVtMEtaM1R3UzJlM1ZzRmJ3Q2FSejNtNUNDVkU5TlVlY0NNamdFMkFCQkVBWTl2WXZHWkhLd2dKUENyRklROFhaeTI3dE9qNVl2bkZKQjQyeGQwMWxLT0xUTWdiODBSdlZ0bHRkQkFQeFhEVllDVXZITlhXdGZwZ1RtWURfSW5SYkdMNUNJZEJ2VXI3U3NSX3RYSklqYnpxczdJMHBWNFkzdENIc2Y3LUtpSXVnSzAxZWZrQQ?oc=5",
-          "fonte": "G1",
-          "data": "01/04/2026 04:00",
-          "timestamp": 1775026800
+          "titulo": "A prefeita Darlene Pereira e o vice-prefeito Renatinho Gomes participaram, ao lado do governador Eduardo Leite e da Defesa Civil, da apresentação do Prepara RS, programa estadual que fortalece a prevenção e a resposta dos municípios aos eventos clim",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFR19wamdEX1dBY1pKM09hekZwejVYZVFndUNybVp6RjR6Y0hDckwyTlhDWC1vX0VTQ3FRdnlUTEFlTzhyblRuV3o1Mll4cVNZQzd2akxn?oc=5",
+          "fonte": "Instagram",
+          "data": "03/07/2026 04:00",
+          "timestamp": 1783062000
         }
       ]
     },
@@ -1493,6 +1443,63 @@
       ]
     },
     {
+      "nome": "Maria Regina da Conceição Moraes",
+      "nome_urna": "Professora Regininha",
+      "partido": "PT",
+      "cargo_mesa": "1ª Secretária (2026)",
+      "bens_declarados": "R$ 59.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Lar Gaúcho",
+        "Navegantes"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://s2-g1.glbimg.com/q43a_mJqrYyFe54ivOG0FyBlwWc=/0x96:724x639/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2020/9/J/BbNHZMTBu2hkMeLGr8vg/regininha.jpeg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1782111600,
+      "ultima_noticia_data": "22/06/2026",
+      "atividades": [
+        {
+          "titulo": "Nesta segunda-feira (22/06), a Câmara Municipal de Alegrete recebeu a visita institucional do vereador de Santa Maria, Rudys Rodrigues. A agenda teve como objetivo fortalecer o diálogo entre os Legislativos e promover a troca de experiências sobre pauta",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRclhzd0h2V0dXVE1GcjJuamNfeEhGUFV0WVVSU0NXN1AxM0hBcWM2VTBWTDdiR1RfLS1Ray1RdTVYS3lxU1RBS2NuU0g5c0RBeEgyWHN4MTR3enFkWUlDRGxvMU14WkhZVV9GaTRlR01Qek1NNkcxcA?oc=5",
+          "fonte": "Instagram",
+          "data": "22/06/2026 04:00",
+          "timestamp": 1782111600
+        },
+        {
+          "titulo": "Nota de pesar! A Câmara Municipal de Rio Grande manifesta profundo pesar pelo falecimento de Eduardo Trindade Anderson, ocorrido nesta sexta-feira (19). Eduardo dedicou mais de 25 anos de sua vida à atividade da pesca, profissão que exerceu com d",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaSU5xc0didkF2MkduV2NVUWNFWnJweHBLbnJkQlh1WXRtVW90WEpnUzdwWnRsbXFDSnYtc21ZUUtxNUNfa1kyUmtESWNjQUNfZ3c?oc=5",
+          "fonte": "Instagram",
+          "data": "19/09/2025 04:00",
+          "timestamp": 1758265200
+        },
+        {
+          "titulo": "Empossados os vereadores para o mandato 2025-2028 em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQnNEQUg4WWFwSzktdWU1RG9DbnE5U1hhVVJ2NE5OUlp1cGxvbG8zQV9ucEhyVXZaTmhnaHp5V1U4cTFXODhROWNWM3dSRlhQUlFqb05GQ0t6N2lNNGs2Nm92MHNzM0dxNVJ1ZWdXeVM4OGJmZlhRTGNnUmF2VFhhUGFzOFdJUlZqT2ZFdHM3b2pBRTAyN1dmVUxGUGg?oc=5",
+          "fonte": "Rio Grande TEM",
+          "data": "02/01/2025 05:00",
+          "timestamp": 1735804800
+        }
+      ]
+    },
+    {
       "nome": "Filipe de Oliveira Branco",
       "nome_urna": "Filipe Branco",
       "partido": "MDB",
@@ -1549,7 +1556,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798842606,
+      "timestamp": 1798846113,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1557,7 +1564,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798842606,
+      "timestamp": 1798846113,
       "politico": "Professora Denise Marques"
     },
     {
