@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "01/01/2027 às 08:38",
+  "atualizado_em": "01/01/2027 às 09:45",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798803526,
+    "timestamp": 1798807502,
     "data_hora": "01/01/2027",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -50,9 +50,16 @@
       "foto": "https://www2.riogrande.rs.gov.br/portal/imagens/_MG_19231735825869404_foto.JPG",
       "perfil_url": "https://www.riogrande.rs.gov.br",
       "instagram": "https://www.instagram.com/darlenepereirarg/",
-      "ultima_noticia_ts": 1798773717,
+      "ultima_noticia_ts": 1798805261,
       "ultima_noticia_data": "01/01/2027",
       "atividades": [
+        {
+          "titulo": "Prefeita de Rio Grande projeta iniciar 45 obras em 2027 e cita retomada naval como avanço",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcEJONmNid3djTlV3R0dLYzYwX0N0Q1ZHNW5GczAzbV90aDVMU2Y3SFZ1OWFodk9jRU50dmNsM280NVRsTW5lYmJiT2VTMWhlaXpIOGZDTHpJQXhrcTIzZ0ZmQ1JPRUlrTnRsUFVkNTBLUlZvRTVqeldKUUJyQVRPVVdUdWlGMlRVeW1HN2RuNEhvZXpOLXZDWHRqaVdPSnNhcXl0cVp4QjV4QXZzMGhIT19fd1M0ZjlDa3Awd2xyVnJBbUt6RWNzZnp1b3RXUUVlU2gtZ0dSR2lkNENra0d4bnI0SlgzU2hlbkk5SjJRT3dCc0R2dUZtNUtWT3VCQVBLaTdrd2R4SnI1QnVTQXZHWFJOQW0?oc=5",
+          "fonte": "GZH",
+          "data": "01/01/2027 09:07",
+          "timestamp": 1798805261
+        },
         {
           "titulo": "Ao lado da Prefeita de Rio Grande Darlene Pereira II cobrando a CEEE Grupo Equatorial pelo absurdo do descaso com povo gaúcho.\nHalley Lino De Souza",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON3NDS0VlOFlyTDhzOVFEbVdnZHdLWGFxWHFIM2NaTkpvVHF5TnNIdGFueXV5QldGNlNmTXo0ZU5pUnc4aFpuTlp0Ym03T3lxUzBFd0hkWU5JQy1PbzMtaUdTQko4MWpmR1hIaUZxUFpxbDF6SHpCRFpaU3dpTURhMjNHdzNfSExUaEZzZEp0QzhuREItbjVwMVcyeUdtZU12RVhZYTVzbm95X0xwRFNTSmh0T1lGR0xYM0VzUzVBS3dWUENva1lXdEJET0NDY21yVGlEamFVbTFVZDg?oc=5",
@@ -68,11 +75,11 @@
           "timestamp": 1798376400
         },
         {
-          "titulo": "🎄✨ Feliz Natal, Rio Grande! A Prefeitura deseja a todas as famílias rio-grandinas, aos servidores e servidoras municipais, um Natal de paz, amor, saúde e união. Que a noite de hoje seja de encontros, abraços e esperança, e que a solidariedade esteja prese",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55aElJZFdibERhZ3RRbGxqQnhjQ3VhY3MyN3d1dm1KYl96LXdCTVdWZjFuLVpJMmJLcF9hd1piMTBYak02SS1rZU1uUWRxcnJxVkRac1pB?oc=5",
+          "titulo": "🏥 Santa Casa receberá R$ 3 milhões para aquisição de equipamento de hemodinâmica! A Prefeitura recebeu um repasse de R$ 3 milhões do Tribunal de Justiça do Estado, por meio da Comarca do Rio Grande, que será destinado à Santa Casa para a com",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUzFFVjJBc3V4eXRqODVvSEhfSF83UFlQWDJtXy1FWlZfRnRqM0JhY0pkbS1WX1pLOGllU2w1a242b2JQQnBCMm9EeVhoVkt3STJuVHJ3?oc=5",
           "fonte": "Instagram",
-          "data": "24/12/2026 20:20",
-          "timestamp": 1798154458
+          "data": "16/12/2026 05:00",
+          "timestamp": 1797408000
         },
         {
           "titulo": "Prefeita sanciona leis que autorizam mais de R$ 167 milhões em investimentos no Rio Grande",
@@ -80,13 +87,6 @@
           "fonte": "Prefeitura Municipal de Rio Grande",
           "data": "21/10/2026 04:00",
           "timestamp": 1792566000
-        },
-        {
-          "titulo": "Trensurb contribui para revitalizar passeio de vagonetas nos molhes de Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR3JnbzAwbzNsTktsZG1FYVBMaXdZem9PUDJvblpKaWl1ZnQ1NGZubFpEMmJqRnFWbmdwaExJRDF5QnVBTUN6X3FESm1aTmNDZ1RtUzRzVVNXTGN5TU5FTWpCY0ZUcWNPblV0eWRYMDZndXJ6VlNLVUlzc1Y4SFNwNVpFWXJNR2dIcnRNOFJweWF6M3RtUUtGWkxIVk1iY1ZWakE4Y0xTMnp0bVctQVphR3oyaVJJd3ZzVXJBSmVlZGVQbE1md25pSjJmaURkQQ?oc=5",
-          "fonte": "www.gov.br",
-          "data": "20/01/2026 05:00",
-          "timestamp": 1768896000
         }
       ]
     },
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798803526,
+      "ultima_noticia_ts": 1798807502,
       "ultima_noticia_data": "01/01/2027",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798803526
+          "timestamp": 1798807502
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798803526
+          "timestamp": 1798807502
         },
         {
           "titulo": "A vereadora Professora Denise Marques (PT) tomou posse, nesta terça-feira, 29, como presidenta da Câmara de Vereadores do Rio Grande para o ano de 2027. Eleita no dia 22 deste mês com 13 votos, a parlamentar assumiu o comando da Casa ao lado d",
@@ -670,11 +670,32 @@
           "timestamp": 1797972438
         },
         {
+          "titulo": "Governador eleito, senador e ex-deputados recebem título de cidadão rio-grandino",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZUZ3UmEwaUU3am5ETzlXMGtxNGVjYzljMTRuX2ZSbVdhcGt6UkI4LWdCYWNmSDktYm9icjBNRTM1NklNMTdWY1FGQmtzYTFrdTlCNUc3R2VOcXhlU3g5M0Z0OXBuVjBFbmVVTVBJSjYxb2pRQl9CMTR1b1RtNTFaUE5DQjkwcFpHRFRNVUEtMy1vZVh6Sldrc0ZVRTlsaDd0dGFPOENhaGRHS3VSa3hLTk5JR1BoM0hxcXpBdF9STEpfQXFtbklKYy1UaUItcDllV1c0ZFNTRTdib2JoWXdFRGNYUFI?oc=5",
+          "fonte": "O Litorâneo",
+          "data": "20/10/2026 04:00",
+          "timestamp": 1792479600
+        },
+        {
           "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Ynk2MWdGR1o0M2VTal8tU1NiaGhtal9MOEhfVTA5dnlyM21INEYycEhBZkZjdWdNeklqNFlhQXRkYXJPTjRoNlpLc2hxQjlIdWc?oc=5",
           "fonte": "Instagram",
           "data": "12/09/2026 04:00",
           "timestamp": 1789196400
+        },
+        {
+          "titulo": "\"Quem votar contra o Joca estará votando a favor de um sistema que matou uma criança\": CPI conclui investigação sobre morte de menino em UPA de Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc01kbThSWG9QbXJPbjBHelFxdkdtbWctMjlLazd4WS16dnZUOHE3YnFob0ZLRHAyWDRiQnlUY0xFOEU1NmFQcEkyUm5ZSk04TzcxQlY1NXZnZWtadm9YY2VsdUNwX3BIdzExbEZEVE94dEN5d29ESGVuRmRjYnZwNGhncVJ5OXh4cWRSbThKV29IbExMenZzRk5lUk1VaG1FWEtZNFZZMVRndEI2Ui1HdWdqblFRTDBCdzJQNWNoLWtpN0M0TEN1cVphQnA0Z3oxN25OdmI2dXRXWF8wTlBocW8zNmJXTTVGNktvckZTMWVMTUEtZFNRdExMYkF6V0JSc0hWNWhPQW5HY2dqZ0I1TExtVmwxN3N6Z0h3aWRnb0lrSWlYVWlvNjFwa3M5UE1OMVhVVy1yc3R6X05rNmZSY01NeFdwSllzSThOMkRDX0M4VUlEWjVZZ01kbFZUXzJBSExV?oc=5",
+          "fonte": "GZH",
+          "data": "22/05/2026 04:00",
+          "timestamp": 1779433200
+        },
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
         }
       ]
     },
@@ -931,11 +952,11 @@
           "timestamp": 1792652400
         },
         {
-          "titulo": "A prefeita Darlene Pereira e o vice-prefeito Renatinho Gomes participaram, ao lado do governador Eduardo Leite e da Defesa Civil, da apresentação do Prepara RS, programa estadual que fortalece a prevenção e a resposta dos municípios aos eventos clim",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFR19wamdEX1dBY1pKM09hekZwejVYZVFndUNybVp6RjR6Y0hDckwyTlhDWC1vX0VTQ3FRdnlUTEFlTzhyblRuV3o1Mll4cVNZQzd2akxn?oc=5",
-          "fonte": "Instagram",
-          "data": "03/07/2026 04:00",
-          "timestamp": 1783062000
+          "titulo": "Presidente da Câmara de Japeri é condenado por porte ilegal de arma e uso de documento falso",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSXhIWElmYVVTclVaQ2dMbUlOTVB3UVRXSlVkZVRfaU04MVlRWFVXR2ZVRUotU1QxY2djcThaVTM3UElfS28ydmt6d0prdEpoYjhDaTBNZkxiaE1RMjdiRFV6ZGFTSUtrTDBsN1U3eWVUbjl6TFZ1WVd1VWM2SjB6VUFEejFRWkNyN2NDT3JTRFk5Z2l2V2hBdWJWY01yclVCaFNjQ3BoZzF2VjRnT2dZTVBDOVJWUWxrZVYtX2dkT0xCNERJaTJRM1pGS05McGE5MUNsWUlKUTJXbHdKTmdMWnVuV1JoOHJOSWJLONIB-wFBVV95cUxOVXVGZklWUThJMkdrYmtQeEVJV1dGZnROSFp5MC1NVE51akl4bVlidnZ4dlBfWDYtdVQwTnozbm1CWDVTdHZUSmVtMEtaM1R3UzJlM1ZzRmJ3Q2FSejNtNUNDVkU5TlVlY0NNamdFMkFCQkVBWTl2WXZHWkhLd2dKUENyRklROFhaeTI3dE9qNVl2bkZKQjQyeGQwMWxLT0xUTWdiODBSdlZ0bHRkQkFQeFhEVllDVXZITlhXdGZwZ1RtWURfSW5SYkdMNUNJZEJ2VXI3U3NSX3RYSklqYnpxczdJMHBWNFkzdENIc2Y3LUtpSXVnSzAxZWZrQQ?oc=5",
+          "fonte": "G1",
+          "data": "01/04/2026 04:00",
+          "timestamp": 1775026800
         }
       ]
     },
@@ -986,6 +1007,13 @@
           "fonte": "GZH",
           "data": "04/12/2026 05:00",
           "timestamp": 1796371200
+        },
+        {
+          "titulo": "Laura, Laurinha. ❤️ Eu conheço essa mulher há muito tempo (não tanto assim, porque ela ainda é jovem kkkk), mas tempo suficiente para ter acompanhado uma caminhada que me emociona profundamente. Eu estava lá quando a Laura se apresentou pel",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VazE3bmVmUGszTE8wVWc2a2lBRExlNWZtLXZSRFpwUUZucWZoZ2lNZEZtZV9BSERBTFNPcmVTMkRMZE16YktVMWRqdDJrOGVIZmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/10/2026 04:00",
+          "timestamp": 1791010800
         },
         {
           "titulo": "Glória Menezes: Relembre papéis icônicos da atriz",
@@ -1521,7 +1549,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798803526,
+      "timestamp": 1798807502,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1529,8 +1557,16 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798803526,
+      "timestamp": 1798807502,
       "politico": "Professora Denise Marques"
+    },
+    {
+      "titulo": "Prefeita de Rio Grande projeta iniciar 45 obras em 2027 e cita retomada naval como avanço",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcEJONmNid3djTlV3R0dLYzYwX0N0Q1ZHNW5GczAzbV90aDVMU2Y3SFZ1OWFodk9jRU50dmNsM280NVRsTW5lYmJiT2VTMWhlaXpIOGZDTHpJQXhrcTIzZ0ZmQ1JPRUlrTnRsUFVkNTBLUlZvRTVqeldKUUJyQVRPVVdUdWlGMlRVeW1HN2RuNEhvZXpOLXZDWHRqaVdPSnNhcXl0cVp4QjV4QXZzMGhIT19fd1M0ZjlDa3Awd2xyVnJBbUt6RWNzZnp1b3RXUUVlU2gtZ0dSR2lkNENra0d4bnI0SlgzU2hlbkk5SjJRT3dCc0R2dUZtNUtWT3VCQVBLaTdrd2R4SnI1QnVTQXZHWFJOQW0?oc=5",
+      "fonte": "GZH",
+      "data": "01/01/2027 09:07",
+      "timestamp": 1798805261,
+      "politico": "Darlene Pereira"
     },
     {
       "titulo": "Ao lado da Prefeita de Rio Grande Darlene Pereira II cobrando a CEEE Grupo Equatorial pelo absurdo do descaso com povo gaúcho.\nHalley Lino De Souza",
@@ -1603,14 +1639,6 @@
       "data": "29/12/2026 12:58",
       "timestamp": 1798559880,
       "politico": "Repolhinho"
-    },
-    {
-      "titulo": "Prefeitura premia vencedores do Brilha Rio Grande",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTg0TkZPQUJpNWU0MFRNUW1waWRQRmdlUnlqalVvU1JVajI1QldkUGJxRnk2bFpLTFFpdFFYNlR0UjBRVVNZeDhhcFNMMy1WeWNCVmplZXJoQUo3aERyZDU4VmdsVWVEU3dpNW15QWJiVlg4aTJpUHBLZWVDaW9RQ2xkR0JHVlZTZTNMUlc2TWlyRFM5RmN2MkhaOW1UVDM5d0p3RU94UklUOEh1OF9Pa1dIR09FcDB2bF9vZg?oc=5",
-      "fonte": "O Litorâneo",
-      "data": "29/12/2026 11:16",
-      "timestamp": 1798553760,
-      "politico": "Luiz Francisco Spotorno"
     }
   ],
   "mural_bairros": [
