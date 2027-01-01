@@ -4,7 +4,7 @@
   "inicio_mandato": "2025-01-01",
   "fonte": "https://www.riogrande.rs.leg.br",
   "email_contato": "radar.legislativo.riogrande@gmail.com",
-  "atualizado_em": "01/01/2027 às 10:52",
+  "atualizado_em": "01/01/2027 às 11:45",
   "agenda_camara": [
     {
       "data": "21/DEZ/2026",
@@ -23,7 +23,7 @@
     }
   ],
   "ultima_atividade_imprensa": {
-    "timestamp": 1798811524,
+    "timestamp": 1798814739,
     "data_hora": "01/01/2027",
     "politico": "Professora Denise Marques",
     "titulo": "Câmara Municipal de Rio Grande terá mulher da presidência em 2027: professora Denise Marques",
@@ -183,7 +183,7 @@
       "foto": "https://www.jornaltradicao.com.br/wp-content/uploads/2025/06/Foto-redimensionada-8-3.png",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1798811524,
+      "ultima_noticia_ts": 1798814739,
       "ultima_noticia_data": "01/01/2027",
       "atividades": [
         {
@@ -191,14 +191,14 @@
           "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798811524
+          "timestamp": 1798814739
         },
         {
           "titulo": "Professora Denise Marques( PT) assume a presidência da Câmara Municipal em 2027",
           "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
           "fonte": "Câmara Municipal RG",
           "data": "01/01/2027",
-          "timestamp": 1798811524
+          "timestamp": 1798814739
         },
         {
           "titulo": "A vereadora Professora Denise Marques (PT) tomou posse, nesta terça-feira, 29, como presidenta da Câmara de Vereadores do Rio Grande para o ano de 2027. Eleita no dia 22 deste mês com 13 votos, a parlamentar assumiu o comando da Casa ao lado d",
@@ -477,6 +477,13 @@
           "timestamp": 1796630400
         },
         {
+          "titulo": "🚛 Já está disponível o cronograma da Coleta Programada da Prefeitura para DEZEMBRO de 2026! 📅 Durante o mês, os caminhões passarão pelos bairros para recolher móveis velhos, eletrodomésticos, entulhos e outros resíduos volumosos que não devem",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OTTJzcjJYVkVkQUdIYS1NQWJYN3EzZHpORjJ2a0Y2UkU0LVE3UFJaa19wb1JueFdGMmJKLVVocTRVMDVZNzh0Q3JZVFBmTENCVkE?oc=5",
+          "fonte": "Instagram",
+          "data": "23/11/2026 05:00",
+          "timestamp": 1795420800
+        },
+        {
           "titulo": "Incêndio atinge Monte do Galo, em Carnaúba dos Dantas",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFhOQTNyaFl2SlN4VEtEUk5YMXc0WFQydmIzYmZWRU9vc2lpMFlQbHQtUkdQaXNKNlJ4Qi10a0xsR1NKU011dkUxR2l4Y0VUV0ZoQWNWenY2aXZkUDE2blJBVmFiazdBc0xuVGZrOXd6bTZGbmtkQ1J4X1ZCS0tDaml5N0hoQWFKTzZyYnZsOFZCZV8yM1F5cDllblZnNVZuQ2FydzFJcWNVM3BFNVdDQUhPRXhBTmhfMGd6Y2Rn0gHMAUFVX3lxTFBMNUpuZnV0Y3M0RmNHcTg0d2R2alpERkFRVWRkaFhteXhVNktMRUZLc185VUt5c3hYX1EzdnNZUUxUcUNmcTNOT0dYYTZadzdyUnJ3Q09lWFZyTEtTM3A3Z0ZLYWlIUTh0b3VGQU8yRWF0ZFVWSVFfTXlMQ1RfMGt3VUJKd2JjRUxhcF9ENTBTb0hjaG5BWEhuTFRYcFlQVnJxdjl0TTRHY2NibS04ZGNNVkV6ODk1SVhzNkVBaU0xMmJDbHhHOENSQnRTdg?oc=5",
           "fonte": "G1",
@@ -489,13 +496,6 @@
           "fonte": "GZH",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
-        },
-        {
-          "titulo": "O FUTURO DO RIO GRANDE COMEÇA HOJE! ⚓💙🌬️ É com imensa alegria e um profundo senso de compromisso que damos o pontapé inicial na nossa campanha para Deputado Federal. 🧡 Juquinha 4080 é a voz que entende o pulsar de cada rua, de cad",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NDItUFZGY1psNTZZRlhyMlNFUkRpQndvRDhfS0R5b0RFNGNGc3d5S2k3dld1cEEtUmFCQS1RaXo4MWgtQ0RzWWN0NTQ0cG9xXzlpWXFn?oc=5",
-          "fonte": "Instagram",
-          "data": "16/08/2026 04:00",
-          "timestamp": 1786863600
         }
       ]
     },
@@ -827,69 +827,6 @@
       ]
     },
     {
-      "nome": "Jefferson Bonilha Mendes",
-      "nome_urna": "Lary",
-      "partido": "PODEMOS",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Parque Marinha",
-        "Hidráulica"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796889600,
-      "ultima_noticia_data": "10/12/2026",
-      "atividades": [
-        {
-          "titulo": "Vereadores debaterão projeto de lei que autoriza município a estudar encerramento da Zona Azul",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOM0NPbC1lMmk0U0xZWXdoZUdOeDFqVndkc0N3eWFZZ3JZaGE4WldMdUEzT09qajlVU0dQeDM4eFVjNjlkOVEwdGtydV9wR2VRVlh1THN0dHJJSlMtX0stb091RmwwYmtZWXM1NTJjWVUwMkVNQjNYYWRmeFBQRDRMc1Jmcm91SS1BX3Atd3ZkanJqTzRyd3FpVlBReTktcUJBeFQ3LWJQbVdwUGxRd0htWlFKM3hKVXZqYUl0NHFZdTZIbURBZ3B5YUlEZWZYYXh0eWU1N2dMUWdlM2xyVkppMERNQ1hYZzY4SWJZVFBLRDZ4LUF0SzRYWg?oc=5",
-          "fonte": "O Litorâneo",
-          "data": "10/12/2026 05:00",
-          "timestamp": 1796889600
-        },
-        {
-          "titulo": "PROCESSO SELETIVO SIMPLIFICADO – SMED\n\nA Prefeitura Municipal do Rio Grande está com Processo Seletivo Simplificado aberto para contratação temporária de profissionais que atuarão na Secretaria de Município da Educação (SMED).\n\nInscrições: de 20 a 30 de julho de 2026.\n\nLocal: Secretaria de Município de Gestão Administrativa (Rua General Osório, 467 – Centro).\n\nAtendimento para inscrições: segundas, terças e quintas-feiras, das 12h30 às 17h30.\n\nAtenção: nas quartas e sextas-feiras o expediente é interno, sem atendimento ao público para inscrições.\n\nNo ato da inscrição é necessário apresentar:\n• Formulário de inscrição preenchido (disponível no site da Prefeitura);\n• Currículo acompanhado das cópias dos títulos e documentos comprobatórios;\n• Declaração de disponibilidade de carga horária.\n\nToda a documentação deve ser entregue em envelope identificado com nome e cargo, com todas as folhas numeradas e rubricadas.\n\n🔗 O edital completo e os anexos estão disponíveis no site da Prefeitura:\nww",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlRYaUE3dU9adXhtRnhDRE1ZUlBsRVN1WGlJZU4zMzJBTW93MW53ZFU5Q2pMSjJQVHNOWWh3UGE1LTJLUGZoNk9YSktVSS1zTHYyNmZfM2xnMDZ4QzRzLXdNT1QzTjE2b25TaVBXVkh4LTNQVUVGRHI0TXlBQUczZlBOaXROMEhuOE9nQTVnbmpJbWM3N1BZQXRrN2NWZ2VsUWQtTnFOaHBjVlJwSUNLVXJsSnRNYkgxc2h0eWVHdTdzdC15OC1NS0NpQkhUVjlRV3FuNTcwWFIzaWtTRTQ5RnRaVUdqOG8?oc=5",
-          "fonte": "Facebook",
-          "data": "22/07/2026 04:00",
-          "timestamp": 1784703600
-        },
-        {
-          "titulo": "A saúde precisa dar retorno à comunidade.\n\nReforçamos o pedido para que a Secretária da Saúde responda às solicitações encaminhadas pelo nosso mandato.\n\nSão demandas importantes, que chegam até nós pelos moradores e precisam de atenção da pasta responsável.\n\nContinuamos cobrando respeito, resposta e compromisso com a população.",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWZtMTNBSl91bjdOVjJPeTNWendjU2ZsYjVWU3lWRXI0TURqcFdnYTZSZE8waEViaWYxZGV0S3dCVmhpYUYwZm5zMk54bklLTjdUZ1MyWS13M25ERHlxTWp6TVliWTlMUWFkc1RyX1QzSThKSzZ6bFViWGVtY1pBc0hVX1gtdUc1VHhBSC1HR0h6MmF6cVYweGs1RGE1YUhpdVdxZXpqM2ZJMkFhcG54dFNvQkdBdXdPQ0NLNFZJWGVob3FtRjBBYWdMRDc2NTlHLW9XOGl5VzM2YmJSRnl0eEd6NENaZkx2VnFsV241Qm5mMzJ0UHRxMEVqOUo?oc=5",
-          "fonte": "Facebook",
-          "data": "27/04/2026 04:00",
-          "timestamp": 1777273200
-        },
-        {
-          "titulo": "Doutoranda da FURG recebe Voto de Louvor da Câmara de Vereadores - Universidade Federal do Rio Grande - Universidade Federal do Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY3NJNl9EdWQzZG54aWVlVndWYzdJbkhMNGJ3YnhsTE1fX055UmJiUDhIWWJVMWdoUVBzZHlkajR5b0lqNEtib3pxOGsyNXRmV1lTSmlNSFUxNmxVOGRnbnNoNGUzWXp1N2t3WF9laWFxSExfY2l3YTVSdDhKeF9manVRdGlEYVRDQ0M1bXlkenRBOU9vTHUwMXp0NFk0cUU3OE9YWGZINF9VSTBXLWh3WWEwZEZxWE0?oc=5",
-          "fonte": "Universidade Federal do Rio Grande - FURG",
-          "data": "03/11/2025 05:00",
-          "timestamp": 1762156800
-        }
-      ]
-    },
-    {
       "nome": "Paulo Rogério Mattos Gomes",
       "nome_urna": "Rogério Gomes",
       "partido": "CIDADANIA",
@@ -1032,77 +969,6 @@
       ]
     },
     {
-      "nome": "Fábio de Oliveira Domingues",
-      "nome_urna": "Fabinho",
-      "partido": "PSD",
-      "cargo_mesa": "2º Vice-Presidente (2026)",
-      "bens_declarados": "R$ 20.000,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Junção",
-        "São Miguel",
-        "Castelo Branco"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1796284800,
-      "ultima_noticia_data": "03/12/2026",
-      "atividades": [
-        {
-          "titulo": "Eleições 2026: Ficha de Fabinho Câmara (PSDB)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUpHV0ZkV1JoU25WNXV6aF9STno1cnV1eWlpSm42WTFGU0c2bFdVV0hrMklDTi1TckZxN2NhejVNMWNRSnRtZVY0UUlsRDhVZW5FMGEwVmppbkh5M0VucVlHQUxsNm4ybllfMS0ydzFwTlIzMmpIanc4RVB5aUhPWDV1MXFQSUxMQ0Rlb253d3dJUzQyeEloRV83Vm5sdGxWT2tYTDBuT1pnaWFLUkdqVWxDNXVwQQ?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "03/12/2026 05:00",
-          "timestamp": 1796284800
-        },
-        {
-          "titulo": "Câmara de Itaguaí dará posse a Haroldinho e Fabinho Taciano nesta quinta (26)",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnVSVlMxcW01Xy1mTkpJUFNQMU9zUGlORFp4NElMN3FCX0lLREdjX1Y1Y083cUx3ZnFXMm9tV19lWjV5RlVXXy00S1BXZFBqUnJtR282bkxGclJOd3ZfSEU1WFc1VU1IWVBBVldEWXZmNGFVVUVDaTdUR3Z0bDNjRnJfRTZDRGlqZFZOd2l1bnRpcnlqeFJCRk1faXRZQkJJb3UzZF9R?oc=5",
-          "fonte": "Jornal Atual",
-          "data": "27/11/2026 05:00",
-          "timestamp": 1795766400
-        },
-        {
-          "titulo": "Fabinho anuncia o “Residencial Nossa Gente”, projeto habitacional exclusivo para servidores municipais de Iguaba Grande",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb3hrRDB6dnRRbWhBakdEWWJVbUoweHlPMWZDMUtmbWxtZG9BUjNXS3B4c1RROUd6eno3Tm5ic0tfM0hTbGt5YTJoZmxtY05KcTJVdzVKU1NDU3NRNjNsOHRTRGNZcTBlRUcwMmVMX0VlOFpmM29XbWw4c0c5aUJuUFBDamdGWG5NaTVvcm9xTFlSRFBrZnZwaThBcXluLS14ZGNNeV9VQkpkdk4tR2tFbEZaZlF5bTVkb3J3Z0x2Y3RnSHQ3THZmLWhmeFJTOWcyUU5LUHJoMnJpdw?oc=5",
-          "fonte": "Prefeitura de Iguaba Grande",
-          "data": "28/10/2026 04:00",
-          "timestamp": 1793170800
-        },
-        {
-          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
-          "fonte": "Instagram",
-          "data": "10/10/2026 04:00",
-          "timestamp": 1791615600
-        },
-        {
-          "titulo": "Fabinho Câmara (Fabio Camara da Silva) — dep. estadual RJ 2026",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LVC1sV3pVclE5OU4yNUNubjNWbzN1NzNDX2hrWTQ0d2d5VldhZ3lLVVRPYzRLMmdKN1k4aTNkNGozTU1md0ZLNmtqeGpFVUNuYjhMa1IxQnNfMnhi?oc=5",
-          "fonte": "www.plural.jor.br",
-          "data": "13/08/2026 04:00",
-          "timestamp": 1786604400
-        }
-      ]
-    },
-    {
       "nome": "Salomão Moraes",
       "nome_urna": "Salomão Moraes",
       "partido": "PODEMOS",
@@ -1144,16 +1010,16 @@
           "timestamp": 1795620897
         },
         {
+          "titulo": "Semana de Combate à Intolerância Religiosa promove diálogo entre diferentes crenças no município do Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeWZHejVLVmRZeHNZOHVvRXRPbzdpN0hUNE9pZVMxY1NNakhHa2lVbDdrNUxJdmhOcEE3bkJTOE9mOFctbk8zcWdZZkhpQ09uSVMzOVBhTEhSdnVyTkYtUzNTVmd5djQwYjBIanZzYlU3OGVwTjhtaWIyekJ0Y1RzQ3RtRzdfM3E3YXdPQ0VXNkZyb1M3bTJSWmtGQzZoOGJXWGZ5WmRPVXBzbENQVTdna2JlcE80d19reDg0eGpVUm9YdGJIbmxnWW5Dc0JIX2l4SmJpaTRyQmlYanBubUpxSU9JMG9BMld4RUNfcHZhdy11RXhMb3JMQUgxUEtpR2VoSFZVQXFJOGt6SFZad0xIRWs2eFVCYXc?oc=5",
+          "fonte": "Prefeitura Municipal de Rio Grande",
+          "data": "27/10/2026 04:00",
+          "timestamp": 1793084400
+        },
+        {
           "titulo": "Lista de quem são todos os candidatos a deputado estadual pelo Rio Grande do Sul (RS) nas eleições 2026",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzhiQThGY3hqQjh4T3pERGtjQ3pRekxJU05IcU9OMjZiZXdGQ3J2aER0X0NMOHI5Ry1IdGtTbDM5azBYeC1SRVJXNzQ0TVJQQ0FuSjFpN2pUZC0zQ2JQRnFmcVZPZHMwdVozNnZvek5fMkp0SFRGTUo2eGVsSVdMZEU5eHF1VF91VW9BbENPdWVFdXVybjZzN3hJemlHMWRmLWFFRnlqRnQ5ZEdUSXZVQUxvSlJ4b09xSjFDMmVPLW16XzRIdmFBMDhnUzRnQkxFM2Z2bEJpakVPbjQ?oc=5",
           "fonte": "JOTA Info",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Rio Grande: veja os candidatos mais votados em cada disputa",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOWZCRnE1Z3Utc3EyaHN6NlNfeXpNOHlNTWpoYjgtSGFBdTRiWkcycmUzQVBEU3Nldkt4cm1PcVRHTDZ1ODNOVEJ6YVNfLW9reXYtNS1RVTVIdG0wWkh6TGJlYTQwNU5Uc2FZbTFrODhfUUtwRUNIcEsxWGF3ZkFjYUVyaEtsdU9wRS04WGF3dVNzeU5qemNCVzJMbi1kSGlmUV9FUVB5WHQ0aWxsaFJWWEJ4WW9TVmtzbEY5QnFzejhubUJrdHlZMzZBVHJjRnluOWp0QWYtakVCRXd5UXN2QnptSnNQcHRPbkpV?oc=5",
-          "fonte": "GZH",
           "data": "04/10/2026 04:00",
           "timestamp": 1791097200
         },
@@ -1170,6 +1036,105 @@
           "fonte": "Facebook",
           "data": "30/12/2025 05:00",
           "timestamp": 1767081600
+        }
+      ]
+    },
+    {
+      "nome": "Fábio de Oliveira Domingues",
+      "nome_urna": "Fabinho",
+      "partido": "PSD",
+      "cargo_mesa": "2º Vice-Presidente (2026)",
+      "bens_declarados": "R$ 20.000,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Junção",
+        "São Miguel",
+        "Castelo Branco"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://f.i.uol.com.br/folha/eleicoes/2024/apuracao/am/40001941186.jpg?qs=2024102501",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1791615600,
+      "ultima_noticia_data": "10/10/2026",
+      "atividades": [
+        {
+          "titulo": "Vereador Fabinho da Saúde propõe implantação de Serviço de Verificação de Óbitos em Caicó O vereador Francisco Fábio de Araújo, Fabinho da Saúde, apresentou indicação na Câmara Municipal de Caicó solicitando ao Governo do Rio Grande do Norte,",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFRVNRQ05HX0NfR2k3NmE1dmJtY1VydV83WGUxd0hoblA0MmIxYmkzaDNCMEs5TE0tNFZvZkFTU3RvZ1FPeU1PamlYR0s0aXVFQWc?oc=5",
+          "fonte": "Instagram",
+          "data": "10/10/2026 04:00",
+          "timestamp": 1791615600
+        },
+        {
+          "titulo": "O futuro é feito de oportunidades. E o Rio Grande SAF tem orgulho de criá-las. 💙💛 É com muita alegria que anunciamos a transferência de Fabinho Potiguar, artilheiro do Campeonato Potiguar Sub-15, para o São Paulo FC. Fabinho representa o trabalho diá",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kelJ5RGdLamx6M0NNQ3VvejRsVHk5N3VLWXVUSUVVSnIyS2tUdVhMNjc2SEhxWFdEdHZFSHp2RGxZS0dNWC1FT1VEdTVKS2RIYmc?oc=5",
+          "fonte": "Instagram",
+          "data": "03/08/2026 04:00",
+          "timestamp": 1785740400
+        }
+      ]
+    },
+    {
+      "nome": "Júlio César Lamim Martins de Oliveira",
+      "nome_urna": "Júlio Lamim",
+      "partido": "UNIÃO",
+      "cargo_mesa": "",
+      "bens_declarados": "R$ 56.150,00",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Centro",
+        "Miguel de Castro Moreira"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1790146800,
+      "ultima_noticia_data": "23/09/2026",
+      "atividades": [
+        {
+          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
+          "fonte": "Facebook",
+          "data": "23/09/2026 04:00",
+          "timestamp": 1790146800
+        },
+        {
+          "titulo": "Julio Lamim faz parte do time União Brasil para construir um Rio Grande do Sul ainda melhor. Vamos juntos!",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbWhYUEdIbV94MUFCamxNMjBSV1JRa2lYT1hhOTFENXhHcy1hVVdFRlJmckNZSDZfNEcweWtHNUlhYzg4QTg0Y1REUE5haUZnMUstSUh3?oc=5",
+          "fonte": "Instagram",
+          "data": "28/08/2026 04:00",
+          "timestamp": 1787900400
         }
       ]
     },
@@ -1204,23 +1169,9 @@
       "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001998249_div.jpg?quality=80&auth=2848710ff79311eb41edae085972c7715e4b95daad7196e4b9859edf5b66d638&width=1200&height=675&smart=true",
       "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
       "instagram": "",
-      "ultima_noticia_ts": 1794556800,
-      "ultima_noticia_data": "13/11/2026",
+      "ultima_noticia_ts": 1789196400,
+      "ultima_noticia_data": "12/09/2026",
       "atividades": [
-        {
-          "titulo": "Nilton Machado Candidato a Deputado Federal no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYm82Qkx3NlFDYk1CREpyRnc0Q0RRNEJvOTlUbDdVell3MHFCeGg2dlpaMWNtSzVYUTBLai1wU3ctckNQMEFINkpXalNMOU1YQTJleVRVbkJOamY3ejBxaUFzemM1MzBReEtaaWpQTTBSbGV1cDZvYnhGYVNVeXQya19WVXBOY2J6MVFzb1VKeFV1VnZGZ2NhSEFkLXljeTdlYjlOdTl1Sjk?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "Eleições 2026: Ficha de Nilton Machado (REPUBLICANOS)",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEM1UGNjWWV0UGVwQmQwSTJOWXRYbV9RQXo3RWxUcVgyVEpQNU1oX2pZMmhsb2d3amp5a0RKNmVld1RaYXZ0ZkFjSjB5bHdWYWx5V1N0dTB6TGJOLVFMeTllUUs1UFJWZjFFTVJOS3RHbTdBUnFxalhRTFRpTmcyancxMmtPN0p5c3NTbjh5ZW9hNnZ1RDdROTQwUGVMTkgwNXBHUVFhWVhiRGVwOFZyN2x6amk?oc=5",
-          "fonte": "Folha de S.Paulo",
-          "data": "29/10/2026 04:00",
-          "timestamp": 1793257200
-        },
         {
           "titulo": "Sandra MIranda é professora e liderança política de Fazenda Rio Grande, candidata a Deputada Estadual pelo PDT. Construiu sua trajetória na educação e na participação política em Fazenda Rio Grande. Em 2024, disputou uma vaga na Câmara Municipal",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91Ynk2MWdGR1o0M2VTal8tU1NiaGhtal9MOEhfVTA5dnlyM21INEYycEhBZkZjdWdNeklqNFlhQXRkYXJPTjRoNlpLc2hxQjlIdWc?oc=5",
@@ -1234,133 +1185,6 @@
           "fonte": "Instagram",
           "data": "21/08/2026 04:00",
           "timestamp": 1787295600
-        },
-        {
-          "titulo": "Quem é Nilton Machado, candidato a deputado federal do RS pelo REPUBLICANOS",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOcTc3WDZGMUhXbHFtOU0yWExKLW0xandkWWRaLVdKYWFmU2FyYk5MUU02ZVYza2Z6VVhQTUFjdU5aVWQ2ZjNFeWJuTjFNLUxxNGptOFNyc1lHMkItRFFXYjRFTEtVQ2ZCMEVQTkVpSHhJN1dqSk1Ibm9ZUklSSFhtZS1IbkpzUWdfbzFFRk5xWkZ0cVNLbzhITE5jZTEyQnRUNHVrbS1CUVR5VnlkSTlYWk5fU212MEo5Rm9nNmxrd0dEWUllUXFlSWFGT3I0MkYxYnAwb2I3VnRFLTlxV3ZVR0swUnJtcUFjUndfX3V6ZTVpUVJGaXk1ZjZJdEZpVVdzc21CdWJYeGFGUGlLRmVPNlcwdmM?oc=5",
-          "fonte": "força do vale",
-          "data": "19/08/2026 04:00",
-          "timestamp": 1787122800
-        }
-      ]
-    },
-    {
-      "nome": "Júlio César Lamim Martins de Oliveira",
-      "nome_urna": "Júlio Lamim",
-      "partido": "UNIÃO",
-      "cargo_mesa": "",
-      "bens_declarados": "R$ 56.150,00",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "Centro",
-        "Miguel de Castro Moreira"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "18/DEZ/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.juliolamim.com.br/storage/files/about/1771008348-33.jpg",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1794556800,
-      "ultima_noticia_data": "13/11/2026",
-      "atividades": [
-        {
-          "titulo": "Júlio Lamim Candidato a Deputado Estadual no Rio Grande do Sul nas eleições 2026",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3dCYTFfRzFHUm0wVVo0eVJZWDdDcnRHbkNadkdGYTVLU1hhakdmb2l1Y2xKSXpscEtpak5VdXZyaENYQlVPQ0VUcXV5ZWJsUHBKTEZpdTBEc29mYWZ5OUFXcFdNdmpFZmRFOVVCd0x3bXEwbVVHaGt3YUwyQkhyX05vdkJWb3FlaGo3QVlLUW1nMmUzemdUbE1XUXQ2dVRlR2hZVndNaVlqdw?oc=5",
-          "fonte": "G1",
-          "data": "13/11/2026 05:00",
-          "timestamp": 1794556800
-        },
-        {
-          "titulo": "JÚLIO LAMIM - Deputado Estadual em Rio Grande do Sul",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR2hfLWdGQTd0T2ZBY2V5Sk5uVU9qSnRONEdFWVlLd0wwY2prcmhIZjQ4YU5EY1J6ZnI2ZXRjbm5iR1NyTW9aY200UTN6WHkzelhaV2V0dTU1emhGRUxLZi1WVXBkQW52XzFLSm5NbHJPTjA1TE53OFBmSFV0cGtfc2xHejBxdllFay1NOENjVG9yM2xvVnZJbVA4Z19XSHNT?oc=5",
-          "fonte": "CNN Brasil",
-          "data": "24/09/2026 19:45",
-          "timestamp": 1790289948
-        },
-        {
-          "titulo": "Tenho um carinho muito grande por Rio Grande e, ao longo dos meus mandatos, tive a oportunidade de ajudar o município com investimentos e recursos para diferentes áreas.\n\nAqui na cidade, também tenho uma parceria importante com Júlio Lamim, que conhece de perto as necessidades da comunidade e, nesta eleição, é candidato a deputado estadual. \n\nEntre os resultados dessa parceria, estão os recursos para a aquisição de toucas de crioterapia para a Santa Casa, atendendo a uma solicitação de Lamim e beneficiando pacientes em tratamento oncológico.\n\nQuero seguir fazendo a minha parte em Brasília, buscando investimentos e trabalhando por novas conquistas para Rio Grande. Por isso, peço o seu voto: Busato 4444 para deputado federal e Júlio Lamim 44.100 para deputado estadual.",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3JFcmUyb3FsVmR2dTg1UVBFNkt2TEZuNmhKOXQ0Q3ljMXRNMjZEREFjcDEtT0dYS3dkbjJJd0FQZkh2QWZISVY2M3hnTVdmcWVSd0FGa05IN2tmbVVrcW8tQkpJYV9CakVKWENWb3Y4cVBBX3JNd0lwUDFlVE9sMExmdjk3djBGeC1vRGVwaHFUV1Zuc2N6WWxVQmxrcGE0S21RRHJDOTV6bXl3TG5XMy1QUXZPT01LWkxuazk4ZHlLX2tkY2xnQ0Uxd0hlQnpvSU5vdDBB?oc=5",
-          "fonte": "Facebook",
-          "data": "23/09/2026 04:00",
-          "timestamp": 1790146800
-        },
-        {
-          "titulo": "Julio Lamim faz parte do time União Brasil para construir um Rio Grande do Sul ainda melhor. Vamos juntos!",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IbWhYUEdIbV94MUFCamxNMjBSV1JRa2lYT1hhOTFENXhHcy1hVVdFRlJmckNZSDZfNEcweWtHNUlhYzg4QTg0Y1REUE5haUZnMUstSUh3?oc=5",
-          "fonte": "Instagram",
-          "data": "28/08/2026 04:00",
-          "timestamp": 1787900400
-        },
-        {
-          "titulo": "Quem é Júlio Lamim, candidato a deputado estadual pelo Rio Grande do Sul nas eleições de 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOd0RFQ1hPWjJfaWpYYkpPY3FKaXoxNHhMQS00QjAzeHg0YWZxZ3FleUlnODF6RXNZVHg4UENkTVVZaHllMFBlSUtnUnh6WlZsU1VMNFFXRjlhUWJJam95UzB4djZzQWZOSGlFeGxYM3daWElpbElEYXM3cHZfVjk1R0pvWXVKbUhUT1ZEOEtTeGhRZnJwMjRVY045WlZtYWJoZzFwbW1wSHZwTUNydHFWMWt2Tk5wQjFrd3ctUzFpdktNUEEzallWMHFtLUpRRW9EV002Q2RXTXNsblFPZGNRbEZmc3h2ZEtseUdyZkZsSElBSnp0S3FzNlozRVRnQXF6Xy1TaV9GX0hOMEN1S0ZiVmdUYmxTRk5a?oc=5",
-          "fonte": "GZH",
-          "data": "16/08/2026 10:44",
-          "timestamp": 1786887895
-        }
-      ]
-    },
-    {
-      "nome": "Giovani Bastos Moralles",
-      "nome_urna": "Giovani Moralles",
-      "partido": "PRD",
-      "cargo_mesa": "",
-      "bens_declarados": "Mistério...",
-      "telefone_gabinete": "(53) 3233-8500",
-      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
-      "bairros_atuacao": [
-        "São João",
-        "Santa Rosa",
-        "Barra"
-      ],
-      "presenca": {
-        "presentes": "A conferir",
-        "total": "A conferir",
-        "ultima_sessao": "21/10/2026"
-      },
-      "financeiro": {
-        "meses_exercidos": 24,
-        "salario_mensal_bruto": 15619.0,
-        "salario_mensal_liquido": 0.0,
-        "diarias_acumuladas": 0.0,
-        "gabinete_qtd_assessores": 5,
-        "gabinete_custo_mensal": 23792.75,
-        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
-      },
-      "assessores": [],
-      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
-      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
-      "instagram": "",
-      "ultima_noticia_ts": 1791097200,
-      "ultima_noticia_data": "04/10/2026",
-      "atividades": [
-        {
-          "titulo": "Portal Leouve - Leia Ouça Veja.. . 🗳️ Germano Rigotto vota em Caxias do Sul\n\nO candidato ao Senado pelo MDB e ex-governador do Rio Grande do Sul votou na manhã deste domingo (4), no Colégio Madre Imilda, no bairro Nossa Senhora de Lourdes.\n\nRigotto esteve acompanhado da família, do ex-governador José Sartori e do candidato a deputado estadual Carlos Búrigo.\n\nApós a votação, ele conversou com a imprensa e fez um balanço da campanha.\n\nAgora, segue para Porto Alegre, onde deve acompanhar a apuração dos votos, possivelmente no comitê do partido.\n\n#eleições2026 #leouve #gruporscom #serragaúcha #tanoleouve",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWGtEUHZ1eHA1dFZqaUdFVHBQOHl0SkFtcHFaamk2dTRnV0xxSzJEOGpFSzhIUXhIamQtS1RqVjBZTUZ5NnRpQkYyVmhYNG56UGk3ajlDWVhlRUZsWHc0dzhwZGdQQzRtNTdlUnoxZjVlVlVsX1N3c2JrVGdmOG1jZ2pfRkM2ZDJhZGhfYjNna2JhblNXX3dGaTJweFVPQW9NRkpnY2pOY0g5T3RIT3lkOWNCYWczLTJiaWJ2bEUzYlBVY1kxZmx0TWtBc3ZleV9SeG9pTldjem1VSXA5TG15d2hCOElyQQ?oc=5",
-          "fonte": "Facebook",
-          "data": "04/10/2026 04:00",
-          "timestamp": 1791097200
-        },
-        {
-          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
-          "fonte": "A Hora do Sul",
-          "data": "02/12/2025 05:00",
-          "timestamp": 1764662400
         }
       ]
     },
@@ -1432,6 +1256,55 @@
           "fonte": "O Litorâneo",
           "data": "01/04/2025 04:00",
           "timestamp": 1743490800
+        }
+      ]
+    },
+    {
+      "nome": "Jefferson Bonilha Mendes",
+      "nome_urna": "Lary",
+      "partido": "PODEMOS",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "Parque Marinha",
+        "Hidráulica"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "18/DEZ/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1784703600,
+      "ultima_noticia_data": "22/07/2026",
+      "atividades": [
+        {
+          "titulo": "PROCESSO SELETIVO SIMPLIFICADO – SMED\n\nA Prefeitura Municipal do Rio Grande está com Processo Seletivo Simplificado aberto para contratação temporária de profissionais que atuarão na Secretaria de Município da Educação (SMED).\n\nInscrições: de 20 a 30 de julho de 2026.\n\nLocal: Secretaria de Município de Gestão Administrativa (Rua General Osório, 467 – Centro).\n\nAtendimento para inscrições: segundas, terças e quintas-feiras, das 12h30 às 17h30.\n\nAtenção: nas quartas e sextas-feiras o expediente é interno, sem atendimento ao público para inscrições.\n\nNo ato da inscrição é necessário apresentar:\n• Formulário de inscrição preenchido (disponível no site da Prefeitura);\n• Currículo acompanhado das cópias dos títulos e documentos comprobatórios;\n• Declaração de disponibilidade de carga horária.\n\nToda a documentação deve ser entregue em envelope identificado com nome e cargo, com todas as folhas numeradas e rubricadas.\n\n🔗 O edital completo e os anexos estão disponíveis no site da Prefeitura:\nww",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNlRYaUE3dU9adXhtRnhDRE1ZUlBsRVN1WGlJZU4zMzJBTW93MW53ZFU5Q2pMSjJQVHNOWWh3UGE1LTJLUGZoNk9YSktVSS1zTHYyNmZfM2xnMDZ4QzRzLXdNT1QzTjE2b25TaVBXVkh4LTNQVUVGRHI0TXlBQUczZlBOaXROMEhuOE9nQTVnbmpJbWM3N1BZQXRrN2NWZ2VsUWQtTnFOaHBjVlJwSUNLVXJsSnRNYkgxc2h0eWVHdTdzdC15OC1NS0NpQkhUVjlRV3FuNTcwWFIzaWtTRTQ5RnRaVUdqOG8?oc=5",
+          "fonte": "Facebook",
+          "data": "22/07/2026 04:00",
+          "timestamp": 1784703600
+        },
+        {
+          "titulo": "A saúde precisa dar retorno à comunidade.\n\nReforçamos o pedido para que a Secretária da Saúde responda às solicitações encaminhadas pelo nosso mandato.\n\nSão demandas importantes, que chegam até nós pelos moradores e precisam de atenção da pasta responsável.\n\nContinuamos cobrando respeito, resposta e compromisso com a população.",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWZtMTNBSl91bjdOVjJPeTNWendjU2ZsYjVWU3lWRXI0TURqcFdnYTZSZE8waEViaWYxZGV0S3dCVmhpYUYwZm5zMk54bklLTjdUZ1MyWS13M25ERHlxTWp6TVliWTlMUWFkc1RyX1QzSThKSzZ6bFViWGVtY1pBc0hVX1gtdUc1VHhBSC1HR0h6MmF6cVYweGs1RGE1YUhpdVdxZXpqM2ZJMkFhcG54dFNvQkdBdXdPQ0NLNFZJWGVob3FtRjBBYWdMRDc2NTlHLW9XOGl5VzM2YmJSRnl0eEd6NENaZkx2VnFsV241Qm5mMzJ0UHRxMEVqOUo?oc=5",
+          "fonte": "Facebook",
+          "data": "27/04/2026 04:00",
+          "timestamp": 1777273200
         }
       ]
     },
@@ -1541,6 +1414,49 @@
           "timestamp": 1764662400
         }
       ]
+    },
+    {
+      "nome": "Giovani Bastos Moralles",
+      "nome_urna": "Giovani Moralles",
+      "partido": "PRD",
+      "cargo_mesa": "",
+      "bens_declarados": "Mistério...",
+      "telefone_gabinete": "(53) 3233-8500",
+      "email_gabinete": "cmrg@camarariogrande.rs.gov.br",
+      "bairros_atuacao": [
+        "São João",
+        "Santa Rosa",
+        "Barra"
+      ],
+      "presenca": {
+        "presentes": "A conferir",
+        "total": "A conferir",
+        "ultima_sessao": "21/10/2026"
+      },
+      "financeiro": {
+        "meses_exercidos": 24,
+        "salario_mensal_bruto": 15619.0,
+        "salario_mensal_liquido": 0.0,
+        "diarias_acumuladas": 0.0,
+        "gabinete_qtd_assessores": 5,
+        "gabinete_custo_mensal": 23792.75,
+        "fonte_oficial": "https://camarariogrande.atende.net/transparencia/"
+      },
+      "assessores": [],
+      "foto": "https://www.estadao.com.br/resizer/v2/https%3A%2F%2Fimg.estadao.com.br%2Ffotos%2Fpolitica%2Feleicoes-2024%2FRS%2FFRS210001993637_div.jpg?quality=80&auth=e27eddbbaf6fcb925396b1515f93f87e9b885c648a105b622854d8489cbbf329&width=1200&height=675&smart=true",
+      "perfil_url": "https://www.riogrande.rs.leg.br/vereadores",
+      "instagram": "",
+      "ultima_noticia_ts": 1764662400,
+      "ultima_noticia_data": "02/12/2025",
+      "atividades": [
+        {
+          "titulo": "Morte de menino impulsiona investigação sobre pronto atendimento em Rio Grande",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXAtV21NU2sxa25uZFh4MWI5X29qSl9YcGR3SU54WndTMHVoaF9JVFZvVnJyWmVUdGdjU0VvdVhxYTZmeC1VcF80TkxOUzkxZU5oTUg2SUt1YWlOZnQwZzVxU3YzNkljLUZ3YXJQM1RRVHU4TFJycmZHS1lobm1OX3lyQ0dJMFZSUFR1ZkYzSUZXeDNaMVpIMWY3TVB5RVRJUlRDU2NXc0d2X1JSbTJzS0h5cm1FajdPcHN2YUszR3phd0VW?oc=5",
+          "fonte": "A Hora do Sul",
+          "data": "02/12/2025 05:00",
+          "timestamp": 1764662400
+        }
+      ]
     }
   ],
   "ultimas_movimentacoes": [
@@ -1549,7 +1465,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/camara-municipal-de-rio-grande-tera-mulher-da-presidencia-em-2027-professora-denise-marques/1f538dd25e85dc8c77a59f3da4472ee1",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798811524,
+      "timestamp": 1798814739,
       "politico": "Professora Denise Marques"
     },
     {
@@ -1557,7 +1473,7 @@
       "url": "https://www.riogrande.rs.leg.br/noticia/professora-denise-marques-pt-assume-a-presidencia-da-camara-municipal-em-2027/59710d597052846178dc21de063bc02f",
       "fonte": "Câmara Municipal RG",
       "data": "01/01/2027",
-      "timestamp": 1798811524,
+      "timestamp": 1798814739,
       "politico": "Professora Denise Marques"
     },
     {
